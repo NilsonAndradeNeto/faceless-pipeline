@@ -45,11 +45,20 @@
   "aprovacao": "automatica",
   "data_post": "2026-11-28",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2026-11-28 15:03:06"
+    "progresso": 1.0,
+    "atualizado": "2026-11-28 20:40:30"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Earth Eastern Hemisphere.jpg — NASA (Public domain)",
+    "Wow signal (large).jpg — Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory ( (Public domain)",
+    "Wow signal profile (2).png — Maxrossomachin (CC BY-SA 4.0)",
+    "Wow signal.jpg — Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory ( (Public domain)"
+  ],
+  "imagens_ia": 12,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261128T023346Z_pt.mp4",
+  "duracao_seg": 72.8
 }

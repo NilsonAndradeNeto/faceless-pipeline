@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A disheveled young man sitting on a thin layer of straw in a dark, claustrophobic stone cell. A single narrow beam of light illuminates his dirty 19th-century peasant clothes. Cinematic atmosphere, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/054c74e98a84931f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -19,6 +26,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A confused teenager in ragged 1820s clothing stumbling across a cobblestone square in old Nuremberg. Half-timbered houses, morning fog, and distant silhouettes of townspeople in the background. Historical realism, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3dc148802337c0f2.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -30,6 +44,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. The massive, weathered stone base of a medieval tower in Germany. A heavy oak door with iron hinges is bolted shut. Overcast sky, 19th-century urban architectural details, moody lighting, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b33fe3766c8fcf18.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -47,6 +68,13 @@
         "autor": "Johann Lorenz Kreul"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A close-up of a 19th-century oil portrait of a mysterious young man with curly hair and a melancholic gaze. Soft candlelight, brushstroke textures, historical German aesthetic, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hauser_Kreul.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c56cbb4bdb281fba.jpg",
+      "credito": "Hauser Kreul.jpg — Johann Lorenz Kreul (Public domain)"
     }
   },
   {
@@ -58,6 +86,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A mysterious hand wearing a dark leather glove placing a loaf of coarse rye bread and a clay water jug on a dirty straw mat. Dim, moody lighting in a dungeon, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a02325d19addb768.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -69,6 +104,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. The historic city gates of Nuremberg at dawn, 1828. A lone figure in the distance stands near the stone archway, holding two folded white letters with red wax seals. Foggy atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e1d6887c2d62dbb9.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -86,6 +128,13 @@
         "autor": "Friedrich Schelle"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A bronze statue of a young man standing in a German city square. 19th-century townhouses in the background, soft daylight, low angle shot, historical monument style, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/63664839f98b0055.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -97,6 +146,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A close-up of a sharp, silver straight razor resting on a dark wooden table next to a white linen cloth with faint stains. Flickering candlelight, 19th-century interior setting, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f7858650c7594472.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -108,6 +164,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A puff of white gunpowder smoke hanging in the air of a 19th-century bedroom. A flintlock pistol lies on a patterned rug near a heavy wooden bed. Dramatic shadows, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0ff9139bdadc2adb.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -125,6 +188,13 @@
         "autor": "Kaspar Hauser"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A detailed 19th-century pencil drawing of a water mill on parchment paper. A wooden desk with a quill and inkwell nearby. Soft, natural light from a window, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1f27473c70f081db.jpg",
+      "credito": "Mill pencil drawing by Kaspar Hauser, 1829.jpg — Kaspar Hauser (Public domain)"
     }
   },
   {
@@ -136,6 +206,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A trail of deep footprints in thick, fresh snow leading toward a glowing window of a Bavarian house at night. Cold blue moonlight, winter 1833 atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/725ea91ee6e5059a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -147,6 +224,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A desolate, snow-covered public park in Ansbach during a winter twilight. Bare, twisted tree branches against a grey sky, a discarded dark wool cloak lying on the frozen ground, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f0396cf177a5537f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -164,6 +248,13 @@
         "autor": "Kaspar Hauser"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A piece of old, yellowed paper with mysterious mirror-writing in ink. A small violet silk purse lies next to it on a wooden surface. 19th-century document style, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Spiegelschriftzettel_von_Kaspar_Hauser.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5ea7c1758aada655.jpg",
+      "credito": "Spiegelschriftzettel von Kaspar Hauser.jpg — Kaspar Hauser (Public domain)"
     }
   },
   {
@@ -181,6 +272,13 @@
         "autor": "Michael Zaschka, Mainz / Fulda"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A weathered stone grave in an old German cemetery. Overgrown ivy, winter mist, 19th-century funerary art, solemn and mysterious atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1caf9d9d46cc1071.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {

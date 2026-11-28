@@ -4,12 +4,28 @@
     "script": "20261128T023346Z_pt",
     "titulo": "O mistério do código 6EQUJ5 vindo do espaço",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      },
+      "instagram": {
+        "estado": "conta não conectada"
+      },
+      "tiktok": {
+        "estado": "conta não conectada"
+      }
+    }
   },
   "en": {
     "script": "20261128T023531Z_en",
     "titulo": "Kaspar Hauser: The Boy Who Appeared From Nowhere",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
   }
 }
