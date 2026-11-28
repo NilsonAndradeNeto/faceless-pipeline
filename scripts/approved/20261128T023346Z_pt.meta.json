@@ -41,5 +41,15 @@
       "titulo": "Sinal Wow!",
       "url": "https://pt.wikipedia.org/wiki/Sinal_Wow!"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-11-28",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.18,
+    "atualizado": "2026-11-28 15:03:06"
+  },
+  "voz": "gemini"
 }

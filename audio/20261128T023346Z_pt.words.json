@@ -1,0 +1,867 @@
+[
+  {
+    "palavra": "Em",
+    "inicio": 0.15,
+    "fim": 0.29
+  },
+  {
+    "palavra": "1977,",
+    "inicio": 0.29,
+    "fim": 2.17
+  },
+  {
+    "palavra": "um",
+    "inicio": 2.17,
+    "fim": 2.61
+  },
+  {
+    "palavra": "computador",
+    "inicio": 2.61,
+    "fim": 3.15
+  },
+  {
+    "palavra": "antigo",
+    "inicio": 3.15,
+    "fim": 3.73
+  },
+  {
+    "palavra": "imprimiu",
+    "inicio": 3.73,
+    "fim": 4.17
+  },
+  {
+    "palavra": "a",
+    "inicio": 4.17,
+    "fim": 4.31
+  },
+  {
+    "palavra": "sequência",
+    "inicio": 4.31,
+    "fim": 4.73
+  },
+  {
+    "palavra": "de",
+    "inicio": 4.73,
+    "fim": 4.91
+  },
+  {
+    "palavra": "caracteres",
+    "inicio": 4.91,
+    "fim": 5.59
+  },
+  {
+    "palavra": "que",
+    "inicio": 5.59,
+    "fim": 5.79
+  },
+  {
+    "palavra": "atordoou",
+    "inicio": 5.79,
+    "fim": 6.49
+  },
+  {
+    "palavra": "a",
+    "inicio": 6.49,
+    "fim": 6.63
+  },
+  {
+    "palavra": "ciência:",
+    "inicio": 6.63,
+    "fim": 7.05
+  },
+  {
+    "palavra": "6EQUJ5.",
+    "inicio": 8.17,
+    "fim": 10.79
+  },
+  {
+    "palavra": "No",
+    "inicio": 11.55,
+    "fim": 11.71
+  },
+  {
+    "palavra": "meio",
+    "inicio": 11.71,
+    "fim": 11.83
+  },
+  {
+    "palavra": "de",
+    "inicio": 11.83,
+    "fim": 11.99
+  },
+  {
+    "palavra": "dados",
+    "inicio": 11.99,
+    "fim": 12.21
+  },
+  {
+    "palavra": "comuns,",
+    "inicio": 12.21,
+    "fim": 12.89
+  },
+  {
+    "palavra": "o",
+    "inicio": 12.89,
+    "fim": 13.23
+  },
+  {
+    "palavra": "radiotelescópio",
+    "inicio": 13.23,
+    "fim": 14.07
+  },
+  {
+    "palavra": "Big",
+    "inicio": 14.07,
+    "fim": 14.37
+  },
+  {
+    "palavra": "Ear",
+    "inicio": 14.37,
+    "fim": 14.63
+  },
+  {
+    "palavra": "captou",
+    "inicio": 14.63,
+    "fim": 15.11
+  },
+  {
+    "palavra": "um",
+    "inicio": 15.11,
+    "fim": 15.27
+  },
+  {
+    "palavra": "sinal",
+    "inicio": 15.27,
+    "fim": 15.49
+  },
+  {
+    "palavra": "que",
+    "inicio": 15.49,
+    "fim": 15.77
+  },
+  {
+    "palavra": "subiu",
+    "inicio": 15.77,
+    "fim": 16.09
+  },
+  {
+    "palavra": "trinta",
+    "inicio": 16.09,
+    "fim": 16.49
+  },
+  {
+    "palavra": "desvios",
+    "inicio": 16.49,
+    "fim": 17.03
+  },
+  {
+    "palavra": "padrão",
+    "inicio": 17.03,
+    "fim": 17.51
+  },
+  {
+    "palavra": "acima",
+    "inicio": 17.51,
+    "fim": 17.95
+  },
+  {
+    "palavra": "do",
+    "inicio": 17.95,
+    "fim": 18.15
+  },
+  {
+    "palavra": "silêncio",
+    "inicio": 18.15,
+    "fim": 18.59
+  },
+  {
+    "palavra": "do",
+    "inicio": 18.59,
+    "fim": 18.73
+  },
+  {
+    "palavra": "espaço.",
+    "inicio": 18.73,
+    "fim": 19.05
+  },
+  {
+    "palavra": "O",
+    "inicio": 20.25,
+    "fim": 20.27
+  },
+  {
+    "palavra": "astrônomo",
+    "inicio": 20.27,
+    "fim": 20.75
+  },
+  {
+    "palavra": "Jerry",
+    "inicio": 20.75,
+    "fim": 21.11
+  },
+  {
+    "palavra": "Ehman",
+    "inicio": 21.11,
+    "fim": 21.43
+  },
+  {
+    "palavra": "analisava",
+    "inicio": 21.43,
+    "fim": 22.21
+  },
+  {
+    "palavra": "folhas",
+    "inicio": 22.21,
+    "fim": 22.51
+  },
+  {
+    "palavra": "de",
+    "inicio": 22.51,
+    "fim": 22.67
+  },
+  {
+    "palavra": "papel",
+    "inicio": 22.67,
+    "fim": 22.97
+  },
+  {
+    "palavra": "contínuo",
+    "inicio": 22.97,
+    "fim": 23.63
+  },
+  {
+    "palavra": "alguns",
+    "inicio": 23.63,
+    "fim": 23.91
+  },
+  {
+    "palavra": "dias",
+    "inicio": 23.91,
+    "fim": 24.19
+  },
+  {
+    "palavra": "depois",
+    "inicio": 24.19,
+    "fim": 24.89
+  },
+  {
+    "palavra": "quando",
+    "inicio": 24.89,
+    "fim": 25.29
+  },
+  {
+    "palavra": "viu",
+    "inicio": 25.29,
+    "fim": 25.57
+  },
+  {
+    "palavra": "o",
+    "inicio": 25.57,
+    "fim": 25.57
+  },
+  {
+    "palavra": "que",
+    "inicio": 25.57,
+    "fim": 25.79
+  },
+  {
+    "palavra": "ainda",
+    "inicio": 25.79,
+    "fim": 26.13
+  },
+  {
+    "palavra": "nos",
+    "inicio": 26.13,
+    "fim": 26.43
+  },
+  {
+    "palavra": "deixa",
+    "inicio": 26.43,
+    "fim": 26.75
+  },
+  {
+    "palavra": "sem",
+    "inicio": 26.75,
+    "fim": 26.97
+  },
+  {
+    "palavra": "resposta.",
+    "inicio": 26.97,
+    "fim": 27.87
+  },
+  {
+    "palavra": "A",
+    "inicio": 28.77,
+    "fim": 28.91
+  },
+  {
+    "palavra": "transmissão",
+    "inicio": 28.91,
+    "fim": 29.41
+  },
+  {
+    "palavra": "usava",
+    "inicio": 29.41,
+    "fim": 29.73
+  },
+  {
+    "palavra": "uma",
+    "inicio": 29.73,
+    "fim": 29.85
+  },
+  {
+    "palavra": "frequência",
+    "inicio": 29.85,
+    "fim": 30.31
+  },
+  {
+    "palavra": "muito",
+    "inicio": 30.31,
+    "fim": 30.71
+  },
+  {
+    "palavra": "próxima",
+    "inicio": 30.71,
+    "fim": 31.17
+  },
+  {
+    "palavra": "da",
+    "inicio": 31.17,
+    "fim": 31.41
+  },
+  {
+    "palavra": "emissão",
+    "inicio": 31.41,
+    "fim": 31.71
+  },
+  {
+    "palavra": "do",
+    "inicio": 31.71,
+    "fim": 31.87
+  },
+  {
+    "palavra": "hidrogênio,",
+    "inicio": 31.87,
+    "fim": 32.43
+  },
+  {
+    "palavra": "a",
+    "inicio": 32.43,
+    "fim": 32.99
+  },
+  {
+    "palavra": "linha",
+    "inicio": 32.99,
+    "fim": 33.09
+  },
+  {
+    "palavra": "que",
+    "inicio": 33.09,
+    "fim": 33.27
+  },
+  {
+    "palavra": "os",
+    "inicio": 33.27,
+    "fim": 33.41
+  },
+  {
+    "palavra": "físicos",
+    "inicio": 33.41,
+    "fim": 33.75
+  },
+  {
+    "palavra": "previam",
+    "inicio": 33.75,
+    "fim": 34.21
+  },
+  {
+    "palavra": "que",
+    "inicio": 34.21,
+    "fim": 34.41
+  },
+  {
+    "palavra": "alienígenas",
+    "inicio": 34.41,
+    "fim": 35.09
+  },
+  {
+    "palavra": "usariam",
+    "inicio": 35.09,
+    "fim": 35.59
+  },
+  {
+    "palavra": "para",
+    "inicio": 35.59,
+    "fim": 35.79
+  },
+  {
+    "palavra": "se",
+    "inicio": 35.79,
+    "fim": 35.93
+  },
+  {
+    "palavra": "comunicar.",
+    "inicio": 35.93,
+    "fim": 36.43
+  },
+  {
+    "palavra": "O",
+    "inicio": 37.23,
+    "fim": 37.41
+  },
+  {
+    "palavra": "pulso",
+    "inicio": 37.41,
+    "fim": 37.73
+  },
+  {
+    "palavra": "durou",
+    "inicio": 37.73,
+    "fim": 38.03
+  },
+  {
+    "palavra": "exatos",
+    "inicio": 38.03,
+    "fim": 38.49
+  },
+  {
+    "palavra": "setenta",
+    "inicio": 38.49,
+    "fim": 38.703
+  },
+  {
+    "palavra": "e",
+    "inicio": 38.703,
+    "fim": 38.917
+  },
+  {
+    "palavra": "dois",
+    "inicio": 38.917,
+    "fim": 39.13
+  },
+  {
+    "palavra": "segundos",
+    "inicio": 39.13,
+    "fim": 40.23
+  },
+  {
+    "palavra": "—",
+    "inicio": 40.23,
+    "fim": 40.23
+  },
+  {
+    "palavra": "o",
+    "inicio": 40.23,
+    "fim": 40.61
+  },
+  {
+    "palavra": "tempo",
+    "inicio": 40.61,
+    "fim": 40.85
+  },
+  {
+    "palavra": "perfeito",
+    "inicio": 40.85,
+    "fim": 41.35
+  },
+  {
+    "palavra": "de",
+    "inicio": 41.35,
+    "fim": 41.53
+  },
+  {
+    "palavra": "varredura",
+    "inicio": 41.53,
+    "fim": 42.01
+  },
+  {
+    "palavra": "da",
+    "inicio": 42.01,
+    "fim": 42.21
+  },
+  {
+    "palavra": "Terra",
+    "inicio": 42.21,
+    "fim": 42.39
+  },
+  {
+    "palavra": "naquele",
+    "inicio": 42.39,
+    "fim": 42.81
+  },
+  {
+    "palavra": "ponto",
+    "inicio": 42.81,
+    "fim": 43.87
+  },
+  {
+    "palavra": "—",
+    "inicio": 43.87,
+    "fim": 43.87
+  },
+  {
+    "palavra": "e",
+    "inicio": 43.87,
+    "fim": 44.07
+  },
+  {
+    "palavra": "veio",
+    "inicio": 44.07,
+    "fim": 44.25
+  },
+  {
+    "palavra": "da",
+    "inicio": 44.25,
+    "fim": 44.39
+  },
+  {
+    "palavra": "direção",
+    "inicio": 44.39,
+    "fim": 44.85
+  },
+  {
+    "palavra": "da",
+    "inicio": 44.85,
+    "fim": 45.01
+  },
+  {
+    "palavra": "constelação",
+    "inicio": 45.01,
+    "fim": 45.57
+  },
+  {
+    "palavra": "de",
+    "inicio": 45.57,
+    "fim": 45.69
+  },
+  {
+    "palavra": "Sagitário.",
+    "inicio": 45.69,
+    "fim": 46.25
+  },
+  {
+    "palavra": "Impressionado",
+    "inicio": 47.13,
+    "fim": 47.71
+  },
+  {
+    "palavra": "ao",
+    "inicio": 47.71,
+    "fim": 47.87
+  },
+  {
+    "palavra": "ver",
+    "inicio": 47.87,
+    "fim": 47.97
+  },
+  {
+    "palavra": "que",
+    "inicio": 47.97,
+    "fim": 48.07
+  },
+  {
+    "palavra": "o",
+    "inicio": 48.07,
+    "fim": 48.15
+  },
+  {
+    "palavra": "sinal",
+    "inicio": 48.15,
+    "fim": 48.37
+  },
+  {
+    "palavra": "tinha",
+    "inicio": 48.37,
+    "fim": 48.57
+  },
+  {
+    "palavra": "todas",
+    "inicio": 48.57,
+    "fim": 48.95
+  },
+  {
+    "palavra": "as",
+    "inicio": 48.95,
+    "fim": 49.21
+  },
+  {
+    "palavra": "marcas",
+    "inicio": 49.21,
+    "fim": 49.47
+  },
+  {
+    "palavra": "de",
+    "inicio": 49.47,
+    "fim": 49.63
+  },
+  {
+    "palavra": "uma",
+    "inicio": 49.63,
+    "fim": 49.73
+  },
+  {
+    "palavra": "tecnologia",
+    "inicio": 49.73,
+    "fim": 50.23
+  },
+  {
+    "palavra": "extraterrestre,",
+    "inicio": 50.23,
+    "fim": 51.47
+  },
+  {
+    "palavra": "Ehman",
+    "inicio": 51.47,
+    "fim": 52.01
+  },
+  {
+    "palavra": "circulou",
+    "inicio": 52.01,
+    "fim": 52.55
+  },
+  {
+    "palavra": "a",
+    "inicio": 52.55,
+    "fim": 52.65
+  },
+  {
+    "palavra": "leitura",
+    "inicio": 52.65,
+    "fim": 52.97
+  },
+  {
+    "palavra": "no",
+    "inicio": 52.97,
+    "fim": 53.13
+  },
+  {
+    "palavra": "papel",
+    "inicio": 53.13,
+    "fim": 53.37
+  },
+  {
+    "palavra": "impresso",
+    "inicio": 53.37,
+    "fim": 53.81
+  },
+  {
+    "palavra": "e",
+    "inicio": 53.81,
+    "fim": 54.09
+  },
+  {
+    "palavra": "escreveu:",
+    "inicio": 54.09,
+    "fim": 54.59
+  },
+  {
+    "palavra": "Wow.",
+    "inicio": 54.59,
+    "fim": 56.09
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 56.09,
+    "fim": 56.63
+  },
+  {
+    "palavra": "quando",
+    "inicio": 56.63,
+    "fim": 56.83
+  },
+  {
+    "palavra": "voltaram",
+    "inicio": 56.83,
+    "fim": 57.29
+  },
+  {
+    "palavra": "a",
+    "inicio": 57.29,
+    "fim": 57.41
+  },
+  {
+    "palavra": "olhar",
+    "inicio": 57.41,
+    "fim": 57.65
+  },
+  {
+    "palavra": "para",
+    "inicio": 57.65,
+    "fim": 57.89
+  },
+  {
+    "palavra": "o",
+    "inicio": 57.89,
+    "fim": 57.99
+  },
+  {
+    "palavra": "céu,",
+    "inicio": 57.99,
+    "fim": 58.51
+  },
+  {
+    "palavra": "não",
+    "inicio": 58.51,
+    "fim": 58.65
+  },
+  {
+    "palavra": "havia",
+    "inicio": 58.65,
+    "fim": 58.95
+  },
+  {
+    "palavra": "nada.",
+    "inicio": 58.95,
+    "fim": 59.41
+  },
+  {
+    "palavra": "Eles",
+    "inicio": 60.11,
+    "fim": 60.33
+  },
+  {
+    "palavra": "buscaram",
+    "inicio": 60.33,
+    "fim": 60.79
+  },
+  {
+    "palavra": "a",
+    "inicio": 60.79,
+    "fim": 60.87
+  },
+  {
+    "palavra": "transmissão",
+    "inicio": 60.87,
+    "fim": 61.33
+  },
+  {
+    "palavra": "mais",
+    "inicio": 61.33,
+    "fim": 61.53
+  },
+  {
+    "palavra": "de",
+    "inicio": 61.53,
+    "fim": 61.73
+  },
+  {
+    "palavra": "cinquenta",
+    "inicio": 61.73,
+    "fim": 62.09
+  },
+  {
+    "palavra": "vezes",
+    "inicio": 62.09,
+    "fim": 62.61
+  },
+  {
+    "palavra": "depois",
+    "inicio": 62.61,
+    "fim": 62.97
+  },
+  {
+    "palavra": "disso,",
+    "inicio": 62.97,
+    "fim": 63.47
+  },
+  {
+    "palavra": "e",
+    "inicio": 63.71,
+    "fim": 63.89
+  },
+  {
+    "palavra": "o",
+    "inicio": 63.89,
+    "fim": 63.97
+  },
+  {
+    "palavra": "universo",
+    "inicio": 63.97,
+    "fim": 64.31
+  },
+  {
+    "palavra": "permaneceu",
+    "inicio": 64.31,
+    "fim": 65.25
+  },
+  {
+    "palavra": "completamente",
+    "inicio": 65.25,
+    "fim": 66.21
+  },
+  {
+    "palavra": "mudo.",
+    "inicio": 66.21,
+    "fim": 66.95
+  },
+  {
+    "palavra": "Você",
+    "inicio": 67.75,
+    "fim": 67.97
+  },
+  {
+    "palavra": "acha",
+    "inicio": 67.97,
+    "fim": 68.17
+  },
+  {
+    "palavra": "que",
+    "inicio": 68.17,
+    "fim": 68.33
+  },
+  {
+    "palavra": "realmente",
+    "inicio": 68.33,
+    "fim": 68.73
+  },
+  {
+    "palavra": "captamos",
+    "inicio": 68.73,
+    "fim": 69.29
+  },
+  {
+    "palavra": "uma",
+    "inicio": 69.29,
+    "fim": 69.51
+  },
+  {
+    "palavra": "mensagem",
+    "inicio": 69.51,
+    "fim": 69.93
+  },
+  {
+    "palavra": "alienígena",
+    "inicio": 69.93,
+    "fim": 70.69
+  },
+  {
+    "palavra": "ou",
+    "inicio": 70.95,
+    "fim": 71.09
+  },
+  {
+    "palavra": "foi",
+    "inicio": 71.09,
+    "fim": 71.33
+  },
+  {
+    "palavra": "só",
+    "inicio": 71.33,
+    "fim": 71.47
+  },
+  {
+    "palavra": "um",
+    "inicio": 71.47,
+    "fim": 71.63
+  },
+  {
+    "palavra": "eco",
+    "inicio": 71.63,
+    "fim": 71.79
+  },
+  {
+    "palavra": "perdido?",
+    "inicio": 71.79,
+    "fim": 72.25
+  }
+]

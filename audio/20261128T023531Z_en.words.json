@@ -1,0 +1,847 @@
+[
+  {
+    "palavra": "A",
+    "inicio": 0.15,
+    "fim": 0.29
+  },
+  {
+    "palavra": "teenager",
+    "inicio": 0.29,
+    "fim": 0.83
+  },
+  {
+    "palavra": "trapped",
+    "inicio": 0.83,
+    "fim": 1.27
+  },
+  {
+    "palavra": "his",
+    "inicio": 1.27,
+    "fim": 1.55
+  },
+  {
+    "palavra": "whole",
+    "inicio": 1.55,
+    "fim": 1.91
+  },
+  {
+    "palavra": "life",
+    "inicio": 1.91,
+    "fim": 2.33
+  },
+  {
+    "palavra": "in",
+    "inicio": 2.33,
+    "fim": 2.61
+  },
+  {
+    "palavra": "a",
+    "inicio": 2.61,
+    "fim": 2.69
+  },
+  {
+    "palavra": "tiny,",
+    "inicio": 2.69,
+    "fim": 3.17
+  },
+  {
+    "palavra": "dark",
+    "inicio": 3.17,
+    "fim": 3.65
+  },
+  {
+    "palavra": "cell",
+    "inicio": 3.65,
+    "fim": 4.25
+  },
+  {
+    "palavra": "stumbled",
+    "inicio": 4.25,
+    "fim": 4.89
+  },
+  {
+    "palavra": "into",
+    "inicio": 4.89,
+    "fim": 5.37
+  },
+  {
+    "palavra": "the",
+    "inicio": 5.37,
+    "fim": 5.55
+  },
+  {
+    "palavra": "city,",
+    "inicio": 5.55,
+    "fim": 5.93
+  },
+  {
+    "palavra": "barely",
+    "inicio": 6.31,
+    "fim": 6.59
+  },
+  {
+    "palavra": "able",
+    "inicio": 6.59,
+    "fim": 6.91
+  },
+  {
+    "palavra": "to",
+    "inicio": 6.91,
+    "fim": 7.11
+  },
+  {
+    "palavra": "speak",
+    "inicio": 7.11,
+    "fim": 7.41
+  },
+  {
+    "palavra": "beyond",
+    "inicio": 7.41,
+    "fim": 7.85
+  },
+  {
+    "palavra": "a",
+    "inicio": 7.85,
+    "fim": 8.07
+  },
+  {
+    "palavra": "few",
+    "inicio": 8.07,
+    "fim": 8.27
+  },
+  {
+    "palavra": "repeated",
+    "inicio": 8.27,
+    "fim": 8.63
+  },
+  {
+    "palavra": "words.",
+    "inicio": 8.63,
+    "fim": 9.09
+  },
+  {
+    "palavra": "Police",
+    "inicio": 9.85,
+    "fim": 10.15
+  },
+  {
+    "palavra": "locked",
+    "inicio": 10.15,
+    "fim": 10.59
+  },
+  {
+    "palavra": "him",
+    "inicio": 10.59,
+    "fim": 10.73
+  },
+  {
+    "palavra": "in",
+    "inicio": 10.73,
+    "fim": 10.87
+  },
+  {
+    "palavra": "a",
+    "inicio": 10.87,
+    "fim": 10.97
+  },
+  {
+    "palavra": "tower",
+    "inicio": 10.97,
+    "fim": 11.23
+  },
+  {
+    "palavra": "as",
+    "inicio": 11.23,
+    "fim": 11.55
+  },
+  {
+    "palavra": "a",
+    "inicio": 11.55,
+    "fim": 11.65
+  },
+  {
+    "palavra": "vagrant,",
+    "inicio": 11.65,
+    "fim": 12.03
+  },
+  {
+    "palavra": "but",
+    "inicio": 12.03,
+    "fim": 12.55
+  },
+  {
+    "palavra": "his",
+    "inicio": 12.55,
+    "fim": 12.71
+  },
+  {
+    "palavra": "story",
+    "inicio": 12.71,
+    "fim": 13.15
+  },
+  {
+    "palavra": "soon",
+    "inicio": 13.15,
+    "fim": 13.53
+  },
+  {
+    "palavra": "exposed",
+    "inicio": 13.53,
+    "fim": 13.99
+  },
+  {
+    "palavra": "a",
+    "inicio": 13.99,
+    "fim": 14.39
+  },
+  {
+    "palavra": "terrifying",
+    "inicio": 14.39,
+    "fim": 14.97
+  },
+  {
+    "palavra": "nightmare.",
+    "inicio": 14.97,
+    "fim": 16.01
+  },
+  {
+    "palavra": "Every",
+    "inicio": 16.73,
+    "fim": 16.99
+  },
+  {
+    "palavra": "morning,",
+    "inicio": 16.99,
+    "fim": 17.55
+  },
+  {
+    "palavra": "a",
+    "inicio": 17.55,
+    "fim": 17.75
+  },
+  {
+    "palavra": "masked",
+    "inicio": 17.75,
+    "fim": 18.07
+  },
+  {
+    "palavra": "stranger",
+    "inicio": 18.07,
+    "fim": 18.63
+  },
+  {
+    "palavra": "had",
+    "inicio": 18.63,
+    "fim": 18.95
+  },
+  {
+    "palavra": "left",
+    "inicio": 18.95,
+    "fim": 19.15
+  },
+  {
+    "palavra": "rye",
+    "inicio": 19.15,
+    "fim": 19.53
+  },
+  {
+    "palavra": "bread",
+    "inicio": 19.53,
+    "fim": 19.85
+  },
+  {
+    "palavra": "and",
+    "inicio": 19.85,
+    "fim": 20.15
+  },
+  {
+    "palavra": "water",
+    "inicio": 20.15,
+    "fim": 20.49
+  },
+  {
+    "palavra": "beside",
+    "inicio": 20.49,
+    "fim": 20.93
+  },
+  {
+    "palavra": "his",
+    "inicio": 20.93,
+    "fim": 21.19
+  },
+  {
+    "palavra": "straw",
+    "inicio": 21.19,
+    "fim": 21.51
+  },
+  {
+    "palavra": "bed,",
+    "inicio": 21.51,
+    "fim": 22.05
+  },
+  {
+    "palavra": "taught",
+    "inicio": 21.91,
+    "fim": 22.49
+  },
+  {
+    "palavra": "him",
+    "inicio": 22.49,
+    "fim": 22.63
+  },
+  {
+    "palavra": "how",
+    "inicio": 22.63,
+    "fim": 22.75
+  },
+  {
+    "palavra": "to",
+    "inicio": 22.75,
+    "fim": 22.85
+  },
+  {
+    "palavra": "walk,",
+    "inicio": 22.85,
+    "fim": 23.31
+  },
+  {
+    "palavra": "and",
+    "inicio": 23.31,
+    "fim": 23.63
+  },
+  {
+    "palavra": "finally",
+    "inicio": 23.63,
+    "fim": 24.01
+  },
+  {
+    "palavra": "dumped",
+    "inicio": 24.01,
+    "fim": 24.39
+  },
+  {
+    "palavra": "him",
+    "inicio": 24.39,
+    "fim": 24.61
+  },
+  {
+    "palavra": "in",
+    "inicio": 24.61,
+    "fim": 24.81
+  },
+  {
+    "palavra": "Nuremberg",
+    "inicio": 24.81,
+    "fim": 25.59
+  },
+  {
+    "palavra": "carrying",
+    "inicio": 25.59,
+    "fim": 25.87
+  },
+  {
+    "palavra": "two",
+    "inicio": 25.87,
+    "fim": 26.25
+  },
+  {
+    "palavra": "letters.",
+    "inicio": 26.25,
+    "fim": 26.61
+  },
+  {
+    "palavra": "Kaspar",
+    "inicio": 27.69,
+    "fim": 28.05
+  },
+  {
+    "palavra": "became",
+    "inicio": 28.05,
+    "fim": 28.43
+  },
+  {
+    "palavra": "an",
+    "inicio": 28.43,
+    "fim": 28.59
+  },
+  {
+    "palavra": "overnight",
+    "inicio": 28.59,
+    "fim": 29.03
+  },
+  {
+    "palavra": "sensation,",
+    "inicio": 29.03,
+    "fim": 30.05
+  },
+  {
+    "palavra": "but",
+    "inicio": 30.05,
+    "fim": 30.33
+  },
+  {
+    "palavra": "relentless",
+    "inicio": 30.33,
+    "fim": 30.77
+  },
+  {
+    "palavra": "violence",
+    "inicio": 30.77,
+    "fim": 31.47
+  },
+  {
+    "palavra": "stalked",
+    "inicio": 31.47,
+    "fim": 32.07
+  },
+  {
+    "palavra": "him.",
+    "inicio": 32.07,
+    "fim": 32.19
+  },
+  {
+    "palavra": "First,",
+    "inicio": 32.19,
+    "fim": 33.33
+  },
+  {
+    "palavra": "a",
+    "inicio": 32.89,
+    "fim": 33.51
+  },
+  {
+    "palavra": "blade",
+    "inicio": 33.51,
+    "fim": 33.85
+  },
+  {
+    "palavra": "slashed",
+    "inicio": 33.85,
+    "fim": 34.25
+  },
+  {
+    "palavra": "his",
+    "inicio": 34.25,
+    "fim": 34.43
+  },
+  {
+    "palavra": "forehead.",
+    "inicio": 34.43,
+    "fim": 35.05
+  },
+  {
+    "palavra": "Then,",
+    "inicio": 35.05,
+    "fim": 35.59
+  },
+  {
+    "palavra": "a",
+    "inicio": 35.59,
+    "fim": 35.67
+  },
+  {
+    "palavra": "mysterious",
+    "inicio": 35.67,
+    "fim": 36.09
+  },
+  {
+    "palavra": "gunshot",
+    "inicio": 36.09,
+    "fim": 36.75
+  },
+  {
+    "palavra": "rang",
+    "inicio": 36.75,
+    "fim": 37.07
+  },
+  {
+    "palavra": "out",
+    "inicio": 37.07,
+    "fim": 37.31
+  },
+  {
+    "palavra": "in",
+    "inicio": 37.31,
+    "fim": 37.49
+  },
+  {
+    "palavra": "his",
+    "inicio": 37.49,
+    "fim": 37.59
+  },
+  {
+    "palavra": "bedroom.",
+    "inicio": 37.59,
+    "fim": 37.93
+  },
+  {
+    "palavra": "Skeptics",
+    "inicio": 39.41,
+    "fim": 39.83
+  },
+  {
+    "palavra": "claimed",
+    "inicio": 39.83,
+    "fim": 40.11
+  },
+  {
+    "palavra": "he",
+    "inicio": 40.11,
+    "fim": 40.37
+  },
+  {
+    "palavra": "was",
+    "inicio": 40.37,
+    "fim": 40.53
+  },
+  {
+    "palavra": "staging",
+    "inicio": 40.53,
+    "fim": 40.95
+  },
+  {
+    "palavra": "these",
+    "inicio": 40.95,
+    "fim": 41.25
+  },
+  {
+    "palavra": "injuries",
+    "inicio": 41.25,
+    "fim": 41.61
+  },
+  {
+    "palavra": "for",
+    "inicio": 41.61,
+    "fim": 41.85
+  },
+  {
+    "palavra": "attention,",
+    "inicio": 41.85,
+    "fim": 42.21
+  },
+  {
+    "palavra": "but",
+    "inicio": 42.21,
+    "fim": 42.85
+  },
+  {
+    "palavra": "on",
+    "inicio": 42.85,
+    "fim": 43.01
+  },
+  {
+    "palavra": "a",
+    "inicio": 43.01,
+    "fim": 43.09
+  },
+  {
+    "palavra": "freezing",
+    "inicio": 43.09,
+    "fim": 43.45
+  },
+  {
+    "palavra": "December",
+    "inicio": 43.45,
+    "fim": 43.87
+  },
+  {
+    "palavra": "day,",
+    "inicio": 43.87,
+    "fim": 44.47
+  },
+  {
+    "palavra": "Kaspar",
+    "inicio": 44.71,
+    "fim": 45.17
+  },
+  {
+    "palavra": "staggered",
+    "inicio": 45.17,
+    "fim": 45.85
+  },
+  {
+    "palavra": "home",
+    "inicio": 45.85,
+    "fim": 46.09
+  },
+  {
+    "palavra": "bleeding",
+    "inicio": 46.09,
+    "fim": 46.45
+  },
+  {
+    "palavra": "heavily.",
+    "inicio": 46.45,
+    "fim": 46.89
+  },
+  {
+    "palavra": "He",
+    "inicio": 46.89,
+    "fim": 47.77
+  },
+  {
+    "palavra": "claimed",
+    "inicio": 47.77,
+    "fim": 48.05
+  },
+  {
+    "palavra": "a",
+    "inicio": 48.05,
+    "fim": 48.19
+  },
+  {
+    "palavra": "stranger",
+    "inicio": 48.19,
+    "fim": 48.57
+  },
+  {
+    "palavra": "stabbed",
+    "inicio": 48.57,
+    "fim": 49.01
+  },
+  {
+    "palavra": "his",
+    "inicio": 49.01,
+    "fim": 49.27
+  },
+  {
+    "palavra": "chest",
+    "inicio": 49.27,
+    "fim": 49.67
+  },
+  {
+    "palavra": "in",
+    "inicio": 49.67,
+    "fim": 49.87
+  },
+  {
+    "palavra": "a",
+    "inicio": 49.87,
+    "fim": 49.97
+  },
+  {
+    "palavra": "park.",
+    "inicio": 49.97,
+    "fim": 50.47
+  },
+  {
+    "palavra": "Searching",
+    "inicio": 50.97,
+    "fim": 51.33
+  },
+  {
+    "palavra": "the",
+    "inicio": 51.33,
+    "fim": 51.45
+  },
+  {
+    "palavra": "snow,",
+    "inicio": 51.45,
+    "fim": 51.87
+  },
+  {
+    "palavra": "police",
+    "inicio": 51.87,
+    "fim": 52.11
+  },
+  {
+    "palavra": "found",
+    "inicio": 52.11,
+    "fim": 52.49
+  },
+  {
+    "palavra": "a",
+    "inicio": 52.49,
+    "fim": 52.73
+  },
+  {
+    "palavra": "violet",
+    "inicio": 52.73,
+    "fim": 53.13
+  },
+  {
+    "palavra": "purse",
+    "inicio": 53.13,
+    "fim": 53.57
+  },
+  {
+    "palavra": "containing",
+    "inicio": 53.57,
+    "fim": 54.03
+  },
+  {
+    "palavra": "a",
+    "inicio": 54.03,
+    "fim": 54.35
+  },
+  {
+    "palavra": "cryptic",
+    "inicio": 54.35,
+    "fim": 54.81
+  },
+  {
+    "palavra": "note",
+    "inicio": 54.81,
+    "fim": 55.09
+  },
+  {
+    "palavra": "written",
+    "inicio": 55.09,
+    "fim": 55.59
+  },
+  {
+    "palavra": "entirely",
+    "inicio": 55.59,
+    "fim": 56.27
+  },
+  {
+    "palavra": "in",
+    "inicio": 56.27,
+    "fim": 56.61
+  },
+  {
+    "palavra": "mirror-writing.",
+    "inicio": 56.61,
+    "fim": 58.11
+  },
+  {
+    "palavra": "Three",
+    "inicio": 58.11,
+    "fim": 58.29
+  },
+  {
+    "palavra": "days",
+    "inicio": 58.29,
+    "fim": 58.51
+  },
+  {
+    "palavra": "later,",
+    "inicio": 58.51,
+    "fim": 59.17
+  },
+  {
+    "palavra": "Kaspar",
+    "inicio": 59.17,
+    "fim": 59.53
+  },
+  {
+    "palavra": "was",
+    "inicio": 59.53,
+    "fim": 59.81
+  },
+  {
+    "palavra": "dead.",
+    "inicio": 59.81,
+    "fim": 60.25
+  },
+  {
+    "palavra": "Modern",
+    "inicio": 61.01,
+    "fim": 61.33
+  },
+  {
+    "palavra": "DNA",
+    "inicio": 61.33,
+    "fim": 61.69
+  },
+  {
+    "palavra": "disproved",
+    "inicio": 61.69,
+    "fim": 62.31
+  },
+  {
+    "palavra": "royal",
+    "inicio": 62.31,
+    "fim": 62.65
+  },
+  {
+    "palavra": "blood,",
+    "inicio": 62.65,
+    "fim": 63.27
+  },
+  {
+    "palavra": "leaving",
+    "inicio": 63.27,
+    "fim": 63.67
+  },
+  {
+    "palavra": "one",
+    "inicio": 63.67,
+    "fim": 64.07
+  },
+  {
+    "palavra": "terrifying",
+    "inicio": 64.07,
+    "fim": 64.61
+  },
+  {
+    "palavra": "question:",
+    "inicio": 64.61,
+    "fim": 65.27
+  },
+  {
+    "palavra": "Did",
+    "inicio": 65.95,
+    "fim": 66.09
+  },
+  {
+    "palavra": "a",
+    "inicio": 66.09,
+    "fim": 66.23
+  },
+  {
+    "palavra": "desperate",
+    "inicio": 66.23,
+    "fim": 66.59
+  },
+  {
+    "palavra": "liar",
+    "inicio": 66.59,
+    "fim": 67.01
+  },
+  {
+    "palavra": "accidentally",
+    "inicio": 67.01,
+    "fim": 67.67
+  },
+  {
+    "palavra": "stab",
+    "inicio": 67.67,
+    "fim": 68.15
+  },
+  {
+    "palavra": "himself",
+    "inicio": 68.15,
+    "fim": 68.45
+  },
+  {
+    "palavra": "too",
+    "inicio": 68.45,
+    "fim": 68.77
+  },
+  {
+    "palavra": "deep,",
+    "inicio": 68.77,
+    "fim": 68.99
+  },
+  {
+    "palavra": "or",
+    "inicio": 68.99,
+    "fim": 69.63
+  },
+  {
+    "palavra": "was",
+    "inicio": 69.63,
+    "fim": 69.91
+  },
+  {
+    "palavra": "he",
+    "inicio": 69.91,
+    "fim": 70.13
+  },
+  {
+    "palavra": "hunted?",
+    "inicio": 70.13,
+    "fim": 70.51
+  }
+]

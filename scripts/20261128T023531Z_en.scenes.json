@@ -1,0 +1,231 @@
+[
+  {
+    "n": 1,
+    "texto": "A teenager trapped his whole life in a tiny,",
+    "inicio": 0.0,
+    "fim": 3.17,
+    "duracao": 3.17,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A disheveled young man sitting on a thin layer of straw in a dark, claustrophobic stone cell. A single narrow beam of light illuminates his dirty 19th-century peasant clothes. Cinematic atmosphere, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "dark cell stumbled into the city, barely able to speak beyond a few",
+    "inicio": 3.17,
+    "fim": 8.27,
+    "duracao": 5.1,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A confused teenager in ragged 1820s clothing stumbling across a cobblestone square in old Nuremberg. Half-timbered houses, morning fog, and distant silhouettes of townspeople in the background. Historical realism, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "repeated words. Police locked him in a tower as a vagrant,",
+    "inicio": 8.27,
+    "fim": 12.03,
+    "duracao": 3.76,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. The massive, weathered stone base of a medieval tower in Germany. A heavy oak door with iron hinges is bolted shut. Overcast sky, 19th-century urban architectural details, moody lighting, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "but his story soon exposed a terrifying nightmare.",
+    "inicio": 12.03,
+    "fim": 16.73,
+    "duracao": 4.7,
+    "visual": {
+      "real": {
+        "nome": "Hauser Kreul.jpg",
+        "descricao": "Kaspar Hauser",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hauser_Kreul.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Johann Lorenz Kreul"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A close-up of a 19th-century oil portrait of a mysterious young man with curly hair and a melancholic gaze. Soft candlelight, brushstroke textures, historical German aesthetic, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "Every morning, a masked stranger had left rye bread and water beside his straw bed,",
+    "inicio": 16.73,
+    "fim": 21.91,
+    "duracao": 5.18,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A mysterious hand wearing a dark leather glove placing a loaf of coarse rye bread and a clay water jug on a dirty straw mat. Dim, moody lighting in a dungeon, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "taught him how to walk, and finally dumped him in Nuremberg carrying two letters.",
+    "inicio": 21.91,
+    "fim": 27.69,
+    "duracao": 5.78,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. The historic city gates of Nuremberg at dawn, 1828. A lone figure in the distance stands near the stone archway, holding two folded white letters with red wax seals. Foggy atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "Kaspar became an overnight sensation, but relentless violence stalked him.",
+    "inicio": 27.69,
+    "fim": 32.19,
+    "duracao": 4.5,
+    "visual": {
+      "real": {
+        "nome": "Kaspar hauser denkmal.jpg",
+        "descricao": "Das Denkmal wurde im Jahr 1981 in Ansbach (Bayern) errichtet und zeigt das \"Kind von Europa\". Hauser ist vordergründig als Findling (1828) dargestellt. Im Hinte",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kaspar_hauser_denkmal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Friedrich Schelle"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A bronze statue of a young man standing in a German city square. 19th-century townhouses in the background, soft daylight, low angle shot, historical monument style, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "First, a blade slashed his forehead.",
+    "inicio": 32.19,
+    "fim": 35.05,
+    "duracao": 2.86,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A close-up of a sharp, silver straight razor resting on a dark wooden table next to a white linen cloth with faint stains. Flickering candlelight, 19th-century interior setting, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "Then, a mysterious gunshot rang out in his bedroom.",
+    "inicio": 35.05,
+    "fim": 39.41,
+    "duracao": 4.36,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A puff of white gunpowder smoke hanging in the air of a 19th-century bedroom. A flintlock pistol lies on a patterned rug near a heavy wooden bed. Dramatic shadows, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "Skeptics claimed he was staging these injuries for attention, but on a freezing December day,",
+    "inicio": 39.41,
+    "fim": 44.71,
+    "duracao": 5.3,
+    "visual": {
+      "real": {
+        "nome": "Mill pencil drawing by Kaspar Hauser, 1829.jpg",
+        "descricao": "pencil drawing by Kaspar Hauser",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mill_pencil_drawing_by_Kaspar_Hauser%2C_1829.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Kaspar Hauser"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A detailed 19th-century pencil drawing of a water mill on parchment paper. A wooden desk with a quill and inkwell nearby. Soft, natural light from a window, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Kaspar staggered home bleeding heavily.",
+    "inicio": 44.71,
+    "fim": 46.89,
+    "duracao": 2.18,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A trail of deep footprints in thick, fresh snow leading toward a glowing window of a Bavarian house at night. Cold blue moonlight, winter 1833 atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "He claimed a stranger stabbed his chest in a park.",
+    "inicio": 46.89,
+    "fim": 50.97,
+    "duracao": 4.08,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A desolate, snow-covered public park in Ansbach during a winter twilight. Bare, twisted tree branches against a grey sky, a discarded dark wool cloak lying on the frozen ground, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "Searching the snow, police found a violet purse containing a cryptic note written entirely",
+    "inicio": 50.97,
+    "fim": 56.27,
+    "duracao": 5.3,
+    "visual": {
+      "real": {
+        "nome": "Spiegelschriftzettel von Kaspar Hauser.jpg",
+        "descricao": "Penciled note in mirror writing by Kaspar Hauser. Translation: Hauser will be able to tell you quite precisely how I look and from where I am. To save Hauser th",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Spiegelschriftzettel_von_Kaspar_Hauser.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Kaspar Hauser"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A piece of old, yellowed paper with mysterious mirror-writing in ink. A small violet silk purse lies next to it on a wooden surface. 19th-century document style, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "in mirror-writing. Three days later, Kaspar was dead.",
+    "inicio": 56.27,
+    "fim": 61.01,
+    "duracao": 4.74,
+    "visual": {
+      "real": {
+        "nome": "Kaspar hauser grab.jpg",
+        "descricao": "Grab von Kaspar Hauser",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kaspar_hauser_grab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Michael Zaschka, Mainz / Fulda"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A weathered stone grave in an old German cemetery. Overgrown ivy, winter mist, 19th-century funerary art, solemn and mysterious atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "Modern DNA disproved royal blood, leaving one terrifying question:",
+    "inicio": 61.01,
+    "fim": 65.95,
+    "duracao": 4.94,
+    "visual": {
+      "real": {
+        "nome": "StephanieB.jpg",
+        "descricao": "Stéphanie de Beauharnais",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/StephanieB.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "?"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A formal 19th-century portrait of a noblewoman in a high-collared silk dress and jewels. Elegant palace interior background, royal and sophisticated aesthetic, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "Did a desperate liar accidentally stab himself too deep,",
+    "inicio": 65.95,
+    "fim": 68.99,
+    "duracao": 3.04,
+    "visual": {
+      "real": null,
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. An ornate 19th-century dagger with a wooden handle lying on a polished floorboard. A knocked-over chair and a guttering candle create long, eerie shadows in the room, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "or was he hunted?",
+    "inicio": 68.99,
+    "fim": 71.11,
+    "duracao": 2.12,
+    "visual": {
+      "real": {
+        "nome": "Luise-Karoline-von-Hochberg.jpg",
+        "descricao": "Portrait of Louise Caroline of Hochberg (1768-1820), wife of Charles Frederick, Grand Duke of Baden (1728-1811)",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Luise-Karoline-von-Hochberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Johann Heinrich Schröder"
+      },
+      "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A silhouette of a man in a long coat and top hat watching from behind a stone pillar in a foggy 19th-century alleyway. Mystery, suspense, cinematic atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  }
+]
