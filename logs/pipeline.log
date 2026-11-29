@@ -1,71 +1,3 @@
-13:17:02 [video_builder] INFO: Cena 4/17 (imagem, 2.6s)
-13:17:06 [video_builder] INFO: Cena 5/17 (imagem, 4.0s)
-13:17:12 [video_builder] INFO: Cena 6/17 (imagem, 4.3s)
-13:17:18 [video_builder] INFO: Cena 7/17 (imagem, 4.1s)
-13:17:24 [video_builder] INFO: Cena 8/17 (imagem, 3.7s)
-13:17:29 [video_builder] INFO: Cena 9/17 (imagem, 2.6s)
-13:17:33 [video_builder] INFO: Cena 10/17 (imagem, 5.2s)
-13:17:40 [video_builder] INFO: Cena 11/17 (imagem, 5.4s)
-13:17:47 [video_builder] INFO: Cena 12/17 (imagem, 5.9s)
-13:17:56 [video_builder] INFO: Cena 13/17 (imagem, 3.8s)
-13:18:01 [video_builder] INFO: Cena 14/17 (imagem, 5.0s)
-13:18:08 [video_builder] INFO: Cena 15/17 (imagem, 5.4s)
-13:18:15 [video_builder] INFO: Cena 16/17 (imagem, 3.3s)
-13:18:20 [video_builder] INFO: Cena 17/17 (imagem, 1.6s)
-13:18:23 [video_builder] INFO: Música: trilha_02.mp3
-13:19:34 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261107T024148Z_en.mp4 (68.7s)
-13:19:34 [produzir] INFO: ✅ Pronto: The Secret Code Found on a Dead Man's Body
-17:44:11 [ciclo] INFO: — ciclo 07/11 17:44 —
-21:18:19 [ciclo] INFO: — ciclo 07/11 21:18 —
-21:18:19 [ciclo] ERROR: Falha ao publicar en youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-21:19:11 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/Dfdc5dSuGKD/
-04:03:09 [ciclo] INFO: — ciclo 08/11 04:03 —
-04:03:09 [ciclo] INFO: Fila PT vazia — gerando roteiro
-04:03:09 [scriptwriter] INFO: Escrevendo roteiro: O desaparecimento de Amelia Earhart sobre o Pacífico
-04:03:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:03:28 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5504→433 tokens, US$0.0000, 19.5s
-04:03:28 [scriptwriter] INFO: Editando para retenção...
-04:04:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:04:07 [llm] INFO: gemini/gemini-3.5-flash [critica] 523→332 tokens, US$0.0000, 38.7s
-04:04:07 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 5, 'climax': 4, 'final': 6}
-04:04:07 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-04:04:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-04:04:12 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-04:04:21 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:04:21 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5399→990 tokens, US$0.0000, 9.0s
-04:04:21 [scriptwriter] INFO: Checagem 1: 14 frases, 1 com problema, 1 para conferir
-04:04:21 [scriptwriter] INFO: Corrigindo:
-- "Só que o combustível acabou e o sinal de rádio silenciou." → sem_base: As fontes fornecidas mencionam o desaparecimento, mas não trazem detalhes técnicos sobre o fim do combustível ou o silêncio do rádio.
-04:04:30 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:04:30 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5265→261 tokens, US$0.0000, 8.9s
-04:04:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:04:51 [llm] INFO: gemini/gemini-3.5-flash [provas] 5384→863 tokens, US$0.0000, 20.3s
-04:04:51 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 1 para conferir
-04:04:51 [scriptwriter] INFO: Roteiro salvo: 162 palavras, 937 caracteres, confiança media
-04:04:51 [ciclo] INFO: Fila EN vazia — gerando roteiro
-04:04:51 [researcher] INFO: Tema escolhido (en): The Voynich Manuscript, the book no one can read
 04:04:52 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 04:04:52 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 163→223 tokens, US$0.0000, 1.0s
 04:04:52 [researcher] INFO: Fontes: Voynich manuscript (en)
@@ -3998,3 +3930,71 @@ AttributeError: 'list' object has no attribute 'get'
 03:46:44 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
 03:46:44 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
 03:46:44 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+15:37:26 [ciclo] INFO: — ciclo 29/11 15:37 —
+15:37:26 [ciclo] INFO: Aprovado automaticamente: Por que a tumba do primeiro imperador chinês é intocada
+15:37:26 [ciclo] INFO: Vídeo PT de hoje: Por que a tumba do primeiro imperador chinês é intocada
+15:37:26 [ciclo] WARNING: Sem vídeo EN hoje
+15:37:26 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
+15:37:27 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1085 caracteres, restam só 771) — usando a voz do Gemini
+15:37:27 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+15:37:53 [produzir] ERROR: Falhou na etapa narração
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
+    audio, alinhamento = elevenlabs(texto, meta["lang"])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
+    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
+pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
+    fn()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
+    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
+                                                           ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
+    gemini_tts(texto, meta["lang"], bruto)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
+    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+15:37:53 [produzir] ERROR: Falha ao produzir 20261129T064408Z_pt (segue para o próximo)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
+    audio, alinhamento = elevenlabs(texto, meta["lang"])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
+    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
+pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
+    produzir(sid, ate="plano visual" if sem_imagens else None)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
+    fn()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
+    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
+                                                           ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
+    gemini_tts(texto, meta["lang"], bruto)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
+    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+15:37:53 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
+15:37:54 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+15:37:54 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+15:37:54 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+15:37:54 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+15:37:54 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
+15:37:54 [produzir] INFO: Adiantado até 'plano visual': O sequestrador de avião que evaporou no ar
+15:37:54 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
+15:37:54 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
+15:37:54 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
