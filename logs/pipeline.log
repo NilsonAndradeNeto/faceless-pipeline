@@ -1,105 +1,3 @@
-04:04:52 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-04:04:52 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 163→223 tokens, US$0.0000, 1.0s
-04:04:52 [researcher] INFO: Fontes: Voynich manuscript (en)
-04:04:52 [scriptwriter] INFO: Escrevendo roteiro: The Voynich Manuscript, the book no one can read
-04:05:09 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:05:09 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2945→359 tokens, US$0.0000, 17.0s
-04:05:09 [scriptwriter] INFO: Editando para retenção...
-04:05:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-04:05:19 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-04:05:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:05:31 [llm] INFO: gemini/gemini-3-flash-preview [critica] 480→302 tokens, US$0.0000, 11.3s
-04:05:31 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 6, 'final': 7}
-04:05:31 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-04:05:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-04:05:33 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-04:05:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:05:43 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2802→896 tokens, US$0.0000, 9.7s
-04:05:43 [scriptwriter] INFO: Checagem 1: 11 frases, 2 com problema, 0 para conferir
-04:05:43 [scriptwriter] INFO: Corrigindo:
-- "There are two hundred forty pages of smooth iron gall ink with zero corrections, zero hesitations, and absolutely no punctuation." → contradiz: A fonte afirma que não há pontuação óbvia e que a escrita flui sem atrasos, mas contradiz a ideia de 'zero correções' ao mencionar que partes do texto e desenhos foram modificados/retocados com tinta mais escura sobre uma escrita anterior.
-- "In the 1600s, a Prague alchemist dedicated his life to solving it and failed." → sem_base: A fonte confirma que Georg Baresch era um alquimista de Praga do século XVII e o primeiro proprietário confirmado, mas não afirma que ele 'dedicou a vida' a resolvê-lo.
-04:05:53 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:05:53 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2784→254 tokens, US$0.0000, 10.3s
-04:06:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:06:15 [llm] INFO: gemini/gemini-3.5-flash [provas] 2810→775 tokens, US$0.0000, 22.0s
-04:06:15 [scriptwriter] INFO: Checagem 2: 12 frases, 0 com problema, 0 para conferir
-04:06:15 [scriptwriter] INFO: Roteiro salvo: 191 palavras, 1155 caracteres, confiança alta
-13:34:30 [ciclo] INFO: — ciclo 08/11 13:34 —
-13:34:30 [ciclo] INFO: Aprovado automaticamente: O mistério do avião de Amelia Earhart no Pacífico
-13:34:30 [ciclo] INFO: Vídeo PT de hoje: O mistério do avião de Amelia Earhart no Pacífico
-13:34:30 [ciclo] INFO: Aprovado automaticamente: The 600-Year-Old Book That No One Can Read
-13:34:30 [ciclo] INFO: Vídeo EN de hoje: The 600-Year-Old Book That No One Can Read
-13:34:30 [produzir] INFO: ▶ Produzindo: O mistério do avião de Amelia Earhart no Pacífico
-13:34:31 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 937 caracteres, restam só 771) — usando a voz do Gemini
-13:34:50 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 77.9s
-13:34:55 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-13:34:55 [tts] INFO: Legenda alinhada: 107 de 162 palavras batem com o Whisper
-13:34:55 [tts] INFO: Narração pronta (gemini): 77.3s, 162 palavras
-13:34:56 [visual_planner] INFO: 25 imagens reais disponíveis nos artigos-fonte
-13:35:26 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-13:35:26 [llm] INFO: gemini/gemini-3.5-flash [visual] 1891→855 tokens, US$0.0000, 29.6s
-13:35:26 [visual_planner] INFO: 17 cenas (média 4.6s): 5 com imagem real, 12 com IA
-13:35:30 [broll] INFO: Cena  1 (3.0s): ia        Ela pilotava um avião com um tubo de drenagem preso ao própr
-13:35:36 [broll] INFO: Cena  2 (5.5s): ia        Nada parava essa mulher. Quando era criança, Amelia Earhart 
-13:35:41 [broll] INFO: Cena  3 (5.1s): ia        madeira. Levantou com o
-13:35:51 [broll] INFO: Cena  4 (5.1s): ia        lábio sangrando, o vestido
-13:36:03 [broll] INFO: Cena  5 (3.8s): ia        rasgado e sorriu.
-13:36:17 [broll] INFO: Cena  6 (5.1s): ia        Disse que parecia voar.
-13:36:26 [broll] INFO: Cena  7 (5.2s): ia        Anos depois, quando um avião vermelho mergulhou direto na di
-13:36:41 [broll] INFO: Cena  8 (5.6s): ia        dela, ela não correu. Ela sentiu que a aeronave falava com e
-13:36:43 [broll] INFO: Cena  9 (5.1s): wikimedia Em 1937, essa determinação a levou a subir no bimotor Lockhe
-13:36:54 [broll] INFO: Cena 10 (4.3s): ia        Modelo 10 Electra ao lado do navegador Fred Noonan.
-13:37:07 [broll] INFO: Cena 11 (3.1s): ia        O objetivo era dar a volta ao mundo.
-13:37:07 [broll] INFO: Limite de download, aguardando 10s
-13:37:17 [broll] INFO: Limite de download, aguardando 10s
-13:37:27 [broll] INFO: Limite de download, aguardando 10s
-13:37:37 [broll] INFO: Limite de download, aguardando 10s
-13:37:47 [broll] WARNING: Cena 12: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/8/83/Earhart_locat), tentando a próxima
-13:37:55 [broll] INFO: Cena 12 (5.1s): ia        Voaram em direção à ilha Howland, um ponto minúsculo cercado
-13:38:15 [broll] INFO: Cena 13 (4.0s): ia        escuro. Em dois de julho de 1937,
-13:38:25 [broll] INFO: Cena 14 (4.7s): ia        o avião evaporou e sumiu no mar sem deixar um único rastro,
-13:38:36 [broll] INFO: Cena 15 (3.5s): ia        escondendo um mistério sem saída nos seus últimos minutos.
-13:38:37 [broll] INFO: Cena 16 (3.7s): wikimedia Amelia foi declarada morta em 1939.
-13:38:39 [broll] INFO: Cena 17 (6.1s): wikimedia Na sua opinião, eles caíram no Oceano Pacífico ou alcançaram
-13:38:39 [video_builder] INFO: Cena 1/17 (imagem, 3.0s)
-13:38:39 [video_builder] INFO: Encoder: x264
-13:38:42 [video_builder] INFO: Cena 2/17 (imagem, 5.5s)
-13:38:46 [video_builder] INFO: Cena 3/17 (imagem, 5.1s)
-13:38:51 [video_builder] INFO: Cena 4/17 (imagem, 5.1s)
-13:38:55 [video_builder] INFO: Cena 5/17 (imagem, 3.8s)
-13:38:59 [video_builder] INFO: Cena 6/17 (imagem, 5.1s)
-13:39:03 [video_builder] INFO: Cena 7/17 (imagem, 5.2s)
-13:39:08 [video_builder] INFO: Cena 8/17 (imagem, 5.6s)
-13:39:13 [video_builder] INFO: Cena 9/17 (imagem, 5.1s)
-13:39:17 [video_builder] INFO: Cena 10/17 (imagem, 4.3s)
-13:39:20 [video_builder] INFO: Cena 11/17 (imagem, 3.1s)
-13:39:23 [video_builder] INFO: Cena 12/17 (imagem, 5.1s)
-13:39:27 [video_builder] INFO: Cena 13/17 (imagem, 4.0s)
-13:39:31 [video_builder] INFO: Cena 14/17 (imagem, 4.7s)
-13:39:35 [video_builder] INFO: Cena 15/17 (imagem, 3.5s)
-13:39:38 [video_builder] INFO: Cena 16/17 (imagem, 3.7s)
-13:39:41 [video_builder] INFO: Cena 17/17 (imagem, 6.1s)
-13:39:47 [video_builder] INFO: Música: trilha_04.mp3
-13:40:33 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261104T025901Z_pt.mp4 (77.9s)
-13:40:33 [produzir] INFO: ✅ Pronto: O mistério do avião de Amelia Earhart no Pacífico
-13:40:33 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-13:40:33 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1155 caracteres, restam só 771) — usando a voz do Gemini
-13:40:52 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 77.4s
-13:40:56 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-13:40:56 [tts] INFO: Legenda alinhada: 183 de 191 palavras batem com o Whisper
-13:40:56 [tts] WARNING: Cortando 6.2s de fala extra no início do áudio do Gemini
-13:40:56 [tts] INFO: Narração pronta (gemini): 70.8s, 191 palavras
-13:40:56 [visual_planner] INFO: 17 imagens reais disponíveis nos artigos-fonte
-13:41:21 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-13:41:21 [llm] INFO: gemini/gemini-3.5-flash [visual] 1337→1125 tokens, US$0.0000, 24.7s
-13:41:21 [visual_planner] INFO: 17 cenas (média 4.2s): 11 com imagem real, 6 com IA
-13:41:21 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-13:41:22 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-13:41:22 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-13:41:22 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-13:41:22 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-18:00:38 [ciclo] INFO: — ciclo 08/11 18:00 —
 18:00:38 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
 18:00:38 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
 18:00:38 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
@@ -3998,3 +3896,105 @@ KeyError: 'content'
 15:37:54 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
 15:37:54 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
 15:37:54 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+22:12:59 [ciclo] INFO: — ciclo 29/11 22:12 —
+22:12:59 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
+22:12:59 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1085 caracteres, restam só 771) — usando a voz do Gemini
+22:12:59 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+22:13:27 [produzir] ERROR: Falhou na etapa narração
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
+    audio, alinhamento = elevenlabs(texto, meta["lang"])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
+    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
+pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
+    fn()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
+    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
+                                                           ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
+    gemini_tts(texto, meta["lang"], bruto)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
+    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+22:13:27 [produzir] ERROR: Falha ao produzir 20261129T064408Z_pt (segue para o próximo)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
+    audio, alinhamento = elevenlabs(texto, meta["lang"])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
+    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
+pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
+    produzir(sid, ate="plano visual" if sem_imagens else None)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
+    fn()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
+    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
+                                                           ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
+    gemini_tts(texto, meta["lang"], bruto)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
+    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+22:13:27 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
+22:13:31 [broll] INFO: Cena  1 (5.3s): ia        Imagine encontrar uma pedra que diz que há dois milhões ente
+22:13:34 [broll] INFO: Cena  2 (4.2s): ia        mas no segundo em que você a toca, o oceano tenta te matar.
+22:13:38 [broll] INFO: Cena  3 (5.1s): ia        Em 1795, Daniel McGinnis viu algo estranho em um carvalho na
+22:13:48 [broll] INFO: Cena  4 (5.3s): ia        Escócia e começou a cavar. O que ele encontrou desafia a lóg
+22:13:58 [broll] INFO: Cena  5 (4.0s): ia        A cada três metros, plataformas maciças de carvalho bloqueav
+22:14:36 [broll] INFO: Cena  6 (3.6s): ia        como se protegessem um segredo proibido.
+22:15:00 [broll] INFO: Cena  7 (5.4s): ia        Quando finalmente chegaram aos vinte e sete metros, acharam 
+22:15:16 [broll] INFO: Cena  8 (5.0s): ia        Mas era uma armadilha. Canais ocultos inundaram o poço com á
+22:15:42 [broll] INFO: Cena  9 (5.1s): ia        tornando o resgate impossível. Décadas de buscas desesperada
+22:15:52 [broll] INFO: Cena 10 (3.1s): ia        apenas elos de ouro e fibra de coco.
+22:16:28 [broll] INFO: Cena 11 (4.1s): ia        Mas o choque real veio a quarenta metros de profundidade.
+22:16:38 [broll] INFO: Cena 12 (3.9s): ia        Uma broca perfurou um domo de concreto e trouxe algo impossí
+22:16:49 [broll] INFO: Cena 13 (4.8s): ia        um minúsculo fragmento de pele de carneiro com letras escrit
+22:16:59 [broll] INFO: Cena 14 (5.0s): ia        Alguém criou um sistema complexo para esconder tesouros ou m
+22:17:11 [broll] INFO: Cena 15 (4.6s): ia        Quem teria tanto poder e medo para enterrar algo assim sob c
+22:17:20 [broll] INFO: Cena 16 (5.3s): ia        O que você acha que vale tanto esforço para nunca ser descob
+22:17:20 [video_builder] INFO: Cena 1/16 (imagem, 5.3s)
+22:17:20 [video_builder] INFO: Encoder: x264
+22:17:24 [video_builder] INFO: Cena 2/16 (imagem, 4.2s)
+22:17:27 [video_builder] INFO: Cena 3/16 (imagem, 5.1s)
+22:17:32 [video_builder] INFO: Cena 4/16 (imagem, 5.3s)
+22:17:36 [video_builder] INFO: Cena 5/16 (imagem, 4.0s)
+22:17:40 [video_builder] INFO: Cena 6/16 (imagem, 3.6s)
+22:17:43 [video_builder] INFO: Cena 7/16 (imagem, 5.4s)
+22:17:47 [video_builder] INFO: Cena 8/16 (imagem, 5.0s)
+22:17:51 [video_builder] INFO: Cena 9/16 (imagem, 5.1s)
+22:17:56 [video_builder] INFO: Cena 10/16 (imagem, 3.1s)
+22:17:58 [video_builder] INFO: Cena 11/16 (imagem, 4.1s)
+22:18:02 [video_builder] INFO: Cena 12/16 (imagem, 3.9s)
+22:18:05 [video_builder] INFO: Cena 13/16 (imagem, 4.8s)
+22:18:09 [video_builder] INFO: Cena 14/16 (imagem, 5.0s)
+22:18:13 [video_builder] INFO: Cena 15/16 (imagem, 4.6s)
+22:18:17 [video_builder] INFO: Cena 16/16 (imagem, 5.3s)
+22:18:21 [video_builder] INFO: Música: trilha_07.mp3
+22:19:03 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261125T040220Z_pt.mp4 (73.7s)
+22:19:03 [produzir] INFO: ✅ Pronto: O segredo mortal do Poço do Dinheiro
+22:19:03 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
+22:19:18 [broll] INFO: Cena  7 (5.1s): ia        Ele caminhou até a última fileira, pediu um uísque e entrego
+22:19:41 [broll] WARNING: @cf/black-forest-labs/flux-2-klein-4b falhou (500): {"errors":[{"message":"AiError: AiError: Internal server error (acdccfac-b224-46ff-a3f3-6da81099796a)","code":3043}],"success":false,"result":{},"mess
+22:19:46 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+22:19:46 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+22:19:46 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+22:19:46 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+22:19:46 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
+22:19:46 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
+22:19:46 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo

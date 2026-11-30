@@ -4,7 +4,17 @@
     "script": "20261129T064408Z_pt",
     "titulo": "Por que a tumba do primeiro imperador chinês é intocada",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "tiktok": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
   },
   "en": {
     "script": null,
