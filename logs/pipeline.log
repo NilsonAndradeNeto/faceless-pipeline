@@ -1,67 +1,3 @@
-18:00:38 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-18:00:38 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-18:00:38 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-18:00:38 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-18:00:39 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-18:00:39 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-18:00:39 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-18:00:39 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-21:41:35 [ciclo] INFO: — ciclo 08/11 21:41 —
-21:41:35 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-21:41:36 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-21:41:36 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-21:41:36 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-21:41:36 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-21:41:36 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-21:41:36 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-21:41:36 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-21:41:36 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
-04:48:02 [ciclo] INFO: — ciclo 09/11 04:48 —
-04:48:02 [ciclo] INFO: Fila PT vazia — gerando roteiro
 04:48:02 [researcher] INFO: Tema escolhido (pt): Mary Celeste: o navio encontrado intacto e sem ninguém a bordo
 04:48:03 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 04:48:03 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 166→176 tokens, US$0.0000, 1.2s
@@ -3998,3 +3934,67 @@ KeyError: 'content'
 22:19:46 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
 22:19:46 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
 22:19:46 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+08:20:55 [ciclo] INFO: — ciclo 30/11 08:20 —
+08:20:55 [ciclo] INFO: Fila PT vazia — gerando roteiro
+08:20:55 [researcher] INFO: Tema escolhido (pt): Os três faroleiros que sumiram das Ilhas Flannan
+08:20:56 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+08:20:56 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 164→284 tokens, US$0.0000, 1.3s
+08:20:57 [researcher] INFO: Fontes: Flannan Isles Lighthouse (en), Hébridas Exteriores (pt)
+08:20:57 [scriptwriter] INFO: Escrevendo roteiro: Os três faroleiros que sumiram das Ilhas Flannan
+08:22:28 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+08:22:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:22:42 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5254→431 tokens, US$0.0000, 14.9s
+08:22:42 [scriptwriter] INFO: Editando para retenção...
+08:22:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:22:57 [llm] INFO: gemini/gemini-3.5-flash [critica] 561→322 tokens, US$0.0000, 14.3s
+08:22:57 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+08:22:57 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+08:24:27 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+08:24:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:24:36 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5136→931 tokens, US$0.0000, 9.0s
+08:24:36 [scriptwriter] INFO: Checagem 1: 12 frases, 0 com problema, 1 para conferir
+08:24:36 [scriptwriter] INFO: Roteiro salvo: 171 palavras, 1038 caracteres, confiança media
+08:24:36 [ciclo] INFO: Fila EN vazia — gerando roteiro
+08:24:36 [scriptwriter] INFO: Escrevendo roteiro: The Green Children of Woolpit
+08:24:56 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:24:56 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2860→346 tokens, US$0.0000, 20.0s
+08:24:56 [scriptwriter] INFO: Editando para retenção...
+08:25:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:25:15 [llm] INFO: gemini/gemini-3.5-flash [critica] 468→272 tokens, US$0.0000, 19.4s
+08:25:15 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 7}
+08:25:15 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+08:25:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:25:41 [llm] INFO: gemini/gemini-3.5-flash [provas] 2692→862 tokens, US$0.0000, 26.2s
+08:25:41 [scriptwriter] INFO: Checagem 1: 13 frases, 1 com problema, 1 para conferir
+08:25:41 [scriptwriter] INFO: Corrigindo:
+- "Two medieval chroniclers recorded her story as undeniable history." → contradiz: O roteiro afirma que a história foi registrada como um fato histórico inquestionável ('undeniable history'), mas a fonte indica que os escritos de William de Newburgh eram cercados de dúvidas ('hemmed around with doubts').
+08:27:12 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+08:27:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:27:20 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 2576→224 tokens, US$0.0000, 8.4s
+08:28:50 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+08:29:10 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:29:10 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2696→1058 tokens, US$0.0000, 20.2s
+08:29:10 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 1 para conferir
+08:29:10 [scriptwriter] INFO: Roteiro salvo: 178 palavras, 1045 caracteres, confiança media
+08:29:10 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
+08:29:11 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+08:29:11 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+08:29:11 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+08:29:11 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+08:29:11 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
+08:29:11 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
+08:29:11 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
+08:29:12 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1085 caracteres, restam só 771) — usando a voz do Gemini
+08:29:33 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 86.4s
+08:29:36 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+08:29:36 [tts] INFO: Legenda alinhada: 161 de 176 palavras batem com o Whisper
+08:29:36 [tts] WARNING: Cortando 6.0s de fala extra no início do áudio do Gemini
+08:29:37 [tts] INFO: Narração pronta (gemini): 80.0s, 176 palavras
+08:29:39 [visual_planner] INFO: 25 imagens reais disponíveis nos artigos-fonte
+08:29:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+08:29:49 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+08:30:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+08:30:11 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1684→1103 tokens, US$0.0000, 22.2s
+08:30:11 [visual_planner] INFO: 17 cenas (média 4.7s): 0 com imagem real, 17 com IA
+08:30:11 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
+08:30:11 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo

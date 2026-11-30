@@ -395,3 +395,13 @@
 {"ts": "2026-11-29T03:46:13", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "roteiro", "tokens_entrada": 2860, "tokens_saida": 339, "custo_usd": 0.0, "segundos": 15.9}
 {"ts": "2026-11-29T03:46:29", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "critica", "tokens_entrada": 470, "tokens_saida": 276, "custo_usd": 0.0, "segundos": 15.6}
 {"ts": "2026-11-29T03:46:43", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2696, "tokens_saida": 910, "custo_usd": 0.0, "segundos": 13.9}
+{"ts": "2026-11-30T08:20:56", "provedor": "groq", "modelo": "openai/gpt-oss-120b", "tarefa": "termos_busca", "tokens_entrada": 164, "tokens_saida": 284, "custo_usd": 0.0, "segundos": 1.3}
+{"ts": "2026-11-30T08:22:42", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 5254, "tokens_saida": 431, "custo_usd": 0.0, "segundos": 14.9}
+{"ts": "2026-11-30T08:22:57", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "critica", "tokens_entrada": 561, "tokens_saida": 322, "custo_usd": 0.0, "segundos": 14.3}
+{"ts": "2026-11-30T08:24:36", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 5136, "tokens_saida": 931, "custo_usd": 0.0, "segundos": 9.0}
+{"ts": "2026-11-30T08:24:56", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "roteiro", "tokens_entrada": 2860, "tokens_saida": 346, "custo_usd": 0.0, "segundos": 20.0}
+{"ts": "2026-11-30T08:25:15", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "critica", "tokens_entrada": 468, "tokens_saida": 272, "custo_usd": 0.0, "segundos": 19.4}
+{"ts": "2026-11-30T08:25:41", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2692, "tokens_saida": 862, "custo_usd": 0.0, "segundos": 26.2}
+{"ts": "2026-11-30T08:27:20", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "correcao", "tokens_entrada": 2576, "tokens_saida": 224, "custo_usd": 0.0, "segundos": 8.4}
+{"ts": "2026-11-30T08:29:10", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 2696, "tokens_saida": 1058, "custo_usd": 0.0, "segundos": 20.2}
+{"ts": "2026-11-30T08:30:11", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "visual", "tokens_entrada": 1684, "tokens_saida": 1103, "custo_usd": 0.0, "segundos": 22.2}
