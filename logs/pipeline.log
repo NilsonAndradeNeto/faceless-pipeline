@@ -1,26 +1,3 @@
-17:40:34 [visual_planner] INFO: 16 imagens reais disponíveis nos artigos-fonte
-17:40:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-17:40:59 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-17:41:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:41:19 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1283→1073 tokens, US$0.0000, 20.4s
-17:41:19 [visual_planner] INFO: 14 cenas (média 4.9s): 7 com imagem real, 7 com IA
-17:41:23 [broll] INFO: Cena  1 (5.9s): ia        To claim credit for a murder, a killer mailed newspapers a p
-17:41:27 [broll] INFO: Cena  2 (5.2s): ia        In July 1969, a stranger walked up to a parked car in Vallej
-17:41:31 [broll] INFO: Cena  3 (4.8s): ia        He flashed a light, then opened fire with a nine-millimeter 
-17:41:40 [broll] INFO: Cena  4 (5.8s): ia        Darlene Ferrin died at the hospital, but Michael Mageau surv
-17:41:53 [broll] INFO: Cena  5 (5.2s): ia        Minutes later, a call was placed from a payphone two blocks 
-17:42:01 [broll] INFO: Cena  6 (6.2s): ia        The killer called police himself, claiming credit for her de
-17:42:03 [broll] INFO: Cena  7 (5.1s): wikimedia Then came the letters. Signed with a crosshairs symbol, he d
-17:42:05 [broll] INFO: Cena  8 (3.9s): wikimedia encrypted messages. Police investigated for years,
-17:42:06 [broll] INFO: Cena  9 (3.8s): wikimedia naming former schoolteacher Arthur Leigh Allen as their main
-17:42:19 [broll] INFO: Cena 10 (5.4s): ia        yet never had enough evidence to charge him. But his most ta
-17:42:21 [broll] INFO: Cena 11 (3.3s): wikimedia In 1970, the killer mailed a cipher beginning with the words
-17:42:22 [broll] INFO: Cena 12 (4.6s): wikimedia "My name is..." That code remains completely unsolved.
-17:42:24 [broll] INFO: Cena 13 (4.1s): wikimedia Two of his ciphers are still unbroken, hiding his secret ide
-17:42:25 [broll] INFO: Cena 14 (4.7s): wikimedia Do you think the Zodiac was a genius, or did police just fai
-17:42:25 [video_builder] INFO: Cena 1/14 (imagem, 5.9s)
-17:42:30 [video_builder] INFO: Cena 2/14 (imagem, 5.2s)
-17:42:34 [video_builder] INFO: Cena 3/14 (imagem, 4.8s)
 17:42:38 [video_builder] INFO: Cena 4/14 (imagem, 5.8s)
 17:42:43 [video_builder] INFO: Cena 5/14 (imagem, 5.2s)
 17:42:47 [video_builder] INFO: Cena 6/14 (imagem, 6.2s)
@@ -3998,3 +3975,26 @@ Traceback (most recent call last):
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
 22:42:20 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgY0qNNyTrE/
 22:42:20 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
+15:57:51 [ciclo] INFO: — ciclo 01/12 15:57 —
+15:57:51 [ciclo] WARNING: Sem vídeo PT hoje
+15:57:51 [ciclo] WARNING: Sem vídeo EN hoje
+15:57:51 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
+15:57:52 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+15:57:53 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+15:57:53 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+15:57:53 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+15:57:53 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
+15:57:53 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
+15:57:53 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
+15:57:53 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
+15:57:53 [produzir] INFO: ▶ Produzindo: O mistério dos faroleiros das Ilhas Flannan
+15:57:54 [tts] INFO: ElevenLabs: voz George, 1038 caracteres (restam 10000)
+15:58:00 [tts] INFO: Narração pronta (elevenlabs): 73.4s, 171 palavras
+15:58:01 [visual_planner] INFO: 10 imagens reais disponíveis nos artigos-fonte
+15:58:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+15:58:06 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+15:58:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+15:58:20 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1117→1182 tokens, US$0.0000, 13.9s
+15:58:20 [visual_planner] INFO: 17 cenas (média 4.4s): 3 com imagem real, 14 com IA
+15:58:20 [produzir] INFO: Adiantado até 'plano visual': O mistério dos faroleiros das Ilhas Flannan
+15:58:20 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
