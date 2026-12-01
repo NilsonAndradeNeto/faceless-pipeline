@@ -1,149 +1,3 @@
-04:48:02 [researcher] INFO: Tema escolhido (pt): Mary Celeste: o navio encontrado intacto e sem ninguém a bordo
-04:48:03 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-04:48:03 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 166→176 tokens, US$0.0000, 1.2s
-04:48:04 [researcher] INFO: Fontes: Mary Celeste (en), Mary Celeste (pt)
-04:48:04 [scriptwriter] INFO: Escrevendo roteiro: Mary Celeste: o navio encontrado intacto e sem ninguém a bordo
-04:48:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:48:31 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 4800→422 tokens, US$0.0000, 27.1s
-04:48:31 [scriptwriter] INFO: Editando para retenção...
-04:48:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:48:59 [llm] INFO: gemini/gemini-3.5-flash [critica] 525→346 tokens, US$0.0000, 27.2s
-04:48:59 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 7, 'final': 8}
-04:48:59 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-04:49:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:49:28 [llm] INFO: gemini/gemini-3.5-flash [provas] 4705→1181 tokens, US$0.0000, 29.2s
-04:49:28 [scriptwriter] INFO: Checagem 1: 17 frases, 3 com problema, 0 para conferir
-04:49:28 [scriptwriter] INFO: Corrigindo:
-- "Ao subirem a bordo, os marinheiros esperavam encontrar um massacre terrível." → sem_base: As fontes não mencionam o que a tripulação do Dei Gratia esperava encontrar antes de abordar o navio.
-- "As roupas da tripulação estavam dobradas nos armários." → sem_base: As fontes afirmam apenas que os pertences pessoais não foram mexidos, sem especificar que as roupas estavam dobradas em armários.
-- "O que faria um capitão arremessar a própria bebê no oceano e abandonar um barco perfeitamente intacto?" → sem_base: As fontes não contêm qualquer menção ou teoria de que o capitão tenha jogado a própria filha no oceano.
-04:49:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:49:41 [llm] INFO: gemini/gemini-3.5-flash [correcao] 4674→267 tokens, US$0.0000, 13.5s
-04:50:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:50:02 [llm] INFO: gemini/gemini-3.5-flash [provas] 4682→948 tokens, US$0.0000, 20.5s
-04:50:02 [scriptwriter] INFO: Checagem 2: 16 frases, 1 com problema, 2 para conferir
-04:50:02 [scriptwriter] INFO: Corrigindo:
-- "Nenhum pedido de socorro foi escrito e nenhum corpo jamais foi encontrado." → sem_base: Embora as fontes confirmem que ninguém jamais foi visto de novo, elas não mencionam se houve ou não a escrita de um pedido de socorro.
-04:50:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:50:11 [llm] INFO: gemini/gemini-3.5-flash [correcao] 4549→264 tokens, US$0.0000, 9.4s
-04:50:11 [scriptwriter] INFO: Roteiro salvo: 165 palavras, 968 caracteres, confiança baixa
-04:50:11 [ciclo] INFO: Fila EN vazia — gerando roteiro
-04:50:11 [researcher] INFO: Tema escolhido (en): The Zodiac Killer's unsolved ciphers
-04:50:12 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-04:50:12 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 159→295 tokens, US$0.0000, 0.8s
-04:50:13 [researcher] INFO: Fontes: Zodiac Killer (en)
-04:50:13 [scriptwriter] INFO: Escrevendo roteiro: The Zodiac Killer's unsolved ciphers
-04:50:30 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:50:30 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3204→344 tokens, US$0.0000, 17.9s
-04:50:30 [scriptwriter] INFO: Editando para retenção...
-04:50:55 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:50:55 [llm] INFO: gemini/gemini-3.5-flash [critica] 481→288 tokens, US$0.0000, 24.7s
-04:50:55 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 7}
-04:50:55 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-04:51:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:51:24 [llm] INFO: gemini/gemini-3.5-flash [provas] 3048→1142 tokens, US$0.0000, 28.3s
-04:51:24 [scriptwriter] INFO: Checagem 1: 14 frases, 4 com problema, 0 para conferir
-04:51:24 [scriptwriter] INFO: Corrigindo:
-- "To prove who he was, a killer mailed newspapers a blood-soaked piece of a victim's shirt." → sem_base: A fonte menciona o envio de um retalho da camisa de Paul Stine ('Swatch of Paul Stine's shirt'), mas não afirma que estava 'encharcado de sangue' (blood-soaked) nem que o objetivo expresso era provar quem ele era.
-- "Darlene Ferrin died at the hospital, but Michael Mageau survived four gunshots." → contradiz: A fonte indica que Mageau foi atingido por 3 tiros no total (1 tiro inicial no braço e mais 2 tiros depois), e não 4 tiros.
-- "Minutes later, a payphone rang two blocks from police headquarters." → contradiz: O orelhão não tocou; a polícia recebeu uma ligação feita a partir de um orelhão localizado a dois quarteirões da sede.
-- "The killer called police himself, claiming credit for her death and two Christmas murders." → sem_base: Na ligação telefônica citada na fonte, o assassino disse ter matado 'aquelas crianças no ano passado' ('those kids last year'), sem usar a expressão 'assassinatos de Natal'.
-04:51:27 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-04:51:27 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-04:51:38 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:51:38 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 3130→241 tokens, US$0.0000, 11.1s
-04:51:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-04:51:54 [llm] INFO: gemini/gemini-3.5-flash [provas] 3053→1040 tokens, US$0.0000, 16.4s
-04:51:54 [scriptwriter] INFO: Checagem 2: 14 frases, 0 com problema, 1 para conferir
-04:51:54 [scriptwriter] INFO: Roteiro salvo: 174 palavras, 1041 caracteres, confiança media
-04:51:54 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-04:51:55 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-04:51:55 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-04:51:55 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-04:51:55 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-04:51:55 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-17:33:45 [ciclo] INFO: — ciclo 09/11 17:33 —
-17:33:45 [ciclo] WARNING: 'O mistério do Mary Celeste e a tripulação fantasma' tem frase sem base na fonte — reescrevendo (1/2)
-17:33:45 [scriptwriter] INFO: Escrevendo roteiro: Mary Celeste: o navio encontrado intacto e sem ninguém a bordo
-17:34:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:34:24 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 4800→397 tokens, US$0.0000, 39.3s
-17:34:24 [scriptwriter] INFO: Editando para retenção...
-17:34:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-17:34:31 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-17:34:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:34:50 [llm] INFO: gemini/gemini-3-flash-preview [critica] 510→346 tokens, US$0.0000, 19.5s
-17:34:50 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 8, 'final': 7}
-17:34:50 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-17:34:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-17:34:54 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-17:35:03 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:35:03 [llm] INFO: gemini/gemini-3-flash-preview [provas] 4704→923 tokens, US$0.0000, 8.8s
-17:35:03 [scriptwriter] INFO: Checagem 1: 12 frases, 0 com problema, 0 para conferir
-17:35:03 [scriptwriter] INFO: Roteiro salvo: 187 palavras, 1089 caracteres, confiança alta
-17:35:03 [ciclo] INFO: Aprovado automaticamente: O mistério do navio encontrado sem ninguém a bordo
-17:35:03 [ciclo] INFO: Vídeo PT de hoje: O mistério do navio encontrado sem ninguém a bordo
-17:35:03 [ciclo] INFO: Aprovado automaticamente: The Unbroken Code of the Zodiac Killer
-17:35:03 [ciclo] INFO: Vídeo EN de hoje: The Unbroken Code of the Zodiac Killer
-17:35:03 [produzir] INFO: ▶ Produzindo: O mistério do navio encontrado sem ninguém a bordo
-17:35:04 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1089 caracteres, restam só 771) — usando a voz do Gemini
-17:35:23 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 80.2s
-17:35:27 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-17:35:27 [tts] INFO: Legenda alinhada: 181 de 187 palavras batem com o Whisper
-17:35:27 [tts] WARNING: Cortando 5.7s de fala extra no início do áudio do Gemini
-17:35:28 [tts] INFO: Narração pronta (gemini): 74.3s, 187 palavras
-17:35:29 [visual_planner] INFO: 9 imagens reais disponíveis nos artigos-fonte
-17:35:35 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-17:35:35 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-17:36:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:36:00 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1193→1276 tokens, US$0.0000, 25.8s
-17:36:00 [visual_planner] INFO: 18 cenas (média 4.2s): 7 com imagem real, 11 com IA
-17:36:00 [broll] INFO: Cena  1 (4.4s): wikimedia O Mary Celeste foi encontrado à deriva no meio do Atlântico,
-17:36:04 [broll] INFO: Cena  2 (5.1s): ia        mas o que a tripulação do Dei Gratia viu lá dentro desafia a
-17:36:06 [broll] INFO: Cena  3 (4.2s): wikimedia Em 1872, o capitão Briggs zarpou com sua esposa,
-17:36:18 [broll] INFO: Cena  4 (3.1s): ia        sua filha de dois anos e sete marinheiros.
-17:36:30 [broll] INFO: Cena  5 (3.3s): ia        Semanas depois, o navio foi avistado perto dos Açores,
-17:36:42 [broll] INFO: Cena  6 (3.5s): ia        navegando como um fantasma. Ao subirem a bordo,
-17:36:53 [broll] INFO: Cena  7 (5.2s): ia        o choque foi imediato: a estrutura estava impecável e as vel
-17:37:06 [broll] INFO: Cena  8 (1.7s): ia        Não havia sinal de luta ou pirataria.
-17:37:06 [broll] INFO: Cena  9 (5.5s): wikimedia Os mantimentos eram abundantes para meses e os pertences pes
-17:37:16 [broll] INFO: Cena 10 (5.0s): ia        organizados nas cabines. Até a carga de mil setecentos e um 
-17:37:18 [broll] INFO: Cena 11 (5.3s): wikimedia estava intacta no porão. O mistério atinge o ápice no diário
-17:37:18 [broll] INFO: Cena 12 (3.4s): wikimedia o último registro foi feito dez dias antes.
-17:37:19 [broll] INFO: Cena 13 (4.4s): wikimedia Dez pessoas simplesmente evaporaram sem deixar um único rast
-17:37:32 [broll] INFO: Cena 14 (5.1s): ia        exceto por um detalhe bizarro: o bote salva-vidas sumiu e um
-17:37:43 [broll] INFO: Cena 15 (5.2s): ia        totalmente desmontada. Por que uma família abandonaria um ab
-17:37:57 [broll] INFO: Cena 16 (3.8s): ia        comida farta para se arriscar no oceano impiedoso?
-17:37:59 [broll] INFO: Cena 17 (3.5s): wikimedia Se o navio não estava afundando, o que causou esse pânico?
-17:38:13 [broll] INFO: Cena 18 (3.3s): ia        O que você faria se encontrasse esse navio hoje?
-17:38:13 [video_builder] INFO: Cena 1/18 (imagem, 4.4s)
-17:38:14 [video_builder] INFO: Encoder: x264
-17:38:18 [video_builder] INFO: Cena 2/18 (imagem, 5.1s)
-17:38:23 [video_builder] INFO: Cena 3/18 (imagem, 4.2s)
-17:38:27 [video_builder] INFO: Cena 4/18 (imagem, 3.1s)
-17:38:30 [video_builder] INFO: Cena 5/18 (imagem, 3.3s)
-17:38:33 [video_builder] INFO: Cena 6/18 (imagem, 3.5s)
-17:38:37 [video_builder] INFO: Cena 7/18 (imagem, 5.2s)
-17:38:41 [video_builder] INFO: Cena 8/18 (imagem, 1.7s)
-17:38:44 [video_builder] INFO: Cena 9/18 (imagem, 5.5s)
-17:38:48 [video_builder] INFO: Cena 10/18 (imagem, 5.0s)
-17:38:53 [video_builder] INFO: Cena 11/18 (imagem, 5.3s)
-17:38:58 [video_builder] INFO: Cena 12/18 (imagem, 3.4s)
-17:39:01 [video_builder] INFO: Cena 13/18 (imagem, 4.4s)
-17:39:06 [video_builder] INFO: Cena 14/18 (imagem, 5.1s)
-17:39:10 [video_builder] INFO: Cena 15/18 (imagem, 5.2s)
-17:39:15 [video_builder] INFO: Cena 16/18 (imagem, 3.8s)
-17:39:19 [video_builder] INFO: Cena 17/18 (imagem, 3.5s)
-17:39:22 [video_builder] INFO: Cena 18/18 (imagem, 3.3s)
-17:39:26 [video_builder] INFO: Música: trilha_07.mp3
-17:40:14 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261109T074804Z_pt.mp4 (74.9s)
-17:40:14 [produzir] INFO: ✅ Pronto: O mistério do navio encontrado sem ninguém a bordo
-17:40:14 [produzir] INFO: ▶ Produzindo: The Unbroken Code of the Zodiac Killer
-17:40:15 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1041 caracteres, restam só 771) — usando a voz do Gemini
-17:40:32 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 73.9s
-17:40:34 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-17:40:34 [tts] INFO: Legenda alinhada: 169 de 174 palavras batem com o Whisper
-17:40:34 [tts] WARNING: Cortando 6.1s de fala extra no início do áudio do Gemini
-17:40:34 [tts] INFO: Narração pronta (gemini): 67.4s, 174 palavras
 17:40:34 [visual_planner] INFO: 16 imagens reais disponíveis nos artigos-fonte
 17:40:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
 17:40:59 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
@@ -3998,3 +3852,149 @@ KeyError: 'content'
 08:30:11 [visual_planner] INFO: 17 cenas (média 4.7s): 0 com imagem real, 17 com IA
 08:30:11 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
 08:30:11 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+22:35:09 [ciclo] INFO: — ciclo 30/11 22:35 —
+22:35:09 [ciclo] INFO: Aprovado automaticamente: O mistério dos faroleiros das Ilhas Flannan
+22:35:09 [ciclo] INFO: Vídeo PT de hoje: O mistério dos faroleiros das Ilhas Flannan
+22:35:09 [ciclo] INFO: Aprovado automaticamente: The Green Children Who Emerged from Beneath the Earth
+22:35:09 [ciclo] INFO: Vídeo EN de hoje: The Green Children Who Emerged from Beneath the Earth
+22:35:09 [produzir] INFO: ▶ Produzindo: The Green Children Who Emerged from Beneath the Earth
+22:35:10 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1045 caracteres, restam só 771) — usando a voz do Gemini
+22:35:28 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 73.9s
+22:35:31 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+22:35:31 [tts] INFO: Legenda alinhada: 174 de 178 palavras batem com o Whisper
+22:35:31 [tts] WARNING: Cortando 6.1s de fala extra no início do áudio do Gemini
+22:35:31 [tts] INFO: Narração pronta (gemini): 67.1s, 178 palavras
+22:35:31 [visual_planner] INFO: 2 imagens reais disponíveis nos artigos-fonte
+22:35:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:35:45 [llm] INFO: gemini/gemini-3.5-flash [visual] 801→1060 tokens, US$0.0000, 13.8s
+22:35:45 [visual_planner] INFO: 17 cenas (média 4.0s): 0 com imagem real, 17 com IA
+22:35:49 [broll] INFO: Cena  1 (5.4s): ia        Imagine pulling two crying, bright green children out of a d
+22:35:53 [broll] INFO: Cena  2 (4.6s): ia        England, only to realize they spoke an unknown language.
+22:35:57 [broll] INFO: Cena  3 (5.1s): ia        It was harvest time in the village of Woolpit when villagers
+22:36:08 [broll] INFO: Cena  4 (5.8s): ia        beside a deep trap. For days, they refused all food and bega
+22:36:18 [broll] INFO: Cena  5 (3.0s): ia        someone offered them raw broad beans.
+22:36:28 [broll] INFO: Cena  6 (3.3s): ia        They tore into the pods and ate them eagerly.
+22:36:39 [broll] INFO: Cena  7 (3.5s): ia        A local knight named Sir Richard de Calne took them in.
+22:36:49 [broll] INFO: Cena  8 (3.9s): ia        As they ate regular meals, their green color gradually faded
+22:36:58 [broll] INFO: Cena  9 (3.8s): ia        The boy fell sickly and died soon after baptism.
+22:37:10 [broll] INFO: Cena 10 (4.1s): ia        His sister survived, learned English, and adapted to village
+22:37:21 [broll] INFO: Cena 11 (2.6s): ia        Then, she finally explained where they came from.
+22:37:29 [broll] INFO: Cena 12 (5.0s): ia        She claimed their home was a land where the sun never shone—
+22:37:36 [broll] INFO: Cena 13 (2.9s): ia        of twilight where everything was green.
+22:37:47 [broll] INFO: Cena 14 (4.9s): ia        Following underground bells into a dark cave, they emerged i
+22:37:58 [broll] INFO: Cena 15 (4.4s): ia        Two medieval chroniclers recorded her story, though they wer
+22:38:08 [broll] INFO: Cena 16 (3.1s): ia        Do you believe they really crossed over from a world beneath
+22:38:16 [broll] INFO: Cena 17 (2.4s): ia        or is there another explanation?
+22:38:16 [video_builder] INFO: Cena 1/17 (imagem, 5.4s)
+22:38:17 [video_builder] INFO: Encoder: x264
+22:38:21 [video_builder] INFO: Cena 2/17 (imagem, 4.6s)
+22:38:25 [video_builder] INFO: Cena 3/17 (imagem, 5.1s)
+22:38:30 [video_builder] INFO: Cena 4/17 (imagem, 5.8s)
+22:38:35 [video_builder] INFO: Cena 5/17 (imagem, 3.0s)
+22:38:38 [video_builder] INFO: Cena 6/17 (imagem, 3.3s)
+22:38:41 [video_builder] INFO: Cena 7/17 (imagem, 3.5s)
+22:38:44 [video_builder] INFO: Cena 8/17 (imagem, 3.9s)
+22:38:47 [video_builder] INFO: Cena 9/17 (imagem, 3.8s)
+22:38:51 [video_builder] INFO: Cena 10/17 (imagem, 4.1s)
+22:38:54 [video_builder] INFO: Cena 11/17 (imagem, 2.6s)
+22:38:57 [video_builder] INFO: Cena 12/17 (imagem, 5.0s)
+22:39:01 [video_builder] INFO: Cena 13/17 (imagem, 2.9s)
+22:39:04 [video_builder] INFO: Cena 14/17 (imagem, 4.9s)
+22:39:08 [video_builder] INFO: Cena 15/17 (imagem, 4.4s)
+22:39:12 [video_builder] INFO: Cena 16/17 (imagem, 3.1s)
+22:39:15 [video_builder] INFO: Cena 17/17 (imagem, 2.4s)
+22:39:18 [video_builder] INFO: Música: trilha_02.mp3
+22:40:01 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261129T064557Z_en.mp4 (67.7s)
+22:40:01 [produzir] INFO: ✅ Pronto: The Green Children Who Emerged from Beneath the Earth
+22:40:01 [produzir] INFO: ▶ Produzindo: O mistério dos faroleiros das Ilhas Flannan
+22:40:02 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1038 caracteres, restam só 771) — usando a voz do Gemini
+22:40:02 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+22:40:29 [produzir] ERROR: Falhou na etapa narração
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
+    audio, alinhamento = elevenlabs(texto, meta["lang"])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
+    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
+pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1038 caracteres, restam só 771
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
+    fn()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
+    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
+                                                           ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
+    gemini_tts(texto, meta["lang"], bruto)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
+    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+22:40:29 [produzir] ERROR: Falha ao produzir 20261130T112057Z_pt (segue para o próximo)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
+    audio, alinhamento = elevenlabs(texto, meta["lang"])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
+    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
+pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1038 caracteres, restam só 771
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
+    produzir(sid, ate="plano visual" if sem_imagens else None)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
+    fn()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
+    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
+                                                           ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
+    gemini_tts(texto, meta["lang"], bruto)
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
+    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
+22:40:29 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
+22:40:40 [broll] INFO: Cena  8 (2.7s): ia        de feltro: ele tinha uma bomba.
+22:40:52 [broll] INFO: Cena  9 (5.9s): ia        Sua exigência foi direta: duzentos mil dólares em notas de v
+22:41:02 [broll] WARNING: @cf/black-forest-labs/flux-2-klein-4b falhou (500): {"errors":[{"message":"AiError: AiError: Internal server error (9ec43818-aacd-4185-b5fa-53a8652ab00b)","code":3043}],"success":false,"result":{},"mess
+22:41:07 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+22:41:07 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+22:41:07 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+22:41:07 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+22:41:07 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
+22:41:07 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
+22:41:07 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
+22:41:07 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
+22:41:07 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+22:41:07 [ciclo] ERROR: Falha ao publicar en youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+22:42:20 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgY0qNNyTrE/
+22:42:20 [ciclo] INFO: Conta tiktok (EN) ainda não conectada

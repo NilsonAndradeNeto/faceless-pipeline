@@ -140,6 +140,13 @@
     "visual": {
       "real": null,
       "ia": "Pacific Northwest, USA, November 1971, period-accurate clothing and technology. Extreme close-up of a black vinyl briefcase slightly open on a retro airliner seat, revealing complex exposed wires, battery cylindrical cells, and dynamite sticks inside, cinematic lighting, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8fc2367a4b352e00.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -151,6 +158,13 @@
     "visual": {
       "real": null,
       "ia": "Pacific Northwest, USA, November 1971, period-accurate clothing and technology. A wooden tabletop spread with heavy military-grade green parachutes next to stacked bundles of vintage twenty-dollar bills in paper bands, dramatic overhead lighting, 1970s criminal investigation vibe., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a8d9ebfff690d963.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {

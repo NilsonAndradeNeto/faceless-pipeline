@@ -43,5 +43,14 @@
       "titulo": "Hébridas Exteriores",
       "url": "https://pt.wikipedia.org/wiki/H%C3%A9bridas_Exteriores"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-11-30",
+  "producao": {
+    "etapa": "erro",
+    "erro": "narração: 'content'",
+    "detalhe": "",
+    "progresso": 0.0,
+    "atualizado": "2026-11-30 22:40:29"
+  }
 }

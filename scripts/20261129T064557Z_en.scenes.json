@@ -1,0 +1,308 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagine pulling two crying, bright green children out of a deep pit in twelfth-century",
+    "inicio": 0.0,
+    "fim": 5.39,
+    "duracao": 5.39,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. 12th-century English countryside, villagers pulling two young children with pale green skin out of a deep muddy wolf pit, rustic peasant tunic, overcast autumn, dramatic vertical shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2a47ccd301575eda.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "England, only to realize they spoke an unknown language.",
+    "inicio": 5.39,
+    "fim": 9.97,
+    "duracao": 4.58,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Group of medieval English peasants in rough wool garments gathered around two confused green-skinned children in a earthy ditch, gesturing in confusion, misty backdrop of medieval Woolpit., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/73f0615746157fdd.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "It was harvest time in the village of Woolpit when villagers found the boy and his sister weeping",
+    "inicio": 9.97,
+    "fim": 15.05,
+    "duracao": 5.08,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Golden wheat fields during medieval harvest in 12th-century England, rustic wooden carts, autumn trees, distant view of a crying young boy and girl sitting near a deep pit., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1f3558c8cb1fa25e.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "beside a deep trap. For days, they refused all food and began to starve—until",
+    "inicio": 15.05,
+    "fim": 20.89,
+    "duracao": 5.84,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Close-up of medieval wooden table inside a dimly lit thatched cottage, untouched crusty bread and earthenware bowls, two small pale green hands resting nearby in refusal., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a55cf6f0e3f83bc1.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "someone offered them raw broad beans.",
+    "inicio": 20.89,
+    "fim": 23.85,
+    "duracao": 2.96,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Rough medieval peasant hands holding fresh green broad bean pods with stalks still attached, presenting them across a rustic dark wooden table to green-skinned children., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ee8151449ac27a9d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "They tore into the pods and ate them eagerly.",
+    "inicio": 23.85,
+    "fim": 27.11,
+    "duracao": 3.26,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Close-up of small green-skinned hands tearing open raw green broad bean pods, green seeds spilling onto a dark coarse wooden table, flickering candlelight, realistic 12th-century interior., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/54cf3866b54f99c7.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "A local knight named Sir Richard de Calne took them in.",
+    "inicio": 27.11,
+    "fim": 30.61,
+    "duracao": 3.5,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. 12th-century English manor house interior, a Norman knight in chainmail and surcoat welcoming two unusual children into his stone hall, lit by torchlight and hearth fire., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/40f9292f03108e64.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "As they ate regular meals, their green color gradually faded.",
+    "inicio": 30.61,
+    "fim": 34.55,
+    "duracao": 3.94,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Two children sitting at a noble medieval dining table eating bread and roasted meat, their green skin visibly shifting to a normal fair complexion, soft window lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/aafb80ea0a4848d7.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "The boy fell sickly and died soon after baptism.",
+    "inicio": 34.55,
+    "fim": 38.39,
+    "duracao": 3.84,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. A small medieval stone baptismal font in a dimly lit Romanesque church, cold shadows, a single extinguished candle emitting thin smoke, atmospheric and somber mood., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f1d0a7bcf9ec9bf4.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "His sister survived, learned English, and adapted to village life.",
+    "inicio": 38.39,
+    "fim": 42.45,
+    "duracao": 4.06,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Young medieval woman in simple 12th-century English linen dress and wimple, working peacefully in a vibrant herb garden beside a timber-framed cottage, soft daylight., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3956dc84a67ec9ce.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Then, she finally explained where they came from.",
+    "inicio": 42.45,
+    "fim": 45.05,
+    "duracao": 2.6,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Young woman speaking softly in a warm stone hearth room to a medieval scholar sitting with a parchment scroll and quill, flickering shadows on ancient stone walls., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f01f8700fdea43ff.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "She claimed their home was a land where the sun never shone—a realm",
+    "inicio": 45.05,
+    "fim": 50.07,
+    "duracao": 5.02,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Surreal mystical landscape under perpetual twilight, luminescent green flora, soft glowing mist, no sun visible in the dark indigo sky, moody atmospheric fantasy style., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b221f31c8f119371.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "of twilight where everything was green.",
+    "inicio": 50.07,
+    "fim": 52.95,
+    "duracao": 2.88,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Ethereal subterranean realm bathed in soft green twilight, green-tinted hills, strange moss-covered foliage, glowing mist, eternal dusk with no sun in the dark sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3ef2447a00c090f0.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Following underground bells into a dark cave, they emerged into our sun.",
+    "inicio": 52.95,
+    "fim": 57.85,
+    "duracao": 4.9,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Entrance of a dark limestone cave opening onto a bright sunny medieval countryside, two small figures stepping out towards blinding sunlight, rustic 12th-century landscape., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0d973daa8aa70907.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "Two medieval chroniclers recorded her story, though they were full of doubt.",
+    "inicio": 57.85,
+    "fim": 62.21,
+    "duracao": 4.36,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Two 12th-century medieval monks writing with quills on sheepskin parchment scrolls inside a sunlit stone scriptorium, detailed ink pots, ancient manuscripts, thoughtful expressions., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f04669f8e94e0383.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "Do you believe they really crossed over from a world beneath ours,",
+    "inicio": 62.21,
+    "fim": 65.29,
+    "duracao": 3.08,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. A deep mysterious stone pit in an ancient English forest, green glowing light emanating from its dark depths, surrounding dense fog, dramatic cinematic vertical perspective., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7f93607e19e99c97.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "or is there another explanation?",
+    "inicio": 65.29,
+    "fim": 67.71,
+    "duracao": 2.42,
+    "visual": {
+      "real": null,
+      "ia": "Suffolk, England, 12th century, period-accurate clothing and technology. Close-up of an old medieval leather-bound chronicle lying open on a dark oak desk, glowing warm candle light, feather quill, mysterious dusty atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3d22365d4ad252de.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]
