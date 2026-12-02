@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. A Victorian man in a white undershirt running desperately into a freezing storm at night, heavy rain and wind, rocky terrain of a Scottish island, 1900s style, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a4fa0447d97743a3.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -19,6 +26,13 @@
     "visual": {
       "real": null,
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. A heavy dark wool coat hanging alone on a wooden peg inside a stone room, shadows of three men walking away into a thick fog in the background, eerie atmosphere, 1900s lighthouse interior., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ad4dc31680192f6f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -30,6 +44,13 @@
     "visual": {
       "real": null,
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. Three pairs of boots left neatly on a rocky cliff edge overlooking a churning, dark Atlantic ocean, misty horizon, no people visible, haunting and lonely, 9:16 vertical composition., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a5fdb4358865cc3f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -47,6 +68,13 @@
         "autor": "Marc Calhoun"
       },
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. Wide shot of the Flannan Isles lighthouse on a jagged cliff, Eilean Mor, December 1900, dark stormy clouds, crashing waves, vintage photography style, cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/The_lighthouse_on_Eilean_Mor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2a913caa5573d701.jpg",
+      "credito": "The lighthouse on Eilean Mor.jpg — Marc Calhoun (CC BY-SA 2.0)"
     }
   },
   {
@@ -64,6 +92,13 @@
         "autor": "BobSchrage"
       },
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. Three lighthouse keepers in heavy 1900s naval uniforms, brass buttons, peaked caps, standing together on a rocky island, stern expressions, grainy historical photo aesthetic, vertical frame., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/FlannanIsles_band.jpg/1280px-FlannanIsles_band.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d454a98a48ca7f5c.jpg",
+      "credito": "FlannanIsles band.jpg — BobSchrage (CC BY 4.0)"
     }
   },
   {
@@ -75,6 +110,13 @@
     "visual": {
       "real": null,
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. A 1900s steam-powered supply ship, the Hesperus, tossing in rough seas near a steep rocky island, white steam blowing from its whistle, dark grey sky, cinematic 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b8c5e4acbf0280b3.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -86,6 +128,13 @@
     "visual": {
       "real": null,
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. A lone sailor in a heavy pea coat and boots climbing a steep, narrow stone staircase carved into a massive cliffside, the lighthouse visible far above, misty spray from the sea., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/640a8488694c1d81.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -97,6 +146,13 @@
     "visual": {
       "real": null,
       "ia": "Flannan Isles, Scotland, December 1900, period-accurate clothing and technology. Point of view from a man opening a heavy wooden door into a dimly lit stone room, hand on the iron latch, golden light spilling from inside, mysterious atmosphere, 1900s interior., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/990c8faddbf14f0a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {

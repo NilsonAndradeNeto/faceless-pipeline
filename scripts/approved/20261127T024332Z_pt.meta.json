@@ -46,11 +46,19 @@
   "aprovacao": "automatica",
   "data_post": "2026-11-27",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.402,
-    "atualizado": "2026-12-01 15:57:53"
+    "progresso": 1.0,
+    "atualizado": "2026-12-02 12:37:26"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "July 2016 D.B. Cooper Plane Ticket (28379315406).jpg — Federal Bureau of Investigation (FBI) (Public domain)",
+    "Money stolen by D. B. Cooper.jpg — FBI (Public domain)",
+    "Northwest Boeing 727 airstair (1975).jpg — Robert Rynerson from Denver, U.S.A. (CC BY 2.5)"
+  ],
+  "imagens_ia": 14,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261127T024332Z_pt.mp4",
+  "duracao_seg": 77.6
 }

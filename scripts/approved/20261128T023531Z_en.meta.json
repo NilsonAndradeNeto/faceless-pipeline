@@ -41,11 +41,20 @@
   "aprovacao": "automatica",
   "data_post": "2026-11-28",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.1,
-    "atualizado": "2026-12-01 15:57:53"
+    "progresso": 1.0,
+    "atualizado": "2026-12-02 12:41:52"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Hauser Kreul.jpg — Johann Lorenz Kreul (Public domain)",
+    "Luise-Karoline-von-Hochberg.jpg — Johann Heinrich Schröder (Public domain)",
+    "Mill pencil drawing by Kaspar Hauser, 1829.jpg — Kaspar Hauser (Public domain)",
+    "Spiegelschriftzettel von Kaspar Hauser.jpg — Kaspar Hauser (Public domain)"
+  ],
+  "imagens_ia": 13,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261128T023531Z_en.mp4",
+  "duracao_seg": 71.1
 }

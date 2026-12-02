@@ -296,6 +296,13 @@
         "autor": "?"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A formal 19th-century portrait of a noblewoman in a high-collared silk dress and jewels. Elegant palace interior background, royal and sophisticated aesthetic, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2d5bbd6fe85e5ce4.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -307,6 +314,13 @@
     "visual": {
       "real": null,
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. An ornate 19th-century dagger with a wooden handle lying on a polished floorboard. A knocked-over chair and a guttering candle create long, eerie shadows in the room, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/9f9cb5a367607a32.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -324,6 +338,13 @@
         "autor": "Johann Heinrich Schröder"
       },
       "ia": "Nuremberg and Ansbach, Bavaria, 1828-1833, Biedermeier era, period-accurate clothing and technology. A silhouette of a man in a long coat and top hat watching from behind a stone pillar in a foggy 19th-century alleyway. Mystery, suspense, cinematic atmosphere, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Luise-Karoline-von-Hochberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/9c5f3f01b17ea7c3.jpg",
+      "credito": "Luise-Karoline-von-Hochberg.jpg — Johann Heinrich Schröder (Public domain)"
     }
   }
 ]
