@@ -1,3 +1,14 @@
 {
-  "data": "2026-12-04"
+  "data": "2026-12-04",
+  "pt": {
+    "script": null,
+    "motivo": "nenhum roteiro válido na fila",
+    "posts": {}
+  },
+  "en": {
+    "script": "20261204T093630Z_en",
+    "titulo": "The $500M Eighth Wonder That Vanished",
+    "aprovacao": "automatica",
+    "posts": {}
+  }
 }

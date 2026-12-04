@@ -36,5 +36,22 @@
       "titulo": "Amber Room",
       "url": "https://en.wikipedia.org/wiki/Amber_Room"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-04",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-04 15:59:03"
+  },
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Königsberg (Luftaufnahme).JPG — Unknown authorUnknown author (Public domain)",
+    "Original Amber Room's remains - panno Feel and Touch (1751, Hermitage) 01 by shakko.JPG — Shakko (CC BY-SA 4.0)"
+  ],
+  "imagens_ia": 16,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261204T093630Z_en.mp4",
+  "duracao_seg": 75.2
 }

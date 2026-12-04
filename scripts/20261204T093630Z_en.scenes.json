@@ -1,0 +1,344 @@
+[
+  {
+    "n": 1,
+    "texto": "Six tons of solid amber and gold were stripped in thirty-six hours--and the state forced",
+    "inicio": 0.0,
+    "fim": 5.224,
+    "duracao": 5.224,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. 1941 WWII Catherine Palace interior, German soldiers in uniforms dismantling ornate carved amber wall panels and gold leaf decorations, packing crates stacked on parquet floor, dusty light, vertical 9:16 photo., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/314cc6d3c4f08618.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "their own investigator to lie about it. Back in seventeen sixteen,",
+    "inicio": 5.224,
+    "fim": 9.741,
+    "duracao": 4.517,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. 18th-century royal court setting in 1716, ornate baroque hall with opulent gold decorations, Prussian guards presenting ornate amber panels to Russian diplomats under lavish chandeliers, vertical 9:16 cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1ddeff86265f222a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "Russia received a room lined with Baltic amber and gold leaf.",
+    "inicio": 9.741,
+    "fim": 13.607,
+    "duracao": 3.866,
+    "visual": {
+      "real": {
+        "nome": "Andrey Zeest - Amber Room (autochrome) (cropped).jpg",
+        "descricao": "Tsarskoye Selo, Catherine Palace. The Amber Room in 1917. Autochromes of Andrei Andreyevich Zeest are made in June-August 1917. Interiors photographing of Tsars",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Andrey_Zeest_-_Amber_Room_%28autochrome%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Андрей Андреевич Зеест\n\nAndrei Andreyevich Zeest"
+      },
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. 18th-century Catherine Palace interior, glowing Baltic amber panels intricately carved with gold leaf gilding, sunlight streaming through tall palace windows, polished wooden floors, luxurious royal Russian atmosphere, vertical 9:16 format., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0a056fd62d20f3f9.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "Under candlelight, it glowed like a living sun, called the Eighth Wonder of the World.",
+    "inicio": 13.607,
+    "fim": 18.832,
+    "duracao": 5.225,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Close-up of glowing golden amber wall panels illuminated by flickering warm candlelight, reflecting amber mosaic art and intricate gold frame carvings, warm fiery radiance, atmospheric dark historical interior, vertical 9:16 cinematic frame., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7f92435d5a4621a6.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "But in nineteen forty-one, Nazi forces invaded.",
+    "inicio": 18.832,
+    "fim": 22.524,
+    "duracao": 3.692,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. October 1941, German military vehicles and soldiers marching past the grand exterior facade of Catherine Palace in Tsarskoye Selo under overcast stormy skies, misty autumn trees, dramatic tension, vertical 9:16 photo., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ee8aef5d19c8991e.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "Curators tried hiding the glowing walls under cheap wallpaper.",
+    "inicio": 22.524,
+    "fim": 26.378,
+    "duracao": 3.854,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Historical Russian museum curators in 1941 hastily pasting plain paper and gauze over luminous carved amber walls to disguise them, dim palace light, wooden ladders and paste buckets on floor, cinematic vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/47ca11e9ced1ef53.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "It failed. In thirty-six hours, soldiers stripped the room bare,",
+    "inicio": 26.378,
+    "fim": 31.254,
+    "duracao": 4.876,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Empty dark palace room with bare brick walls and wooden frames where amber panels were torn away, debris on floor, shadow of WWII soldiers carrying heavy crates away, dramatic vertical 9:16 layout., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e022d73266e0697f.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "crated six tons of treasure, and shipped it to Königsberg Castle.",
+    "inicio": 31.254,
+    "fim": 35.736,
+    "duracao": 4.482,
+    "visual": {
+      "real": {
+        "nome": "Königsberg (Luftaufnahme).JPG",
+        "descricao": "Luftaufnahme von Königsberg",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG/1280px-K%C3%B6nigsberg_%28Luftaufnahme%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Unknown authorUnknown author"
+      },
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. WWII heavy military trucks loaded with wooden crates driving toward the medieval stone fortress of Königsberg Castle, rainy dusk, dramatic shadows, historic Prussian city backdrop, vertical 9:16 composition., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG/1280px-K%C3%B6nigsberg_%28Luftaufnahme%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/02dbe6cd2c6822c9.jpg",
+      "credito": "Königsberg (Luftaufnahme).JPG — Unknown authorUnknown author (Public domain)"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "Allied bombs in nineteen forty-four and Soviet artillery turned the castle to rubble.",
+    "inicio": 35.736,
+    "fim": 41.738,
+    "duracao": 6.002,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Nighttime bombing raid over Königsberg Castle in 1944, explosions and fire burning through historic stone towers, thick smoke billowing into night sky, artillery fire impacts, vertical 9:16 dramatic scene., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/93638ee6d7b6cb53.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "When the fire died, the crates were gone.",
+    "inicio": 41.738,
+    "fim": 44.513,
+    "duracao": 2.775,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Smoldering ruins of destroyed castle court after fire, smoke rising from charred timbers and cracked stone pavement, empty melted metal fittings, no crates in sight, eerie aftermath, vertical 9:16 shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3732cea4095f2485.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Witnesses swore the room sank on a torpedoed ship.",
+    "inicio": 44.513,
+    "fim": 48.193,
+    "duracao": 3.68,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Deep underwater Baltic sea floor, murky dark ocean waters, silhouette of sunken WWII cargo ship lying on seabed with wooden crates spilling out into sand, shafts of sunlight, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ee7fa6aa601a1c33.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "Others searched forgotten silver mines.",
+    "inicio": 48.193,
+    "fim": 50.933,
+    "duracao": 2.74,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Dark abandoned underground mine shaft in Germany, flashlight beam illuminating dusty wooden support beams, forgotten railway tracks, explorer holding lantern in subterranean tunnel, mysterious mood, vertical 9:16 photo., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/067be561724e7e86.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "Then, official Soviet documents revealed the truth.",
+    "inicio": 50.933,
+    "fim": 54.497,
+    "duracao": 3.564,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. 1940s Soviet official government dossier lying on dark wooden desk, stamped classified in Cyrillic, vintage desk lamp illuminating confidential reports and typewriter pages, detailed close-up, vertical 9:16 format., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e9c6fed95e5df977.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Their own chief investigator concluded the room burned in nineteen forty-five.",
+    "inicio": 54.497,
+    "fim": 59.118,
+    "duracao": 4.621,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. 1945 Soviet investigator in trench coat examining charred rubble of ruined castle hall, holding magnifying glass over burnt amber fragments in ash, moody dramatic shadows, historical mystery, vertical 9:16 frame., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f6381319c692540b.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "The state forced him to lie and kept searching for propaganda.",
+    "inicio": 59.118,
+    "fim": 63.17,
+    "duracao": 4.052,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Dark official Soviet office, shadow of high-ranking official looming over investigator's desk, red censorship ink stamping across official report documents, dramatic film noir lighting, vertical 9:16 layout., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b2dea255bf5c64d2.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "Years later, one stolen stone mosaic surfaced inside a soldier's house.",
+    "inicio": 63.17,
+    "fim": 68.336,
+    "duracao": 5.166,
+    "visual": {
+      "real": {
+        "nome": "Original Amber Room's remains - panno Feel and Touch (1751, Hermitage) 01 by shakko.JPG",
+        "descricao": "",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG/1280px-Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Shakko"
+      },
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. German attic interior in late 20th century, dust motes floating in sunlight beam highlighting genuine Florentine stone mosaic panel hidden inside wooden crate behind old furniture, discovery scene, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG/1280px-Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/cb8df5796584ed38.jpg",
+      "credito": "Original Amber Room's remains - panno Feel and Touch (1751, Hermitage) 01 by shakko.JPG — Shakko (CC BY-SA 4.0)"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "Was the Amber Room destroyed in the fire, or does it still sleep underground?",
+    "inicio": 68.336,
+    "fim": 73.178,
+    "duracao": 4.842,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Split conceptual view: top half shows glowing amber room engulfed in historical flames, bottom half shows dark hidden subterranean vault with untouched wooden crates glowing faintly amber, vertical 9:16 poster composition., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1373ce9776f20e0c.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 18,
+    "texto": "Comment your theory below.",
+    "inicio": 73.178,
+    "fim": 75.241,
+    "duracao": 2.063,
+    "visual": {
+      "real": null,
+      "ia": "Russia and Germany, 18th Century to 1940s WWII, period-accurate clothing and technology. Close-up of mysterious antique golden key resting on dark carved amber tile, surrounded by old parchment maps and magnifying glass, moody dramatic lighting, invitation to solve mystery, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d4774483207a8287.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]
