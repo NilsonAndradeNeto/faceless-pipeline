@@ -1,67 +1,3 @@
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 147, in checar_fatos
-    p = chat([{"role": "user", "content": PROMPT_PROVAS.format(fontes=fontes_txt, roteiro=roteiro)}],
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
-    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
-agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
-00:29:42 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-00:29:42 [broll] INFO: Limite de download, aguardando 10s
-00:29:54 [broll] INFO: Cena  8 (4.8s): wikimedia It is written with a confidence that suggests the author kne
-00:29:56 [broll] INFO: Cena  9 (3.9s): wikimedia You’ll see drawings of unidentified plants and symbols that 
-00:29:56 [broll] INFO: Limite de download, aguardando 10s
-00:30:07 [broll] INFO: Cena 10 (4.8s): wikimedia In the 1600s, a Prague alchemist owned the manuscript,
-00:30:09 [broll] INFO: Cena 11 (3.0s): wikimedia but he couldn't crack it. Centuries later,
-00:30:09 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-00:30:10 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-00:30:10 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-00:30:10 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-00:30:10 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-14:37:19 [ciclo] INFO: — ciclo 10/11 14:37 —
-14:37:19 [ciclo] WARNING: Sem vídeo PT hoje
-14:37:19 [ciclo] WARNING: Sem vídeo EN hoje
-14:37:19 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-14:37:19 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-14:37:19 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-14:37:19 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-14:37:19 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-14:37:19 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-20:02:43 [ciclo] INFO: — ciclo 10/11 20:02 —
-20:02:43 [produzir] INFO: ▶ Produzindo: The 600-Year-Old Book That No One Can Read
-20:02:54 [broll] INFO: Cena 12 (3.2s): ia        experts digitized every character onto punch cards,
-20:03:07 [broll] INFO: Cena 13 (2.9s): ia        and still, they found nothing.
-20:03:07 [broll] INFO: Limite de download, aguardando 10s
-20:03:17 [broll] INFO: Limite de download, aguardando 10s
-20:03:27 [broll] INFO: Limite de download, aguardando 10s
-20:03:37 [broll] INFO: Limite de download, aguardando 10s
-20:03:47 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/8/83/Voynich_Manus), tentando a próxima
-20:03:57 [broll] INFO: Cena 14 (5.0s): ia        The most chilling part? On the very last page, there are fou
-20:04:08 [broll] INFO: Cena 15 (4.3s): ia        Latin script, but even those make no sense in any known lang
-20:04:18 [broll] INFO: Cena 16 (5.0s): ia        Is this a brilliant medieval hoax, or a message we aren't me
-20:04:26 [broll] INFO: Cena 17 (2.1s): ia        Tell me your theory in the comments.
-20:04:26 [video_builder] INFO: Cena 1/17 (imagem, 5.7s)
-20:04:27 [video_builder] INFO: Encoder: x264
-20:04:30 [video_builder] INFO: Cena 2/17 (imagem, 3.5s)
-20:04:33 [video_builder] INFO: Cena 3/17 (imagem, 5.8s)
-20:04:37 [video_builder] INFO: Cena 4/17 (imagem, 3.9s)
-20:04:41 [video_builder] INFO: Cena 5/17 (imagem, 3.9s)
-20:04:44 [video_builder] INFO: Cena 6/17 (imagem, 5.5s)
-20:04:49 [video_builder] INFO: Cena 7/17 (imagem, 4.2s)
-20:04:53 [video_builder] INFO: Cena 8/17 (imagem, 4.8s)
-20:04:57 [video_builder] INFO: Cena 9/17 (imagem, 3.9s)
-20:05:00 [video_builder] INFO: Cena 10/17 (imagem, 4.8s)
-20:05:04 [video_builder] INFO: Cena 11/17 (imagem, 3.0s)
-20:05:07 [video_builder] INFO: Cena 12/17 (imagem, 3.2s)
-20:05:09 [video_builder] INFO: Cena 13/17 (imagem, 2.9s)
-20:05:12 [video_builder] INFO: Cena 14/17 (imagem, 5.0s)
-20:05:16 [video_builder] INFO: Cena 15/17 (imagem, 4.3s)
-20:05:19 [video_builder] INFO: Cena 16/17 (imagem, 5.0s)
 20:05:23 [video_builder] INFO: Cena 17/17 (imagem, 2.1s)
 20:05:26 [video_builder] INFO: Música: trilha_03.mp3
 20:06:06 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261108T070452Z_en.mp4 (71.4s)
@@ -3998,3 +3934,67 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 15:01:50 [video_builder] INFO: Música: trilha_06.mp3
 15:03:10 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261130T112057Z_pt.mp4 (74.0s)
 15:03:10 [produzir] INFO: ✅ Pronto: O mistério dos faroleiros das Ilhas Flannan
+06:34:50 [ciclo] INFO: — ciclo 04/12 06:34 —
+06:34:50 [ciclo] INFO: Fila PT vazia — gerando roteiro
+06:34:50 [researcher] INFO: Tema escolhido (pt): Quem era o Homem da Máscara de Ferro
+06:34:51 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+06:34:51 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 160→173 tokens, US$0.0000, 1.3s
+06:34:52 [researcher] INFO: Fontes: Man in the Iron Mask (en), Homem da máscara de ferro (pt)
+06:34:52 [scriptwriter] INFO: Escrevendo roteiro: Quem era o Homem da Máscara de Ferro
+06:35:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:35:20 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3487→356 tokens, US$0.0000, 27.3s
+06:35:20 [scriptwriter] INFO: Editando para retenção...
+06:35:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:35:40 [llm] INFO: gemini/gemini-3.5-flash [critica] 494→306 tokens, US$0.0000, 20.3s
+06:35:40 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 6, 'final': 7}
+06:35:40 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+06:36:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:36:01 [llm] INFO: gemini/gemini-3.5-flash [provas] 3355→1077 tokens, US$0.0000, 20.9s
+06:36:01 [scriptwriter] INFO: Checagem 1: 12 frases, 5 com problema, 0 para conferir
+06:36:01 [scriptwriter] INFO: Corrigindo:
+- "O Rei Sol mandou matar qualquer pessoa que ouvisse a voz deste prisioneiro." → contradiz: A fonte afirma que a ameaça de morte era contra o próprio prisioneiro se ele falasse de algo além de suas necessidades básicas ('if he ever spoke of anything other than his immediate needs he would be killed'), e não contra qualquer pessoa que ouvisse sua voz.
+- "Em 1669, um homem entrou na cela e nunca mais mostrou o rosto." → contradiz: A fonte indica que a obrigatoriedade de cobrir o rosto ocorria apenas em deslocamentos entre prisões a partir de 1687 ou ao ir a orações na Bastilha nos anos finais de encarceramento.
+- "Por trinta e quatro anos, ele passou por quatro prisões de segurança máxima, sempre com a cabeça coberta por veludo preto." → contradiz: O prisioneiro esteve preso por 34 anos em quatro prisões, mas a fonte desmente que estivesse 'sempre' com a cabeça coberta, pois a máscara só era exigida em ocasiões específicas.
+- "Como um simples criado era vigiado por mais de cem soldados e limpava o chão para outros presos milionários?" → sem_base: As fontes não mencionam que ele limpava o chão nem que a guarda de mais de cem soldados estivesse designada para vigiá-lo especificamente (o aumento do contingente de guarda da prisão ocorreu para outro prisioneiro).
+- "Quando morreu na Bastilha, enterraram seu corpo com um nome falso e seu rosto jamais foi visto." → contradiz: O uso do nome falso 'Marchioly' ao morrer é comprovado, porém a afirmação de que seu rosto jamais foi visto contradiz os registros oficiais que apontam o uso de máscara apenas durante deslocamentos ou orações.
+06:36:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:36:14 [llm] INFO: gemini/gemini-3.5-flash [correcao] 3560→242 tokens, US$0.0000, 13.3s
+06:36:29 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:36:29 [llm] INFO: gemini/gemini-3.5-flash [provas] 3348→944 tokens, US$0.0000, 15.0s
+06:36:29 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261204T093452Z_pt.json (tópico fica pendente)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
+    escrever(ler_json(arq))
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
+    frases = p.get("frases", [])
+             ^^^^^
+AttributeError: 'list' object has no attribute 'get'
+06:36:29 [ciclo] INFO: Fila EN vazia — gerando roteiro
+06:36:29 [researcher] INFO: Tema escolhido (en): The Amber Room that vanished in World War II
+06:36:30 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+06:36:30 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 160→170 tokens, US$0.0000, 0.6s
+06:36:30 [researcher] INFO: Fontes: Amber Room (en)
+06:36:30 [scriptwriter] INFO: Escrevendo roteiro: The Amber Room that vanished in World War II
+06:36:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:36:43 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2851→361 tokens, US$0.0000, 13.1s
+06:36:43 [scriptwriter] INFO: Editando para retenção...
+06:37:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:37:07 [llm] INFO: gemini/gemini-3.5-flash [critica] 474→305 tokens, US$0.0000, 23.5s
+06:37:07 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6.5, 'ritmo': 7.0, 'viradas': 7.5, 'climax': 7.0, 'final': 6.5}
+06:37:07 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+06:37:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:37:32 [llm] INFO: gemini/gemini-3.5-flash [provas] 2703→1234 tokens, US$0.0000, 24.8s
+06:37:32 [scriptwriter] INFO: Checagem 1: 17 frases, 3 com problema, 0 para conferir
+06:37:32 [scriptwriter] INFO: Corrigindo:
+- "Six tons of solid amber and gold vanished in thirty-six hours—and the state forced their own investigator to lie about it." → contradiz: A sala não desapareceu em 36 horas; nesse prazo ela foi apenas desmontada pelos soldados alemães e depois levada para Königsberg, onde ficou exposta.
+- "In nineteen forty-five, Allied bombs and Soviet artillery turned the castle to rubble." → contradiz: Os bombardeios aliados à cidade de Königsberg ocorreram em agosto de 1944, e não em 1945.
+- "Then, leaked Soviet documents revealed the truth." → sem_base: As fontes citam documentos arquivísticos oficiais russos consultados em investigações, mas não mencionam que eles foram 'vazados' (leaked).
+06:37:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:37:43 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2695→243 tokens, US$0.0000, 11.7s
+06:38:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+06:38:02 [llm] INFO: gemini/gemini-3.5-flash [provas] 2703→1133 tokens, US$0.0000, 18.8s
+06:38:02 [scriptwriter] INFO: Checagem 2: 17 frases, 0 com problema, 0 para conferir
+06:38:02 [scriptwriter] INFO: Roteiro salvo: 182 palavras, 1135 caracteres, confiança alta
