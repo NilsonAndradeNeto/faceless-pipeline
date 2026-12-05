@@ -1,4 +1,3 @@
-14:52:14 [visual_planner] INFO: 19 cenas (média 4.3s): 6 com imagem real, 13 com IA
 14:52:18 [broll] INFO: Cena  1 (4.3s): ia        He ordered a bourbon, handed a note to the flight attendant,
 14:52:21 [broll] INFO: Cena  2 (4.9s): ia        and then became the only ghost in aviation history.
 14:52:23 [broll] INFO: Cena  3 (3.7s): wikimedia It’s Thanksgiving Eve, 1971.
@@ -3998,3 +3997,4 @@ Traceback (most recent call last):
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
 22:42:32 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgjH402qzeg/
 22:42:32 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
+07:25:38 [ciclo] INFO: — ciclo 05/12 07:25 —
