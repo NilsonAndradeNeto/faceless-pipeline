@@ -9,6 +9,21 @@
     "script": "20261204T093630Z_en",
     "titulo": "The $500M Eighth Wonder That Vanished",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      },
+      "instagram": {
+        "estado": "publicado",
+        "quando": "22:41",
+        "id": "17960246730279662",
+        "url": "https://www.instagram.com/reel/DgjH402qzeg/"
+      },
+      "tiktok": {
+        "estado": "conta não conectada"
+      }
+    }
   }
 }

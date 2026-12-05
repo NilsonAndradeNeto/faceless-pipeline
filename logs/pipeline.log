@@ -1,67 +1,3 @@
-23:45:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:45:02 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:45:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:12 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2739→1051 tokens, US$0.0000, 9.1s
-23:45:12 [scriptwriter] INFO: Checagem 2: 18 frases, 0 com problema, 1 para conferir
-23:45:12 [scriptwriter] INFO: Roteiro salvo: 172 palavras, 994 caracteres, confiança media
-14:47:36 [ciclo] INFO: — ciclo 11/11 14:47 —
-14:47:36 [ciclo] INFO: Aprovado automaticamente: O segredo do livro que ninguém consegue ler
-14:47:37 [ciclo] INFO: Vídeo PT de hoje: O segredo do livro que ninguém consegue ler
-14:47:37 [ciclo] INFO: Aprovado automaticamente: The Only Ghost in Aviation History
-14:47:37 [ciclo] INFO: Vídeo EN de hoje: The Only Ghost in Aviation History
-14:47:37 [produzir] INFO: ▶ Produzindo: O segredo do livro que ninguém consegue ler
-14:47:38 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 907 caracteres, restam só 771) — usando a voz do Gemini
-14:47:55 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 72.8s
-14:47:59 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-14:47:59 [tts] INFO: Legenda alinhada: 95 de 148 palavras batem com o Whisper
-14:47:59 [tts] INFO: Narração pronta (gemini): 72.5s, 148 palavras
-14:48:00 [visual_planner] INFO: 25 imagens reais disponíveis nos artigos-fonte
-14:48:05 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-14:48:05 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-14:48:16 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-14:48:16 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1552→924 tokens, US$0.0000, 10.9s
-14:48:16 [visual_planner] INFO: 12 cenas (média 6.1s): 9 com imagem real, 3 com IA
-14:48:16 [broll] INFO: Cena  1 (11.2s): wikimedia A pele de quinze bezerros foi usada para criar o pergaminho 
-14:48:16 [broll] INFO: Cena  2 (9.4s): wikimedia não
-14:48:16 [broll] INFO: Cena  3 (9.4s): wikimedia identificadas,
-14:48:16 [broll] INFO: Cena  4 (3.8s): wikimedia símbolos astrológicos e ilustrações fantásticas.
-14:48:17 [broll] INFO: Cena  5 (3.9s): wikimedia O texto flui suavemente, da esquerda para a direita,
-14:48:19 [broll] INFO: Cena  6 (5.3s): wikimedia sem rasuras nem hesitações típicas de quem escreve um código
-14:48:30 [broll] INFO: Cena  7 (5.1s): ia        Os maiores decifradores das duas Guerras Mundiais dedicaram 
-14:48:30 [broll] INFO: Cena  8 (3.7s): wikimedia páginas e falharam miseravelmente.
-14:48:42 [broll] INFO: Cena  9 (4.8s): ia        A datação por carbono é exata: início do século quinze.
-14:48:52 [broll] INFO: Cena 10 (5.3s): ia        Hoje, o manuscrito Voynich está trancado em um cofre na Univ
-14:48:54 [broll] INFO: Cena 11 (5.8s): wikimedia Se for uma farsa, por que usar materiais comuns e pigmentos 
-14:48:55 [broll] INFO: Cena 12 (5.5s): wikimedia Para você, isso é um mapa perdido ou o diário de um louco?
-14:48:55 [video_builder] INFO: Cena 1/12 (imagem, 11.2s)
-14:48:56 [video_builder] INFO: Encoder: x264
-14:49:06 [video_builder] INFO: Cena 2/12 (imagem, 9.4s)
-14:49:16 [video_builder] INFO: Cena 3/12 (imagem, 9.4s)
-14:49:26 [video_builder] INFO: Cena 4/12 (imagem, 3.8s)
-14:49:31 [video_builder] INFO: Cena 5/12 (imagem, 3.9s)
-14:49:35 [video_builder] INFO: Cena 6/12 (imagem, 5.3s)
-14:49:41 [video_builder] INFO: Cena 7/12 (imagem, 5.1s)
-14:49:47 [video_builder] INFO: Cena 8/12 (imagem, 3.7s)
-14:49:51 [video_builder] INFO: Cena 9/12 (imagem, 4.8s)
-14:49:57 [video_builder] INFO: Cena 10/12 (imagem, 5.3s)
-14:50:03 [video_builder] INFO: Cena 11/12 (imagem, 5.8s)
-14:50:10 [video_builder] INFO: Cena 12/12 (imagem, 5.5s)
-14:50:16 [video_builder] INFO: Música: trilha_08.mp3
-14:51:15 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261110T032000Z_pt.mp4 (73.1s)
-14:51:15 [produzir] INFO: ✅ Pronto: O segredo do livro que ninguém consegue ler
-14:51:15 [produzir] INFO: ▶ Produzindo: The Only Ghost in Aviation History
-14:51:15 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 994 caracteres, restam só 771) — usando a voz do Gemini
-14:51:16 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-14:51:47 [tts] INFO: Gemini TTS: gemini-3.1-flash-tts-preview, voz Charon, 81.6s
-14:51:51 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-14:51:51 [tts] INFO: Legenda alinhada: 161 de 172 palavras batem com o Whisper
-14:51:51 [tts] INFO: Narração pronta (gemini): 81.3s, 172 palavras
-14:51:51 [visual_planner] INFO: 12 imagens reais disponíveis nos artigos-fonte
-14:52:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-14:52:14 [llm] INFO: gemini/gemini-3.5-flash [visual] 1314→1207 tokens, US$0.0000, 23.0s
 14:52:14 [visual_planner] INFO: 19 cenas (média 4.3s): 6 com imagem real, 13 com IA
 14:52:18 [broll] INFO: Cena  1 (4.3s): ia        He ordered a bourbon, handed a note to the flight attendant,
 14:52:21 [broll] INFO: Cena  2 (4.9s): ia        and then became the only ghost in aviation history.
@@ -3998,3 +3934,67 @@ AttributeError: 'list' object has no attribute 'get'
 15:57:59 [video_builder] INFO: Música: trilha_04.mp3
 15:59:03 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261204T093630Z_en.mp4 (75.2s)
 15:59:03 [produzir] INFO: ✅ Pronto: The $500M Eighth Wonder That Vanished
+22:39:05 [ciclo] INFO: — ciclo 04/12 22:39 —
+22:39:05 [ciclo] INFO: Fila PT vazia — gerando roteiro
+22:39:05 [scriptwriter] INFO: Escrevendo roteiro: Quem era o Homem da Máscara de Ferro
+22:39:27 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:39:27 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3487→406 tokens, US$0.0000, 22.2s
+22:39:27 [scriptwriter] INFO: Editando para retenção...
+22:39:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:39:52 [llm] INFO: gemini/gemini-3.5-flash [critica] 508→313 tokens, US$0.0000, 24.8s
+22:39:52 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+22:39:52 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+22:40:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:40:07 [llm] INFO: gemini/gemini-3.5-flash [provas] 3362→915 tokens, US$0.0000, 15.0s
+22:40:07 [scriptwriter] INFO: Checagem 1: 11 frases, 2 com problema, 0 para conferir
+22:40:07 [scriptwriter] INFO: Corrigindo:
+- "Em julho de 1669, o rei da França assinou uma ordem secreta para apagar um prisioneiro do mundo sem nunca revelar seu rosto." → contradiz: Embora o rei tenha assinado a lettre de cachet em 28 de julho de 1669, as fontes oficiais mostram que a obrigação de cobrir o rosto só começou após 1687 (e apenas em deslocamentos ou orações), sendo uma medida do carcereiro Saint-Mars para aumentar seu próprio prestígio, e não um mandato da ordem inicial do rei.
+- "Ele foi trancado por trinta e quatro anos na escuridão apenas por algo que viu." → contradiz: As fontes indicam que ele foi preso por dois motivos: pelo trabalho que exercia antes da prisão e pelo que viu ("for 'what he was employed to do' before his arrest, and for 'what he saw'"), e não apenas pelo que viu.
+22:40:25 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:40:25 [llm] INFO: gemini/gemini-3.5-flash [correcao] 3381→255 tokens, US$0.0000, 17.8s
+22:40:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:40:33 [llm] INFO: gemini/gemini-3.5-flash [provas] 3360→764 tokens, US$0.0000, 8.2s
+22:40:33 [scriptwriter] INFO: Checagem 2: 11 frases, 0 com problema, 0 para conferir
+22:40:33 [scriptwriter] INFO: Roteiro salvo: 168 palavras, 971 caracteres, confiança alta
+22:40:33 [ciclo] INFO: Fila EN vazia — gerando roteiro
+22:40:33 [researcher] INFO: Tema escolhido (en): Flight 19 and the legend of the Bermuda Triangle
+22:40:34 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:40:34 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 161→203 tokens, US$0.0000, 0.9s
+22:40:34 [researcher] INFO: Fontes: Flight 19 (en)
+22:40:34 [scriptwriter] INFO: Escrevendo roteiro: Flight 19 and the legend of the Bermuda Triangle
+22:40:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:40:46 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3141→353 tokens, US$0.0000, 11.7s
+22:40:46 [scriptwriter] INFO: Editando para retenção...
+22:41:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:41:08 [llm] INFO: gemini/gemini-3.5-flash [critica] 481→286 tokens, US$0.0000, 21.7s
+22:41:08 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 5}
+22:41:08 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+22:41:30 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:41:30 [llm] INFO: gemini/gemini-3.5-flash [provas] 2982→891 tokens, US$0.0000, 22.6s
+22:41:30 [scriptwriter] INFO: Checagem 1: 13 frases, 0 com problema, 1 para conferir
+22:41:30 [scriptwriter] INFO: Roteiro salvo: 179 palavras, 1100 caracteres, confiança media
+22:41:31 [ciclo] ERROR: Falha ao publicar en youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+22:42:32 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgjH402qzeg/
+22:42:32 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
