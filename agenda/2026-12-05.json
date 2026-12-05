@@ -1,3 +1,15 @@
 {
-  "data": "2026-12-05"
+  "data": "2026-12-05",
+  "pt": {
+    "script": "20261204T093452Z_pt",
+    "titulo": "A verdadeira identidade do Homem da Máscara de Ferro",
+    "aprovacao": "automatica",
+    "posts": {}
+  },
+  "en": {
+    "script": "20261205T014034Z_en",
+    "titulo": "The terrifying last radio transmission of Flight 19",
+    "aprovacao": "automatica",
+    "posts": {}
+  }
 }

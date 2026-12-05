@@ -38,5 +38,15 @@
       "titulo": "Flight 19",
       "url": "https://en.wikipedia.org/wiki/Flight_19"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-05",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.1,
+    "atualizado": "2026-12-05 16:10:36"
+  },
+  "voz": "elevenlabs"
 }

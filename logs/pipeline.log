@@ -1,28 +1,3 @@
-14:52:18 [broll] INFO: Cena  1 (4.3s): ia        He ordered a bourbon, handed a note to the flight attendant,
-14:52:21 [broll] INFO: Cena  2 (4.9s): ia        and then became the only ghost in aviation history.
-14:52:23 [broll] INFO: Cena  3 (3.7s): wikimedia It’s Thanksgiving Eve, 1971.
-14:52:25 [broll] INFO: Cena  4 (5.1s): wikimedia Seat 18-E. A man known as Dan Cooper claims he has a
-14:52:34 [broll] INFO: Cena  5 (5.0s): ia        bomb. His demands? Two hundred thousand dollars in cash and
-14:52:43 [broll] INFO: Cena  6 (4.1s): ia        four parachutes. The plane touches down in Seattle,
-14:52:45 [broll] INFO: Cena  7 (3.7s): wikimedia the money is handed over, and the passengers are released.
-14:52:52 [broll] INFO: Cena  8 (5.3s): ia        But the nightmare isn't over. Cooper orders the pilot back i
-14:52:59 [broll] INFO: Cena  9 (4.3s): ia        bound for Mexico City. Somewhere over the Washington woods,
-14:53:01 [broll] INFO: Cena 10 (5.1s): wikimedia he does the impossible. He deploys the airstair and parachut
-14:53:09 [broll] INFO: Cena 11 (4.1s): ia        an uncertain fate. For forty-five years,
-14:53:18 [broll] INFO: Cena 12 (5.3s): ia        the FBI hunted him. They reached no definitive conclusions a
-14:53:28 [broll] INFO: Cena 13 (3.7s): ia        fate. Then, nine years later,
-14:53:30 [broll] INFO: Cena 14 (5.8s): wikimedia a boy digging in river mud uncovers six thousand dollars in 
-14:53:40 [broll] INFO: Cena 15 (3.2s): ia        The rest of the fortune? Never found.
-14:53:48 [broll] INFO: Cena 16 (3.9s): ia        In 2016, the FBI officially gave up.
-14:53:57 [broll] INFO: Cena 17 (3.6s): ia        No name, no body, no answers.
-14:54:06 [broll] INFO: Cena 18 (4.7s): ia        Did Cooper perish in those woods, or did he pull off the per
-14:54:14 [broll] INFO: Cena 19 (2.0s): ia        Drop your theory below.
-14:54:14 [video_builder] INFO: Cena 1/19 (imagem, 4.3s)
-14:54:19 [video_builder] INFO: Cena 2/19 (imagem, 4.9s)
-14:54:24 [video_builder] INFO: Cena 3/19 (imagem, 3.7s)
-14:54:29 [video_builder] INFO: Cena 4/19 (imagem, 5.1s)
-14:54:35 [video_builder] INFO: Cena 5/19 (imagem, 5.0s)
-14:54:40 [video_builder] INFO: Cena 6/19 (imagem, 4.1s)
 14:54:45 [video_builder] INFO: Cena 7/19 (imagem, 3.7s)
 14:54:49 [video_builder] INFO: Cena 8/19 (imagem, 5.3s)
 14:54:55 [video_builder] INFO: Cena 9/19 (imagem, 4.3s)
@@ -3998,3 +3973,28 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 22:42:32 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgjH402qzeg/
 22:42:32 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
 07:25:38 [ciclo] INFO: — ciclo 05/12 07:25 —
+16:09:51 [ciclo] INFO: — ciclo 05/12 16:09 —
+16:09:51 [ciclo] INFO: Aprovado automaticamente: A verdadeira identidade do Homem da Máscara de Ferro
+16:09:51 [ciclo] INFO: Vídeo PT de hoje: A verdadeira identidade do Homem da Máscara de Ferro
+16:09:51 [ciclo] INFO: Aprovado automaticamente: The terrifying last radio transmission of Flight 19
+16:09:51 [ciclo] INFO: Vídeo EN de hoje: The terrifying last radio transmission of Flight 19
+16:09:52 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
+16:09:52 [tts] INFO: ElevenLabs: voz George, 971 caracteres (restam 7827)
+16:09:58 [tts] INFO: Narração pronta (elevenlabs): 67.3s, 168 palavras
+16:09:59 [visual_planner] INFO: 14 imagens reais disponíveis nos artigos-fonte
+16:10:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:10:13 [llm] INFO: gemini/gemini-3.5-flash [visual] 1358→912 tokens, US$0.0000, 14.2s
+16:10:13 [visual_planner] INFO: 15 cenas (média 4.5s): 4 com imagem real, 11 com IA
+16:10:13 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+16:10:14 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+16:10:14 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+16:10:14 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+16:10:14 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
+16:10:14 [tts] INFO: ElevenLabs: voz George, 1100 caracteres (restam 7827)
+16:10:21 [tts] INFO: Narração pronta (elevenlabs): 67.6s, 179 palavras
+16:10:21 [visual_planner] INFO: 3 imagens reais disponíveis nos artigos-fonte
+16:10:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:10:36 [llm] INFO: gemini/gemini-3.5-flash [visual] 946→979 tokens, US$0.0000, 14.5s
+16:10:36 [visual_planner] INFO: 15 cenas (média 4.5s): 3 com imagem real, 12 com IA
+16:10:36 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
+16:10:36 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
