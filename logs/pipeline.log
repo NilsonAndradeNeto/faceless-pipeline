@@ -1,12 +1,3 @@
-05:08:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-05:08:46 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 2989→342 tokens, US$0.0000, 50.0s
-05:08:46 [scriptwriter] INFO: Editando para retenção...
-05:09:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-05:09:13 [llm] INFO: gemini/gemini-3.5-flash [critica] 491→286 tokens, US$0.0000, 26.4s
-05:09:13 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 4, 'ritmo': 5, 'viradas': 6, 'climax': 5, 'final': 6}
-05:09:13 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-05:09:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-05:09:33 [llm] INFO: gemini/gemini-3.5-flash [provas] 2831→938 tokens, US$0.0000, 19.9s
 05:09:33 [scriptwriter] INFO: Checagem 1: 14 frases, 2 com problema, 0 para conferir
 05:09:33 [scriptwriter] INFO: Corrigindo:
 - "In a quiet house in Florida, a teenager named Betty tuned her radio and heard a desperate, sobbing woman’s voice: “The water is already knee-deep.”" → contradiz: Nas fontes, quem disse que a água estava na altura do joelho foi o homem, não a mulher. Além disso, a localização em Flórida não é mencionada.
@@ -3998,3 +3989,12 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 22:43:43 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
 22:43:43 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
 22:43:43 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+07:07:05 [ciclo] INFO: — ciclo 06/12 07:07 —
+07:07:05 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
+07:07:05 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+07:07:05 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+07:07:05 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+07:07:05 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+07:07:05 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
+07:07:05 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
+07:07:05 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
