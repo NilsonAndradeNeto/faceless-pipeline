@@ -1,94 +1,3 @@
-14:54:45 [video_builder] INFO: Cena 7/19 (imagem, 3.7s)
-14:54:49 [video_builder] INFO: Cena 8/19 (imagem, 5.3s)
-14:54:55 [video_builder] INFO: Cena 9/19 (imagem, 4.3s)
-14:55:00 [video_builder] INFO: Cena 10/19 (imagem, 5.1s)
-14:55:06 [video_builder] INFO: Cena 11/19 (imagem, 4.1s)
-14:55:11 [video_builder] INFO: Cena 12/19 (imagem, 5.3s)
-14:55:17 [video_builder] INFO: Cena 13/19 (imagem, 3.7s)
-14:55:22 [video_builder] INFO: Cena 14/19 (imagem, 5.8s)
-14:55:28 [video_builder] INFO: Cena 15/19 (imagem, 3.2s)
-14:55:32 [video_builder] INFO: Cena 16/19 (imagem, 3.9s)
-14:55:37 [video_builder] INFO: Cena 17/19 (imagem, 3.6s)
-14:55:42 [video_builder] INFO: Cena 18/19 (imagem, 4.7s)
-14:55:47 [video_builder] INFO: Cena 19/19 (imagem, 2.0s)
-14:55:51 [video_builder] INFO: Música: trilha_04.mp3
-14:56:57 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261110T032523Z_en.mp4 (81.9s)
-14:56:57 [produzir] INFO: ✅ Pronto: The Only Ghost in Aviation History
-21:20:28 [ciclo] INFO: — ciclo 11/11 21:20 —
-21:20:28 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-21:20:28 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-21:20:28 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
-21:20:28 [ciclo] ERROR: Falha ao publicar en youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-21:21:18 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DfnwUqkxTAr/
-05:05:21 [ciclo] INFO: — ciclo 12/11 05:05 —
-05:05:21 [ciclo] INFO: Fila PT vazia — gerando roteiro
-05:05:21 [researcher] INFO: Tema escolhido (pt): O Homem de Somerton e o bilhete 'Tamam Shud'
-05:05:22 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-05:05:22 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 165→126 tokens, US$0.0000, 1.0s
-05:05:23 [researcher] INFO: Fontes: Somerton Man (en), Caso Taman Shud (pt)
-05:05:23 [scriptwriter] INFO: Escrevendo roteiro: O Homem de Somerton e o bilhete 'Tamam Shud'
-05:05:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-05:05:42 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5258→385 tokens, US$0.0000, 19.5s
-05:05:42 [scriptwriter] INFO: Editando para retenção...
-05:06:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-05:06:08 [llm] INFO: gemini/gemini-3.5-flash [critica] 503→315 tokens, US$0.0000, 25.5s
-05:06:08 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 6, 'final': 5}
-05:06:08 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-05:06:25 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-05:06:25 [llm] INFO: gemini/gemini-3.5-flash [provas] 5130→745 tokens, US$0.0000, 17.1s
-05:06:25 [scriptwriter] INFO: Checagem 1: 11 frases, 0 com problema, 0 para conferir
-05:06:25 [scriptwriter] INFO: Roteiro salvo: 168 palavras, 1013 caracteres, confiança alta
-05:06:25 [ciclo] INFO: Fila EN vazia — gerando roteiro
-05:06:25 [researcher] INFO: Tema escolhido (en): Amelia Earhart's last flight over the Pacific
-05:06:26 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-05:06:26 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 161→419 tokens, US$0.0000, 1.0s
-05:06:26 [researcher] INFO: Fontes: Speculation on the disappearance of Amelia Earhart and Fred Noonan (en)
-05:06:26 [scriptwriter] INFO: Escrevendo roteiro: Amelia Earhart's last flight over the Pacific
-05:07:56 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
 05:08:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 05:08:46 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 2989→342 tokens, US$0.0000, 50.0s
 05:08:46 [scriptwriter] INFO: Editando para retenção...
@@ -3998,3 +3907,94 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 16:10:36 [visual_planner] INFO: 15 cenas (média 4.5s): 3 com imagem real, 12 com IA
 16:10:36 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
 16:10:36 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+22:34:01 [ciclo] INFO: — ciclo 05/12 22:34 —
+22:34:01 [ciclo] INFO: Fila PT vazia — gerando roteiro
+22:34:01 [researcher] INFO: Tema escolhido (pt): Kaspar Hauser, o jovem que surgiu do nada em Nuremberg
+22:34:03 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:34:03 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 166→126 tokens, US$0.0000, 1.2s
+22:34:04 [researcher] INFO: Fontes: Kaspar Hauser (en), Kaspar Hauser (pt)
+22:34:04 [scriptwriter] INFO: Escrevendo roteiro: Kaspar Hauser, o jovem que surgiu do nada em Nuremberg
+22:35:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:35:11 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 4129→426 tokens, US$0.0000, 67.0s
+22:35:11 [scriptwriter] INFO: Editando para retenção...
+22:35:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:35:39 [llm] INFO: gemini/gemini-3.5-flash [critica] 528→335 tokens, US$0.0000, 28.8s
+22:35:39 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 8, 'final': 8}
+22:35:39 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+22:36:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:36:00 [llm] INFO: gemini/gemini-3.5-flash [provas] 4025→1163 tokens, US$0.0000, 20.1s
+22:36:00 [scriptwriter] INFO: Checagem 1: 15 frases, 2 com problema, 2 para conferir
+22:36:00 [scriptwriter] INFO: Corrigindo:
+- "Em maio de 1828, esse garoto surgiu sozinho em Nuremberg segurando duas cartas endereçadas a um capitão da cavalaria." → contradiz: A fonte indica que apenas a primeira carta era endereçada ao capitão von Wessenig; a segunda carta era endereçada ao antigo cuidador de Kaspar.
+- "Anos depois, em um jardim, o agressor voltou." → contradiz: A fonte descreve o atacante no jardim como 'um estranho' (a stranger), e não como o retorno do agressor anterior.
+22:36:09 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:36:09 [llm] INFO: gemini/gemini-3.5-flash [correcao] 3958→282 tokens, US$0.0000, 9.2s
+22:36:21 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:36:21 [llm] INFO: gemini/gemini-3.5-flash [provas] 4028→1189 tokens, US$0.0000, 12.3s
+22:36:21 [scriptwriter] INFO: Checagem 2: 15 frases, 0 com problema, 0 para conferir
+22:36:21 [scriptwriter] INFO: Roteiro salvo: 178 palavras, 1009 caracteres, confiança alta
+22:36:21 [ciclo] INFO: Fila EN vazia — gerando roteiro
+22:36:21 [researcher] INFO: Tema escolhido (en): The Man in the Iron Mask
+22:36:22 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:36:22 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 157→140 tokens, US$0.0000, 0.6s
+22:36:22 [researcher] INFO: Fontes: Man in the Iron Mask (en)
+22:36:22 [scriptwriter] INFO: Escrevendo roteiro: The Man in the Iron Mask
+22:36:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:36:34 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3056→328 tokens, US$0.0000, 12.0s
+22:36:34 [scriptwriter] INFO: Editando para retenção...
+22:36:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:36:42 [llm] INFO: gemini/gemini-3.5-flash [critica] 456→287 tokens, US$0.0000, 7.8s
+22:36:42 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6.5, 'ritmo': 7.0, 'viradas': 7.5, 'climax': 7.0, 'final': 7.5}
+22:36:42 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+22:36:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:36:57 [llm] INFO: gemini/gemini-3.5-flash [provas] 2893→1003 tokens, US$0.0000, 14.9s
+22:36:57 [scriptwriter] INFO: Checagem 1: 12 frases, 4 com problema, 0 para conferir
+22:36:57 [scriptwriter] INFO: Corrigindo:
+- "In 1669, King Louis XIV locked away a prisoner for one reason: he simply saw something he wasn't supposed to." → contradiz: O roteiro afirma que ele foi preso por um único motivo (o que viu), enquanto as fontes registram dois motivos: o trabalho que realizou antes de ser preso e o que ele viu.
+- "No guard ever saw his features." → contradiz: As fontes afirmam que o carcereiro Saint-Mars o via diariamente para levar comida e que a máscara só era usada durante transferências entre prisões ou idas às orações.
+- "No inmate ever learned his real name." → sem_base: As fontes não mencionam se os outros prisioneiros souberam ou não a identidade real dele.
+- "Rumors instantly exploded that he was actually the King's secret twin brother, trapped forever to protect the crown." → contradiz: Os rumores iniciais afirmavam que ele era um Marechal da França. A teoria do irmão gêmeo só surgiu muito mais tarde com Voltaire e Alexandre Dumas.
+22:37:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:37:07 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2940→201 tokens, US$0.0000, 9.8s
+22:37:18 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:37:18 [llm] INFO: gemini/gemini-3.5-flash [provas] 2873→829 tokens, US$0.0000, 11.7s
+22:37:18 [scriptwriter] INFO: Checagem 2: 11 frases, 0 com problema, 0 para conferir
+22:37:18 [scriptwriter] INFO: Roteiro salvo: 159 palavras, 905 caracteres, confiança alta
+22:37:18 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
+22:37:22 [broll] INFO: Cena  1 (3.3s): ia        Se você falasse qualquer coisa além de pedir sua comida,
+22:37:26 [broll] INFO: Cena  2 (2.8s): ia        seria executado no mesmo instante.
+22:37:29 [broll] INFO: Cena  3 (5.3s): ia        Em julho de 1669, o rei da França assinou uma ordem secreta
+22:37:38 [broll] INFO: Cena  4 (2.4s): ia        para apagar um prisioneiro do mundo.
+22:37:38 [broll] INFO: Limite de download, aguardando 10s
+22:37:48 [broll] INFO: Limite de download, aguardando 10s
+22:37:58 [broll] INFO: Limite de download, aguardando 10s
+22:38:08 [broll] INFO: Limite de download, aguardando 10s
+22:38:19 [broll] WARNING: Cena 5: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/2/28/Citadelle_de_), tentando a próxima
+22:38:28 [broll] INFO: Cena  5 (4.3s): ia        Trancado na fortaleza de Pignerol sob a guarda de Saint-Mars
+22:38:39 [broll] INFO: Cena  6 (4.3s): ia        ele vivia atrás de portas duplas contra ouvidos curiosos.
+22:38:49 [broll] INFO: Cena  7 (3.6s): ia        Mas esse cárcere guardava uma contradição bizarra:
+22:38:59 [broll] INFO: Cena  8 (4.8s): ia        o homem mais secreto do reino trabalhava servindo outros pre
+22:39:09 [broll] INFO: Cena  9 (4.0s): ia        Nas poucas saídas, cobriam sua cabeça com veludo negro.
+22:39:10 [broll] INFO: Cena 10 (5.4s): wikimedia Com o tempo, a lenda transformou o pano em ferro, dizendo at
+22:39:17 [broll] INFO: Cena 11 (5.9s): ia        de Luís Catorze. Só que as cartas oficiais revelam algo muit
+22:39:26 [broll] INFO: Cena 12 (5.2s): ia        Ele foi preso sob o nome de Eustache Dauger e classificado a
+22:39:26 [broll] INFO: Limite de download, aguardando 10s
+22:39:36 [broll] INFO: Limite de download, aguardando 10s
+22:39:46 [broll] INFO: Limite de download, aguardando 10s
+22:39:56 [broll] INFO: Limite de download, aguardando 10s
+22:40:06 [broll] WARNING: Cena 13: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Lerins-iron_m), tentando a próxima
+22:40:13 [broll] INFO: Cena 13 (5.5s): ia        valet. Ele foi trancado por trinta e quatro anos na escuridã
+22:40:13 [broll] INFO: Limite de download, aguardando 10s
+22:40:23 [broll] INFO: Limite de download, aguardando 60s
+22:41:23 [broll] INFO: Limite de download, aguardando 60s
+22:42:23 [broll] INFO: Limite de download, aguardando 60s
+22:43:23 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead ), tentando a próxima
+22:43:31 [broll] INFO: Cena 14 (5.3s): ia        e pelo que viu. Esse segredo afundou no túmulo na Bastilha s
+22:43:38 [broll] WARNING: @cf/black-forest-labs/flux-2-klein-4b falhou (500): {"errors":[{"message":"AiError: AiError: Output moderation failed: the moderation service is unavailable. (9dc9eeff-063f-463a-880f-bced59ce95e8)","cod
+22:43:43 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+22:43:43 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+22:43:43 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+22:43:43 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+22:43:43 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
+22:43:43 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
+22:43:43 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
