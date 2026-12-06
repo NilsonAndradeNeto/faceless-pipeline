@@ -37,5 +37,15 @@
       "titulo": "Man in the Iron Mask",
       "url": "https://en.wikipedia.org/wiki/Man_in_the_Iron_Mask"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-06",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.1,
+    "atualizado": "2026-12-06 16:08:51"
+  },
+  "voz": "elevenlabs"
 }

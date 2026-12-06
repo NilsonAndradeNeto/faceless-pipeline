@@ -1,0 +1,892 @@
+[
+  {
+    "palavra": "Enquanto",
+    "inicio": 0.046,
+    "fim": 0.453
+  },
+  {
+    "palavra": "ele",
+    "inicio": 0.499,
+    "fim": 0.615
+  },
+  {
+    "palavra": "dormia",
+    "inicio": 0.662,
+    "fim": 1.045
+  },
+  {
+    "palavra": "desacordado",
+    "inicio": 1.091,
+    "fim": 1.834
+  },
+  {
+    "palavra": "por",
+    "inicio": 1.881,
+    "fim": 2.009
+  },
+  {
+    "palavra": "causa",
+    "inicio": 2.067,
+    "fim": 2.334
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.392,
+    "fim": 2.45
+  },
+  {
+    "palavra": "uma",
+    "inicio": 2.485,
+    "fim": 2.624
+  },
+  {
+    "palavra": "água",
+    "inicio": 2.717,
+    "fim": 3.019
+  },
+  {
+    "palavra": "amarga,",
+    "inicio": 3.053,
+    "fim": 3.715
+  },
+  {
+    "palavra": "alguém",
+    "inicio": 4.029,
+    "fim": 4.331
+  },
+  {
+    "palavra": "cortava",
+    "inicio": 4.377,
+    "fim": 4.795
+  },
+  {
+    "palavra": "seu",
+    "inicio": 4.841,
+    "fim": 4.969
+  },
+  {
+    "palavra": "cabelo",
+    "inicio": 5.016,
+    "fim": 5.492
+  },
+  {
+    "palavra": "e",
+    "inicio": 5.608,
+    "fim": 5.677
+  },
+  {
+    "palavra": "suas",
+    "inicio": 5.724,
+    "fim": 5.968
+  },
+  {
+    "palavra": "unhas",
+    "inicio": 6.084,
+    "fim": 6.316
+  },
+  {
+    "palavra": "na",
+    "inicio": 6.362,
+    "fim": 6.432
+  },
+  {
+    "palavra": "penumbra.",
+    "inicio": 6.478,
+    "fim": 7.129
+  },
+  {
+    "palavra": "Em",
+    "inicio": 7.616,
+    "fim": 7.79
+  },
+  {
+    "palavra": "maio",
+    "inicio": 7.837,
+    "fim": 8.115
+  },
+  {
+    "palavra": "de",
+    "inicio": 8.15,
+    "fim": 8.208
+  },
+  {
+    "palavra": "1828,",
+    "inicio": 8.29,
+    "fim": 9.822
+  },
+  {
+    "palavra": "esse",
+    "inicio": 9.985,
+    "fim": 10.194
+  },
+  {
+    "palavra": "garoto",
+    "inicio": 10.24,
+    "fim": 10.588
+  },
+  {
+    "palavra": "surgiu",
+    "inicio": 10.635,
+    "fim": 10.995
+  },
+  {
+    "palavra": "sozinho",
+    "inicio": 11.053,
+    "fim": 11.529
+  },
+  {
+    "palavra": "em",
+    "inicio": 11.587,
+    "fim": 11.668
+  },
+  {
+    "palavra": "Nuremberg",
+    "inicio": 11.714,
+    "fim": 12.376
+  },
+  {
+    "palavra": "segurando",
+    "inicio": 12.608,
+    "fim": 13.142
+  },
+  {
+    "palavra": "duas",
+    "inicio": 13.189,
+    "fim": 13.468
+  },
+  {
+    "palavra": "cartas,",
+    "inicio": 13.549,
+    "fim": 14.222
+  },
+  {
+    "palavra": "uma",
+    "inicio": 14.454,
+    "fim": 14.652
+  },
+  {
+    "palavra": "delas",
+    "inicio": 14.698,
+    "fim": 15.023
+  },
+  {
+    "palavra": "endereçada",
+    "inicio": 15.081,
+    "fim": 15.732
+  },
+  {
+    "palavra": "a",
+    "inicio": 15.79,
+    "fim": 15.824
+  },
+  {
+    "palavra": "um",
+    "inicio": 15.871,
+    "fim": 15.929
+  },
+  {
+    "palavra": "capitão",
+    "inicio": 15.999,
+    "fim": 16.428
+  },
+  {
+    "palavra": "da",
+    "inicio": 16.463,
+    "fim": 16.532
+  },
+  {
+    "palavra": "cavalaria.",
+    "inicio": 16.579,
+    "fim": 17.38
+  },
+  {
+    "palavra": "O",
+    "inicio": 17.867,
+    "fim": 17.949
+  },
+  {
+    "palavra": "jovem",
+    "inicio": 18.03,
+    "fim": 18.367
+  },
+  {
+    "palavra": "se",
+    "inicio": 18.425,
+    "fim": 18.494
+  },
+  {
+    "palavra": "chamava",
+    "inicio": 18.541,
+    "fim": 18.97
+  },
+  {
+    "palavra": "Kaspar",
+    "inicio": 19.087,
+    "fim": 19.516
+  },
+  {
+    "palavra": "Hauser.",
+    "inicio": 19.586,
+    "fim": 20.155
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 20.515,
+    "fim": 20.747
+  },
+  {
+    "palavra": "mal",
+    "inicio": 20.805,
+    "fim": 20.956
+  },
+  {
+    "palavra": "falava",
+    "inicio": 21.014,
+    "fim": 21.548
+  },
+  {
+    "palavra": "e",
+    "inicio": 21.664,
+    "fim": 21.78
+  },
+  {
+    "palavra": "só",
+    "inicio": 21.838,
+    "fim": 21.954
+  },
+  {
+    "palavra": "repetia",
+    "inicio": 22.001,
+    "fim": 22.523
+  },
+  {
+    "palavra": "que",
+    "inicio": 22.581,
+    "fim": 22.662
+  },
+  {
+    "palavra": "queria",
+    "inicio": 22.709,
+    "fim": 22.987
+  },
+  {
+    "palavra": "ser",
+    "inicio": 23.046,
+    "fim": 23.185
+  },
+  {
+    "palavra": "cavaleiro.",
+    "inicio": 23.243,
+    "fim": 23.951
+  },
+  {
+    "palavra": "Ao",
+    "inicio": 24.439,
+    "fim": 24.601
+  },
+  {
+    "palavra": "aprender",
+    "inicio": 24.624,
+    "fim": 25.054
+  },
+  {
+    "palavra": "a",
+    "inicio": 25.1,
+    "fim": 25.124
+  },
+  {
+    "palavra": "se",
+    "inicio": 25.17,
+    "fim": 25.251
+  },
+  {
+    "palavra": "comunicar,",
+    "inicio": 25.298,
+    "fim": 26.122
+  },
+  {
+    "palavra": "revelou",
+    "inicio": 26.238,
+    "fim": 26.633
+  },
+  {
+    "palavra": "algo",
+    "inicio": 26.714,
+    "fim": 26.958
+  },
+  {
+    "palavra": "estarrecedor:",
+    "inicio": 27.039,
+    "fim": 28.003
+  },
+  {
+    "palavra": "viveu",
+    "inicio": 28.363,
+    "fim": 28.711
+  },
+  {
+    "palavra": "a",
+    "inicio": 28.769,
+    "fim": 28.792
+  },
+  {
+    "palavra": "vida",
+    "inicio": 28.839,
+    "fim": 29.071
+  },
+  {
+    "palavra": "toda",
+    "inicio": 29.141,
+    "fim": 29.443
+  },
+  {
+    "palavra": "preso",
+    "inicio": 29.501,
+    "fim": 29.849
+  },
+  {
+    "palavra": "numa",
+    "inicio": 29.895,
+    "fim": 30.07
+  },
+  {
+    "palavra": "cela",
+    "inicio": 30.116,
+    "fim": 30.371
+  },
+  {
+    "palavra": "escura.",
+    "inicio": 30.429,
+    "fim": 31.022
+  },
+  {
+    "palavra": "Toda",
+    "inicio": 31.381,
+    "fim": 31.672
+  },
+  {
+    "palavra": "manhã",
+    "inicio": 31.73,
+    "fim": 32.09
+  },
+  {
+    "palavra": "recebia",
+    "inicio": 32.287,
+    "fim": 32.798
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 32.821,
+    "fim": 33.181
+  },
+  {
+    "palavra": "pão",
+    "inicio": 33.251,
+    "fim": 33.459
+  },
+  {
+    "palavra": "de",
+    "inicio": 33.494,
+    "fim": 33.564
+  },
+  {
+    "palavra": "centeio",
+    "inicio": 33.61,
+    "fim": 34.133
+  },
+  {
+    "palavra": "e",
+    "inicio": 34.156,
+    "fim": 34.226
+  },
+  {
+    "palavra": "água.",
+    "inicio": 34.284,
+    "fim": 34.771
+  },
+  {
+    "palavra": "Até",
+    "inicio": 35.085,
+    "fim": 35.317
+  },
+  {
+    "palavra": "que",
+    "inicio": 35.375,
+    "fim": 35.468
+  },
+  {
+    "palavra": "um",
+    "inicio": 35.514,
+    "fim": 35.572
+  },
+  {
+    "palavra": "homem",
+    "inicio": 35.631,
+    "fim": 35.898
+  },
+  {
+    "palavra": "mascarado",
+    "inicio": 35.921,
+    "fim": 36.513
+  },
+  {
+    "palavra": "o",
+    "inicio": 36.583,
+    "fim": 36.664
+  },
+  {
+    "palavra": "ensinou",
+    "inicio": 36.71,
+    "fim": 37.093
+  },
+  {
+    "palavra": "a",
+    "inicio": 37.151,
+    "fim": 37.175
+  },
+  {
+    "palavra": "andar",
+    "inicio": 37.198,
+    "fim": 37.651
+  },
+  {
+    "palavra": "e",
+    "inicio": 37.813,
+    "fim": 37.929
+  },
+  {
+    "palavra": "o",
+    "inicio": 37.976,
+    "fim": 37.999
+  },
+  {
+    "palavra": "largou",
+    "inicio": 38.045,
+    "fim": 38.336
+  },
+  {
+    "palavra": "na",
+    "inicio": 38.382,
+    "fim": 38.452
+  },
+  {
+    "palavra": "rua.",
+    "inicio": 38.51,
+    "fim": 38.974
+  },
+  {
+    "palavra": "A",
+    "inicio": 39.334,
+    "fim": 39.415
+  },
+  {
+    "palavra": "cidade",
+    "inicio": 39.497,
+    "fim": 39.903
+  },
+  {
+    "palavra": "acolheu",
+    "inicio": 39.938,
+    "fim": 40.333
+  },
+  {
+    "palavra": "Kaspar,",
+    "inicio": 40.391,
+    "fim": 40.948
+  },
+  {
+    "palavra": "mas",
+    "inicio": 41.029,
+    "fim": 41.18
+  },
+  {
+    "palavra": "o",
+    "inicio": 41.25,
+    "fim": 41.273
+  },
+  {
+    "palavra": "perigo",
+    "inicio": 41.319,
+    "fim": 41.633
+  },
+  {
+    "palavra": "não",
+    "inicio": 41.679,
+    "fim": 41.795
+  },
+  {
+    "palavra": "acabou.",
+    "inicio": 41.83,
+    "fim": 42.388
+  },
+  {
+    "palavra": "Primeiro,",
+    "inicio": 42.62,
+    "fim": 43.247
+  },
+  {
+    "palavra": "um",
+    "inicio": 43.316,
+    "fim": 43.398
+  },
+  {
+    "palavra": "invasor",
+    "inicio": 43.432,
+    "fim": 43.839
+  },
+  {
+    "palavra": "encapuzado",
+    "inicio": 43.885,
+    "fim": 44.524
+  },
+  {
+    "palavra": "o",
+    "inicio": 44.57,
+    "fim": 44.593
+  },
+  {
+    "palavra": "atacou",
+    "inicio": 44.64,
+    "fim": 45.046
+  },
+  {
+    "palavra": "com",
+    "inicio": 45.093,
+    "fim": 45.22
+  },
+  {
+    "palavra": "uma",
+    "inicio": 45.244,
+    "fim": 45.383
+  },
+  {
+    "palavra": "lâmina.",
+    "inicio": 45.429,
+    "fim": 45.952
+  },
+  {
+    "palavra": "Anos",
+    "inicio": 46.439,
+    "fim": 46.718
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 46.764,
+    "fim": 47.31
+  },
+  {
+    "palavra": "em",
+    "inicio": 47.368,
+    "fim": 47.484
+  },
+  {
+    "palavra": "um",
+    "inicio": 47.6,
+    "fim": 47.647
+  },
+  {
+    "palavra": "jardim,",
+    "inicio": 47.693,
+    "fim": 48.251
+  },
+  {
+    "palavra": "ele",
+    "inicio": 48.367,
+    "fim": 48.529
+  },
+  {
+    "palavra": "foi",
+    "inicio": 48.576,
+    "fim": 48.692
+  },
+  {
+    "palavra": "novamente",
+    "inicio": 48.727,
+    "fim": 49.214
+  },
+  {
+    "palavra": "atacado.",
+    "inicio": 49.237,
+    "fim": 49.911
+  },
+  {
+    "palavra": "Um",
+    "inicio": 50.329,
+    "fim": 50.433
+  },
+  {
+    "palavra": "estranho",
+    "inicio": 50.491,
+    "fim": 50.898
+  },
+  {
+    "palavra": "cravou",
+    "inicio": 50.933,
+    "fim": 51.269
+  },
+  {
+    "palavra": "uma",
+    "inicio": 51.292,
+    "fim": 51.443
+  },
+  {
+    "palavra": "faca",
+    "inicio": 51.513,
+    "fim": 51.815
+  },
+  {
+    "palavra": "no",
+    "inicio": 51.861,
+    "fim": 51.931
+  },
+  {
+    "palavra": "peito",
+    "inicio": 52.001,
+    "fim": 52.221
+  },
+  {
+    "palavra": "do",
+    "inicio": 52.268,
+    "fim": 52.326
+  },
+  {
+    "palavra": "jovem.",
+    "inicio": 52.384,
+    "fim": 52.918
+  },
+  {
+    "palavra": "No",
+    "inicio": 53.278,
+    "fim": 53.417
+  },
+  {
+    "palavra": "chão,",
+    "inicio": 53.452,
+    "fim": 53.87
+  },
+  {
+    "palavra": "ficou",
+    "inicio": 53.928,
+    "fim": 54.23
+  },
+  {
+    "palavra": "uma",
+    "inicio": 54.253,
+    "fim": 54.392
+  },
+  {
+    "palavra": "bolsa",
+    "inicio": 54.45,
+    "fim": 54.729
+  },
+  {
+    "palavra": "roxa",
+    "inicio": 54.799,
+    "fim": 55.124
+  },
+  {
+    "palavra": "com",
+    "inicio": 55.17,
+    "fim": 55.298
+  },
+  {
+    "palavra": "um",
+    "inicio": 55.356,
+    "fim": 55.426
+  },
+  {
+    "palavra": "bilhete",
+    "inicio": 55.472,
+    "fim": 55.844
+  },
+  {
+    "palavra": "escrito",
+    "inicio": 55.867,
+    "fim": 56.285
+  },
+  {
+    "palavra": "em",
+    "inicio": 56.32,
+    "fim": 56.366
+  },
+  {
+    "palavra": "espelho.",
+    "inicio": 56.412,
+    "fim": 57.005
+  },
+  {
+    "palavra": "Kaspar",
+    "inicio": 57.666,
+    "fim": 58.096
+  },
+  {
+    "palavra": "morreu",
+    "inicio": 58.166,
+    "fim": 58.491
+  },
+  {
+    "palavra": "três",
+    "inicio": 58.549,
+    "fim": 58.827
+  },
+  {
+    "palavra": "dias",
+    "inicio": 58.885,
+    "fim": 59.118
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 59.164,
+    "fim": 59.756
+  },
+  {
+    "palavra": "levando",
+    "inicio": 59.837,
+    "fim": 60.232
+  },
+  {
+    "palavra": "o",
+    "inicio": 60.255,
+    "fim": 60.279
+  },
+  {
+    "palavra": "mistério",
+    "inicio": 60.325,
+    "fim": 60.743
+  },
+  {
+    "palavra": "consigo.",
+    "inicio": 60.789,
+    "fim": 61.44
+  },
+  {
+    "palavra": "Em",
+    "inicio": 61.858,
+    "fim": 61.974
+  },
+  {
+    "palavra": "2024,",
+    "inicio": 62.032,
+    "fim": 63.065
+  },
+  {
+    "palavra": "exames",
+    "inicio": 63.204,
+    "fim": 63.669
+  },
+  {
+    "palavra": "de",
+    "inicio": 63.727,
+    "fim": 63.796
+  },
+  {
+    "palavra": "DNA",
+    "inicio": 63.854,
+    "fim": 64.272
+  },
+  {
+    "palavra": "provaram",
+    "inicio": 64.342,
+    "fim": 64.83
+  },
+  {
+    "palavra": "que",
+    "inicio": 64.888,
+    "fim": 64.981
+  },
+  {
+    "palavra": "ele",
+    "inicio": 65.016,
+    "fim": 65.155
+  },
+  {
+    "palavra": "não",
+    "inicio": 65.201,
+    "fim": 65.364
+  },
+  {
+    "palavra": "era",
+    "inicio": 65.41,
+    "fim": 65.561
+  },
+  {
+    "palavra": "um",
+    "inicio": 65.585,
+    "fim": 65.631
+  },
+  {
+    "palavra": "príncipe.",
+    "inicio": 65.689,
+    "fim": 66.304
+  },
+  {
+    "palavra": "Para",
+    "inicio": 66.618,
+    "fim": 66.815
+  },
+  {
+    "palavra": "você,",
+    "inicio": 66.862,
+    "fim": 67.314
+  },
+  {
+    "palavra": "quem",
+    "inicio": 67.547,
+    "fim": 67.721
+  },
+  {
+    "palavra": "era",
+    "inicio": 67.79,
+    "fim": 67.999
+  },
+  {
+    "palavra": "Kaspar",
+    "inicio": 68.057,
+    "fim": 68.429
+  },
+  {
+    "palavra": "Hauser:",
+    "inicio": 68.487,
+    "fim": 69.044
+  },
+  {
+    "palavra": "uma",
+    "inicio": 69.462,
+    "fim": 69.648
+  },
+  {
+    "palavra": "vítima",
+    "inicio": 69.694,
+    "fim": 70.008
+  },
+  {
+    "palavra": "real",
+    "inicio": 70.066,
+    "fim": 70.438
+  },
+  {
+    "palavra": "ou",
+    "inicio": 70.6,
+    "fim": 70.739
+  },
+  {
+    "palavra": "um",
+    "inicio": 70.774,
+    "fim": 70.821
+  },
+  {
+    "palavra": "mestre",
+    "inicio": 70.867,
+    "fim": 71.25
+  },
+  {
+    "palavra": "da",
+    "inicio": 71.297,
+    "fim": 71.366
+  },
+  {
+    "palavra": "mentira?",
+    "inicio": 71.413,
+    "fim": 72.016
+  }
+]

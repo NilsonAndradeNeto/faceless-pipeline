@@ -1,36 +1,3 @@
-05:09:33 [scriptwriter] INFO: Checagem 1: 14 frases, 2 com problema, 0 para conferir
-05:09:33 [scriptwriter] INFO: Corrigindo:
-- "In a quiet house in Florida, a teenager named Betty tuned her radio and heard a desperate, sobbing woman’s voice: “The water is already knee-deep.”" → contradiz: Nas fontes, quem disse que a água estava na altura do joelho foi o homem, não a mulher. Além disso, a localização em Flórida não é mencionada.
-- "They even recovered a human skull tucked under a tree." → contradiz: O crânio foi descoberto anteriormente em abril de 1940 e enterrado; o que foi encontrado sob a árvore posteriormente foram outros ossos, uma garrafa, um sapato e a caixa do sextante.
-05:09:35 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-05:09:35 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-05:11:05 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-05:11:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-05:11:06 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-05:11:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-05:11:40 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
-05:11:40 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-05:11:40 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261112T080626Z_en.json (tópico fica pendente)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
-    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
-    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
-RuntimeError: Todos os provedores de LLM falharam: Error code: 503
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 159, in checar_fatos
-    roteiro = chat([{"role": "user", "content": PROMPT_CORRECAO.format(
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
     raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
 agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
 15:02:02 [ciclo] INFO: — ciclo 12/11 15:02 —
@@ -3998,3 +3965,36 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 07:07:05 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
 07:07:05 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
 07:07:05 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+16:08:02 [ciclo] INFO: — ciclo 06/12 16:08 —
+16:08:02 [ciclo] INFO: Aprovado automaticamente: O mistério do garoto que surgiu do nada em 1828
+16:08:02 [ciclo] INFO: Vídeo PT de hoje: O mistério do garoto que surgiu do nada em 1828
+16:08:02 [ciclo] INFO: Aprovado automaticamente: The 34-Year Secret King Louis XIV Tried to Erase
+16:08:02 [ciclo] INFO: Vídeo EN de hoje: The 34-Year Secret King Louis XIV Tried to Erase
+16:08:02 [produzir] INFO: ▶ Produzindo: O mistério do garoto que surgiu do nada em 1828
+16:08:02 [tts] INFO: ElevenLabs: voz George, 1009 caracteres (restam 5756)
+16:08:09 [tts] INFO: Narração pronta (elevenlabs): 72.0s, 178 palavras
+16:08:09 [visual_planner] INFO: 9 imagens reais disponíveis nos artigos-fonte
+16:08:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:08:14 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:08:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:08:32 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1082→1268 tokens, US$0.0000, 17.7s
+16:08:32 [visual_planner] INFO: 18 cenas (média 4.0s): 5 com imagem real, 13 com IA
+16:08:32 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+16:08:32 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+16:08:33 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+16:08:33 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+16:08:33 [produzir] INFO: ▶ Produzindo: The 34-Year Secret King Louis XIV Tried to Erase
+16:08:33 [tts] INFO: ElevenLabs: voz George, 905 caracteres (restam 5756)
+16:08:39 [tts] INFO: Narração pronta (elevenlabs): 59.2s, 159 palavras
+16:08:39 [visual_planner] INFO: 12 imagens reais disponíveis nos artigos-fonte
+16:08:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:08:40 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:08:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:08:51 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1198→922 tokens, US$0.0000, 10.8s
+16:08:51 [visual_planner] INFO: 14 cenas (média 4.3s): 3 com imagem real, 11 com IA
+16:08:51 [produzir] INFO: Adiantado até 'plano visual': The 34-Year Secret King Louis XIV Tried to Erase
+16:08:51 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
+16:08:51 [produzir] INFO: Adiantado até 'plano visual': A verdadeira identidade do Homem da Máscara de Ferro
+16:08:51 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
+16:08:51 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
+16:08:51 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
