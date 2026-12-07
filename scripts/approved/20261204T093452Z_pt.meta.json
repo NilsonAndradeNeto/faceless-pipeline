@@ -45,11 +45,17 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-05",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.1,
-    "atualizado": "2026-12-06 22:51:32"
+    "progresso": 1.0,
+    "atualizado": "2026-12-07 08:16:42"
   },
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Man in the Iron Masque crop.jpg — AnonymousUnknown author (Public domain)"
+  ],
+  "imagens_ia": 14,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261204T093452Z_pt.mp4",
+  "duracao_seg": 67.9
 }
