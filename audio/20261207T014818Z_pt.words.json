@@ -1,0 +1,932 @@
+[
+  {
+    "palavra": "Duas",
+    "inicio": 0.058,
+    "fim": 0.325
+  },
+  {
+    "palavra": "crianças",
+    "inicio": 0.383,
+    "fim": 0.917
+  },
+  {
+    "palavra": "de",
+    "inicio": 0.952,
+    "fim": 1.01
+  },
+  {
+    "palavra": "pele",
+    "inicio": 1.068,
+    "fim": 1.324
+  },
+  {
+    "palavra": "completamente",
+    "inicio": 1.37,
+    "fim": 2.078
+  },
+  {
+    "palavra": "verde",
+    "inicio": 2.136,
+    "fim": 2.566
+  },
+  {
+    "palavra": "foram",
+    "inicio": 2.763,
+    "fim": 3.007
+  },
+  {
+    "palavra": "encontradas",
+    "inicio": 3.042,
+    "fim": 3.657
+  },
+  {
+    "palavra": "ao",
+    "inicio": 3.715,
+    "fim": 3.796
+  },
+  {
+    "palavra": "lado",
+    "inicio": 3.843,
+    "fim": 4.098
+  },
+  {
+    "palavra": "de",
+    "inicio": 4.145,
+    "fim": 4.191
+  },
+  {
+    "palavra": "uma",
+    "inicio": 4.214,
+    "fim": 4.331
+  },
+  {
+    "palavra": "armadilha",
+    "inicio": 4.354,
+    "fim": 4.853
+  },
+  {
+    "palavra": "de",
+    "inicio": 4.899,
+    "fim": 4.969
+  },
+  {
+    "palavra": "lobos!",
+    "inicio": 5.016,
+    "fim": 5.677
+  },
+  {
+    "palavra": "No",
+    "inicio": 6.095,
+    "fim": 6.223
+  },
+  {
+    "palavra": "século",
+    "inicio": 6.258,
+    "fim": 6.618
+  },
+  {
+    "palavra": "doze,",
+    "inicio": 6.676,
+    "fim": 7.152
+  },
+  {
+    "palavra": "durante",
+    "inicio": 7.245,
+    "fim": 7.593
+  },
+  {
+    "palavra": "o",
+    "inicio": 7.616,
+    "fim": 7.639
+  },
+  {
+    "palavra": "reinado",
+    "inicio": 7.686,
+    "fim": 8.15
+  },
+  {
+    "palavra": "do",
+    "inicio": 8.197,
+    "fim": 8.278
+  },
+  {
+    "palavra": "Rei",
+    "inicio": 8.348,
+    "fim": 8.533
+  },
+  {
+    "palavra": "Estêvão",
+    "inicio": 8.568,
+    "fim": 9.207
+  },
+  {
+    "palavra": "no",
+    "inicio": 9.323,
+    "fim": 9.439
+  },
+  {
+    "palavra": "vilarejo",
+    "inicio": 9.485,
+    "fim": 9.95
+  },
+  {
+    "palavra": "de",
+    "inicio": 9.996,
+    "fim": 10.066
+  },
+  {
+    "palavra": "Woolpit,",
+    "inicio": 10.136,
+    "fim": 10.937
+  },
+  {
+    "palavra": "o",
+    "inicio": 11.099,
+    "fim": 11.18
+  },
+  {
+    "palavra": "irmão",
+    "inicio": 11.215,
+    "fim": 11.587
+  },
+  {
+    "palavra": "e",
+    "inicio": 11.668,
+    "fim": 11.691
+  },
+  {
+    "palavra": "a",
+    "inicio": 11.726,
+    "fim": 11.761
+  },
+  {
+    "palavra": "irmã",
+    "inicio": 11.796,
+    "fim": 12.167
+  },
+  {
+    "palavra": "falavam",
+    "inicio": 12.283,
+    "fim": 12.841
+  },
+  {
+    "palavra": "uma",
+    "inicio": 12.864,
+    "fim": 13.038
+  },
+  {
+    "palavra": "língua",
+    "inicio": 13.096,
+    "fim": 13.433
+  },
+  {
+    "palavra": "incompreensível",
+    "inicio": 13.491,
+    "fim": 14.466
+  },
+  {
+    "palavra": "e",
+    "inicio": 14.663,
+    "fim": 14.779
+  },
+  {
+    "palavra": "recusavam",
+    "inicio": 14.837,
+    "fim": 15.418
+  },
+  {
+    "palavra": "qualquer",
+    "inicio": 15.476,
+    "fim": 15.847
+  },
+  {
+    "palavra": "alimento,",
+    "inicio": 15.905,
+    "fim": 16.521
+  },
+  {
+    "palavra": "aceitando",
+    "inicio": 16.683,
+    "fim": 17.24
+  },
+  {
+    "palavra": "comer",
+    "inicio": 17.287,
+    "fim": 17.6
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 17.658,
+    "fim": 18.03
+  },
+  {
+    "palavra": "favas",
+    "inicio": 18.1,
+    "fim": 18.401
+  },
+  {
+    "palavra": "cruas.",
+    "inicio": 18.459,
+    "fim": 19.11
+  },
+  {
+    "palavra": "Conforme",
+    "inicio": 19.771,
+    "fim": 20.294
+  },
+  {
+    "palavra": "se",
+    "inicio": 20.34,
+    "fim": 20.422
+  },
+  {
+    "palavra": "alimentavam,",
+    "inicio": 20.445,
+    "fim": 21.304
+  },
+  {
+    "palavra": "a",
+    "inicio": 21.397,
+    "fim": 21.455
+  },
+  {
+    "palavra": "pele",
+    "inicio": 21.536,
+    "fim": 21.757
+  },
+  {
+    "palavra": "perdeu",
+    "inicio": 21.792,
+    "fim": 22.209
+  },
+  {
+    "palavra": "o",
+    "inicio": 22.244,
+    "fim": 22.268
+  },
+  {
+    "palavra": "tom",
+    "inicio": 22.337,
+    "fim": 22.523
+  },
+  {
+    "palavra": "verde",
+    "inicio": 22.604,
+    "fim": 23.034
+  },
+  {
+    "palavra": "e",
+    "inicio": 23.069,
+    "fim": 23.231
+  },
+  {
+    "palavra": "ambos",
+    "inicio": 23.289,
+    "fim": 23.579
+  },
+  {
+    "palavra": "foram",
+    "inicio": 23.649,
+    "fim": 23.87
+  },
+  {
+    "palavra": "batizados.",
+    "inicio": 23.905,
+    "fim": 24.787
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 25.205,
+    "fim": 25.356
+  },
+  {
+    "palavra": "o",
+    "inicio": 25.414,
+    "fim": 25.437
+  },
+  {
+    "palavra": "menino",
+    "inicio": 25.483,
+    "fim": 25.785
+  },
+  {
+    "palavra": "adoeceu",
+    "inicio": 25.82,
+    "fim": 26.412
+  },
+  {
+    "palavra": "e",
+    "inicio": 26.61,
+    "fim": 26.668
+  },
+  {
+    "palavra": "morreu.",
+    "inicio": 26.714,
+    "fim": 27.26
+  },
+  {
+    "palavra": "A",
+    "inicio": 27.747,
+    "fim": 27.805
+  },
+  {
+    "palavra": "menina",
+    "inicio": 27.887,
+    "fim": 28.212
+  },
+  {
+    "palavra": "sobreviveu,",
+    "inicio": 28.258,
+    "fim": 29.071
+  },
+  {
+    "palavra": "trabalhou",
+    "inicio": 29.21,
+    "fim": 29.651
+  },
+  {
+    "palavra": "no",
+    "inicio": 29.698,
+    "fim": 29.756
+  },
+  {
+    "palavra": "solar",
+    "inicio": 29.802,
+    "fim": 30.127
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.197,
+    "fim": 30.29
+  },
+  {
+    "palavra": "Richard",
+    "inicio": 30.36,
+    "fim": 30.696
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.766,
+    "fim": 30.836
+  },
+  {
+    "palavra": "Calne",
+    "inicio": 30.894,
+    "fim": 31.335
+  },
+  {
+    "palavra": "e",
+    "inicio": 31.475,
+    "fim": 31.614
+  },
+  {
+    "palavra": "aprendeu",
+    "inicio": 31.66,
+    "fim": 32.113
+  },
+  {
+    "palavra": "inglês.",
+    "inicio": 32.16,
+    "fim": 32.763
+  },
+  {
+    "palavra": "Só",
+    "inicio": 33.541,
+    "fim": 33.773
+  },
+  {
+    "palavra": "então",
+    "inicio": 33.843,
+    "fim": 34.18
+  },
+  {
+    "palavra": "ela",
+    "inicio": 34.215,
+    "fim": 34.342
+  },
+  {
+    "palavra": "fez",
+    "inicio": 34.412,
+    "fim": 34.621
+  },
+  {
+    "palavra": "a",
+    "inicio": 34.679,
+    "fim": 34.702
+  },
+  {
+    "palavra": "revelação",
+    "inicio": 34.76,
+    "fim": 35.387
+  },
+  {
+    "palavra": "que",
+    "inicio": 35.434,
+    "fim": 35.526
+  },
+  {
+    "palavra": "intriga",
+    "inicio": 35.573,
+    "fim": 36.037
+  },
+  {
+    "palavra": "historiadores",
+    "inicio": 36.072,
+    "fim": 36.862
+  },
+  {
+    "palavra": "até",
+    "inicio": 36.931,
+    "fim": 37.14
+  },
+  {
+    "palavra": "hoje:",
+    "inicio": 37.21,
+    "fim": 37.744
+  },
+  {
+    "palavra": "contou",
+    "inicio": 38.324,
+    "fim": 38.742
+  },
+  {
+    "palavra": "que",
+    "inicio": 38.8,
+    "fim": 38.893
+  },
+  {
+    "palavra": "vinha",
+    "inicio": 38.951,
+    "fim": 39.195
+  },
+  {
+    "palavra": "da",
+    "inicio": 39.242,
+    "fim": 39.323
+  },
+  {
+    "palavra": "Terra",
+    "inicio": 39.393,
+    "fim": 39.66
+  },
+  {
+    "palavra": "de",
+    "inicio": 39.718,
+    "fim": 39.787
+  },
+  {
+    "palavra": "São",
+    "inicio": 39.845,
+    "fim": 40.019
+  },
+  {
+    "palavra": "Martinho,",
+    "inicio": 40.043,
+    "fim": 40.739
+  },
+  {
+    "palavra": "um",
+    "inicio": 41.053,
+    "fim": 41.134
+  },
+  {
+    "palavra": "lugar",
+    "inicio": 41.18,
+    "fim": 41.482
+  },
+  {
+    "palavra": "subterrâneo",
+    "inicio": 41.529,
+    "fim": 42.272
+  },
+  {
+    "palavra": "onde",
+    "inicio": 42.411,
+    "fim": 42.655
+  },
+  {
+    "palavra": "o",
+    "inicio": 42.69,
+    "fim": 42.713
+  },
+  {
+    "palavra": "sol",
+    "inicio": 42.771,
+    "fim": 42.992
+  },
+  {
+    "palavra": "nunca",
+    "inicio": 43.05,
+    "fim": 43.317
+  },
+  {
+    "palavra": "brilha,",
+    "inicio": 43.363,
+    "fim": 43.886
+  },
+  {
+    "palavra": "a",
+    "inicio": 44.246,
+    "fim": 44.304
+  },
+  {
+    "palavra": "luz",
+    "inicio": 44.373,
+    "fim": 44.617
+  },
+  {
+    "palavra": "é",
+    "inicio": 44.675,
+    "fim": 44.698
+  },
+  {
+    "palavra": "de",
+    "inicio": 44.745,
+    "fim": 44.814
+  },
+  {
+    "palavra": "crepúsculo",
+    "inicio": 44.849,
+    "fim": 45.569
+  },
+  {
+    "palavra": "e",
+    "inicio": 45.639,
+    "fim": 45.685
+  },
+  {
+    "palavra": "tudo",
+    "inicio": 45.755,
+    "fim": 45.987
+  },
+  {
+    "palavra": "é",
+    "inicio": 46.033,
+    "fim": 46.057
+  },
+  {
+    "palavra": "verde.",
+    "inicio": 46.103,
+    "fim": 46.718
+  },
+  {
+    "palavra": "Elas",
+    "inicio": 47.496,
+    "fim": 47.775
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 47.845,
+    "fim": 48.228
+  },
+  {
+    "palavra": "seguiam",
+    "inicio": 48.251,
+    "fim": 48.693
+  },
+  {
+    "palavra": "o",
+    "inicio": 48.762,
+    "fim": 48.785
+  },
+  {
+    "palavra": "gado",
+    "inicio": 48.844,
+    "fim": 49.134
+  },
+  {
+    "palavra": "do",
+    "inicio": 49.18,
+    "fim": 49.262
+  },
+  {
+    "palavra": "pai,",
+    "inicio": 49.32,
+    "fim": 49.749
+  },
+  {
+    "palavra": "ouviram",
+    "inicio": 49.865,
+    "fim": 50.26
+  },
+  {
+    "palavra": "sinos",
+    "inicio": 50.341,
+    "fim": 50.794
+  },
+  {
+    "palavra": "e",
+    "inicio": 50.991,
+    "fim": 51.107
+  },
+  {
+    "palavra": "seguiram",
+    "inicio": 51.166,
+    "fim": 51.607
+  },
+  {
+    "palavra": "uma",
+    "inicio": 51.665,
+    "fim": 51.827
+  },
+  {
+    "palavra": "caverna",
+    "inicio": 51.874,
+    "fim": 52.454
+  },
+  {
+    "palavra": "até",
+    "inicio": 52.501,
+    "fim": 52.768
+  },
+  {
+    "palavra": "emergirem",
+    "inicio": 52.791,
+    "fim": 53.36
+  },
+  {
+    "palavra": "no",
+    "inicio": 53.395,
+    "fim": 53.488
+  },
+  {
+    "palavra": "nosso",
+    "inicio": 53.557,
+    "fim": 53.836
+  },
+  {
+    "palavra": "mundo.",
+    "inicio": 53.894,
+    "fim": 54.37
+  },
+  {
+    "palavra": "Dois",
+    "inicio": 54.95,
+    "fim": 55.229
+  },
+  {
+    "palavra": "cronistas",
+    "inicio": 55.275,
+    "fim": 55.868
+  },
+  {
+    "palavra": "medievais",
+    "inicio": 55.914,
+    "fim": 56.564
+  },
+  {
+    "palavra": "registraram",
+    "inicio": 56.68,
+    "fim": 57.4
+  },
+  {
+    "palavra": "a",
+    "inicio": 57.447,
+    "fim": 57.47
+  },
+  {
+    "palavra": "história",
+    "inicio": 57.493,
+    "fim": 57.981
+  },
+  {
+    "palavra": "a",
+    "inicio": 58.039,
+    "fim": 58.085
+  },
+  {
+    "palavra": "partir",
+    "inicio": 58.143,
+    "fim": 58.491
+  },
+  {
+    "palavra": "de",
+    "inicio": 58.549,
+    "fim": 58.619
+  },
+  {
+    "palavra": "relatos",
+    "inicio": 58.677,
+    "fim": 59.095
+  },
+  {
+    "palavra": "locais",
+    "inicio": 59.165,
+    "fim": 59.652
+  },
+  {
+    "palavra": "e",
+    "inicio": 59.792,
+    "fim": 59.885
+  },
+  {
+    "palavra": "fontes",
+    "inicio": 59.966,
+    "fim": 60.314
+  },
+  {
+    "palavra": "anônimas.",
+    "inicio": 60.384,
+    "fim": 61.127
+  },
+  {
+    "palavra": "Uma",
+    "inicio": 61.487,
+    "fim": 61.696
+  },
+  {
+    "palavra": "teoria",
+    "inicio": 61.754,
+    "fim": 62.16
+  },
+  {
+    "palavra": "afirma",
+    "inicio": 62.207,
+    "fim": 62.764
+  },
+  {
+    "palavra": "que",
+    "inicio": 62.81,
+    "fim": 62.88
+  },
+  {
+    "palavra": "foram",
+    "inicio": 62.938,
+    "fim": 63.147
+  },
+  {
+    "palavra": "crianças",
+    "inicio": 63.205,
+    "fim": 63.774
+  },
+  {
+    "palavra": "sequestradas",
+    "inicio": 63.821,
+    "fim": 64.691
+  },
+  {
+    "palavra": "e",
+    "inicio": 64.773,
+    "fim": 64.842
+  },
+  {
+    "palavra": "dopadas.",
+    "inicio": 64.9,
+    "fim": 65.609
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 66.027,
+    "fim": 66.201
+  },
+  {
+    "palavra": "a",
+    "inicio": 66.259,
+    "fim": 66.282
+  },
+  {
+    "palavra": "garota",
+    "inicio": 66.328,
+    "fim": 66.653
+  },
+  {
+    "palavra": "cresceu",
+    "inicio": 66.688,
+    "fim": 67.176
+  },
+  {
+    "palavra": "e",
+    "inicio": 67.269,
+    "fim": 67.338
+  },
+  {
+    "palavra": "viveu",
+    "inicio": 67.385,
+    "fim": 67.698
+  },
+  {
+    "palavra": "até",
+    "inicio": 67.756,
+    "fim": 68.023
+  },
+  {
+    "palavra": "a",
+    "inicio": 68.047,
+    "fim": 68.07
+  },
+  {
+    "palavra": "idade",
+    "inicio": 68.116,
+    "fim": 68.453
+  },
+  {
+    "palavra": "adulta",
+    "inicio": 68.488,
+    "fim": 68.906
+  },
+  {
+    "palavra": "entre",
+    "inicio": 68.987,
+    "fim": 69.266
+  },
+  {
+    "palavra": "os",
+    "inicio": 69.289,
+    "fim": 69.347
+  },
+  {
+    "palavra": "ingleses.",
+    "inicio": 69.417,
+    "fim": 70.148
+  },
+  {
+    "palavra": "Se",
+    "inicio": 70.636,
+    "fim": 70.763
+  },
+  {
+    "palavra": "foi",
+    "inicio": 70.81,
+    "fim": 70.961
+  },
+  {
+    "palavra": "uma",
+    "inicio": 70.996,
+    "fim": 71.147
+  },
+  {
+    "palavra": "farsa,",
+    "inicio": 71.216,
+    "fim": 71.797
+  },
+  {
+    "palavra": "como",
+    "inicio": 71.959,
+    "fim": 72.203
+  },
+  {
+    "palavra": "surgiram",
+    "inicio": 72.249,
+    "fim": 72.726
+  },
+  {
+    "palavra": "com",
+    "inicio": 72.772,
+    "fim": 72.876
+  },
+  {
+    "palavra": "a",
+    "inicio": 72.934,
+    "fim": 72.958
+  },
+  {
+    "palavra": "pele",
+    "inicio": 73.004,
+    "fim": 73.26
+  },
+  {
+    "palavra": "verde?",
+    "inicio": 73.306,
+    "fim": 73.863
+  },
+  {
+    "palavra": "De",
+    "inicio": 74.351,
+    "fim": 74.444
+  },
+  {
+    "palavra": "onde",
+    "inicio": 74.502,
+    "fim": 74.664
+  },
+  {
+    "palavra": "você",
+    "inicio": 74.711,
+    "fim": 74.931
+  },
+  {
+    "palavra": "acha",
+    "inicio": 75.047,
+    "fim": 75.291
+  },
+  {
+    "palavra": "que",
+    "inicio": 75.338,
+    "fim": 75.419
+  },
+  {
+    "palavra": "elas",
+    "inicio": 75.442,
+    "fim": 75.605
+  },
+  {
+    "palavra": "realmente",
+    "inicio": 75.663,
+    "fim": 76.116
+  },
+  {
+    "palavra": "vieram?",
+    "inicio": 76.174,
+    "fim": 76.696
+  }
+]

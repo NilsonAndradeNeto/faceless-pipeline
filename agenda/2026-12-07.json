@@ -1,3 +1,24 @@
 {
-  "data": "2026-12-07"
+  "data": "2026-12-07",
+  "pt": {
+    "script": "20261207T014818Z_pt",
+    "titulo": "O mistério medieval das crianças verdes de Woolpit",
+    "aprovacao": "automatica",
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "tiktok": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
+  },
+  "en": {
+    "script": null,
+    "motivo": "nenhum roteiro válido na fila",
+    "posts": {}
+  }
 }

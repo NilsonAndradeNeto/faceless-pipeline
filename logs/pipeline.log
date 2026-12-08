@@ -1,71 +1,3 @@
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 147, in checar_fatos
-    p = chat([{"role": "user", "content": PROMPT_PROVAS.format(fontes=fontes_txt, roteiro=roteiro)}],
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
-    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
-agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
-03:02:51 [ciclo] INFO: Fila EN vazia — gerando roteiro
-03:02:51 [scriptwriter] INFO: Escrevendo roteiro: Amelia Earhart's last flight over the Pacific
-03:03:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-03:03:28 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-03:03:35 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:03:35 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 2989→342 tokens, US$0.0000, 7.1s
-03:03:35 [scriptwriter] INFO: Editando para retenção...
-03:05:05 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-03:05:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:05:15 [llm] INFO: gemini/gemini-3-flash-preview [critica] 487→303 tokens, US$0.0000, 9.4s
-03:05:15 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 4, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
-03:05:15 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-03:05:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:05:36 [llm] INFO: gemini/gemini-3.5-flash [provas] 2849→1388 tokens, US$0.0000, 21.1s
-03:05:36 [scriptwriter] INFO: Checagem 1: 14 frases, 9 com problema, 0 para conferir
-03:05:36 [scriptwriter] INFO: Corrigindo:
-- ""Destroy the papers in my closet."" → contradiz: A transmissão ouvida por Klenck dizia apenas para pegar a mala no armário ("get the suitcase in my closet"). A instrução sobre destruir os papéis estava em uma carta escrita à mãe quatro anos antes.
-- "In Florida, a teenager heard a woman sobbing through the static, saying the water was knee-deep and her navigator was dying." → contradiz: Quem falou que a água estava na altura do joelho foi o homem, não a mulher. Além disso, a fonte menciona que Noonan estava "gravemente ferido" ("seriously injured"), não que estava morrendo, e não menciona a Flórida.
-- "Then came the chilling request: Earhart told her husband to find a secret suitcase in their California home and burn the documents inside." → contradiz: A fonte indica que ela pediu ao marido no rádio apenas para pegar a mala no armário. O pedido para destruir os papéis contidos na mala estava em uma carta deixada à mãe quatro anos antes.
-- "Months earlier, she’d given her mother the exact same command." → contradiz: A fonte afirma que a carta para a mãe foi enviada quatro anos antes ("Four years earlier"), e não alguns meses antes ("Months earlier").
-- "Searchers found a woman’s shoe, freckle cream, and a skeleton resting under a tree." → contradiz: Debaixo da árvore foram encontrados ossos, uma garrafa, um sapato e uma caixa de sextante. O pomada/creme para sardas ("freckle ointment") é um item mencionado em outro contexto de teorias da TIGHAR, não junto ao esqueleto sob a árvore.
-- "A local doctor claimed the bones were a man’s, then—conveniently—he lost them." → contradiz: A fonte afirma que os ossos foram extraviados/perdidos em Fiji de maneira geral, e não que o médico os perdeu intencionalmente ou "convenientemente".
-- "They’ve been missing for eighty years." → sem_base: As fontes mencionam o extravio dos ossos examinados em 1941 em Fiji, mas não afirmam nem calculam que estão desaparecidos há 80 anos.
-- "But recent analysis proves those measurements were a perfect match for Amelia herself." → contradiz: A fonte diz apenas que pesquisadores contestaram as conclusões de que era homem, mas as medições do médico indicavam 166,4 cm, enquanto Amelia media 173 cm. A fonte não diz que houve prova de um "encaixe perfeito".
-- "She didn’t crash and sink." → sem_base: A fonte aponta a teoria do queda e afundamento no mar ("crash and sink theory") como a explicação mais aceita entre historiadores. Afirmar categoricamente que ela não caiu e afundou não tem base na fonte.
-03:05:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:05:54 [llm] INFO: gemini/gemini-3.5-flash [correcao] 3292→228 tokens, US$0.0000, 18.6s
-03:06:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:06:15 [llm] INFO: gemini/gemini-3.5-flash [provas] 2830→902 tokens, US$0.0000, 20.2s
-03:06:15 [scriptwriter] INFO: Checagem 2: 12 frases, 1 com problema, 0 para conferir
-03:06:15 [scriptwriter] INFO: Corrigindo:
-- "If the bones were hers, why did the doctor make them disappear?" → contradiz: A fonte afirma que os ossos foram extraviados em Fiji e presumidos perdidos ('misplaced in Fiji and presumed lost'), e não que o médico os fez desaparecer intencionalmente.
-03:06:26 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:06:26 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2709→229 tokens, US$0.0000, 11.8s
-03:06:26 [scriptwriter] INFO: Roteiro salvo: 177 palavras, 1035 caracteres, confiança baixa
-14:36:17 [ciclo] INFO: — ciclo 13/11 14:36 —
-14:36:17 [ciclo] WARNING: Sem vídeo PT hoje
-14:36:17 [ciclo] WARNING: 'The Haunting Radio Calls of Amelia Earhart' tem frase sem base na fonte — reescrevendo (1/2)
-14:36:17 [scriptwriter] INFO: Escrevendo roteiro: Amelia Earhart's last flight over the Pacific
-14:36:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-14:36:49 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2989→334 tokens, US$0.0000, 31.4s
-14:36:49 [scriptwriter] INFO: Editando para retenção...
-14:37:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-14:37:33 [llm] INFO: gemini/gemini-3.5-flash [critica] 462→275 tokens, US$0.0000, 44.2s
-14:37:33 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 5, 'final': 6}
-14:37:33 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-14:37:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-14:37:57 [llm] INFO: gemini/gemini-3.5-flash [provas] 2820→1005 tokens, US$0.0000, 24.4s
-14:37:57 [scriptwriter] INFO: Checagem 1: 13 frases, 3 com problema, 0 para conferir
-14:37:57 [scriptwriter] INFO: Corrigindo:
-- "In July 1937, a teenage girl turned on her radio and heard a terrifying broadcast: a woman screaming beside an injured man yelling, 'Water is knee deep, let me out!'" → sem_base: A fonte traz a frase 'Water's knee deep – let me out', mas não menciona que quem ouviu era uma adolescente (teenage girl).
-- "A girl named Betty Klenck listened in horror from California." → sem_base: A fonte cita que Betty Klenck ouviu a transmissão, mas não especifica que ela era uma garota nem que estava na Califórnia (a menção à Califórnia na fonte refere-se ao local do armário de Earhart).
-- "Years before, Amelia asked her husband George to destroy a suitcase in her closet." → contradiz: O roteiro diz que Amelia pediu ao seu marido George para destruir a mala, mas a fonte afirma que ela fez esse pedido em uma carta enviada à sua mãe.
-14:38:22 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-14:38:22 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2849→209 tokens, US$0.0000, 24.7s
-14:38:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 14:38:49 [llm] INFO: gemini/gemini-3.5-flash [provas] 2810→941 tokens, US$0.0000, 26.7s
 14:38:49 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 0 para conferir
 14:38:49 [scriptwriter] INFO: Roteiro salvo: 158 palavras, 928 caracteres, confiança alta
@@ -3998,3 +3930,71 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 08:25:54 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 08:25:54 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 08:25:54 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+22:41:04 [ciclo] INFO: — ciclo 07/12 22:41 —
+22:41:04 [ciclo] INFO: Aprovado automaticamente: O mistério medieval das crianças verdes de Woolpit
+22:41:04 [ciclo] INFO: Vídeo PT de hoje: O mistério medieval das crianças verdes de Woolpit
+22:41:04 [ciclo] WARNING: 'The 5,300-Year-Old Murder in the Alpine Ice' tem frase sem base na fonte — reescrevendo (1/2)
+22:41:04 [scriptwriter] INFO: Escrevendo roteiro: Ötzi the Iceman, murdered 5,300 years ago
+22:41:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:41:24 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2987→345 tokens, US$0.0000, 20.1s
+22:41:24 [scriptwriter] INFO: Editando para retenção...
+22:41:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:41:50 [llm] INFO: gemini/gemini-3.5-flash [critica] 462→280 tokens, US$0.0000, 25.2s
+22:41:50 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 5, 'viradas': 7, 'climax': 6, 'final': 7}
+22:41:50 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+22:42:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:42:08 [llm] INFO: gemini/gemini-3.5-flash [provas] 2817→991 tokens, US$0.0000, 18.5s
+22:42:08 [scriptwriter] INFO: Checagem 1: 14 frases, 1 com problema, 0 para conferir
+22:42:08 [scriptwriter] INFO: Corrigindo:
+- "He was shot from behind." → sem_base: As fontes confirmam a presença de uma ponta de flecha no ombro esquerdo, mas não especificam a trajetória ou se ele foi atingido pelas costas.
+22:42:21 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:42:21 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2685→229 tokens, US$0.0000, 13.1s
+22:42:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:42:41 [llm] INFO: gemini/gemini-3.5-flash [provas] 2818→972 tokens, US$0.0000, 20.2s
+22:42:41 [scriptwriter] INFO: Checagem 2: 14 frases, 1 com problema, 0 para conferir
+22:42:41 [scriptwriter] INFO: Corrigindo:
+- "An x-ray revealed a flint arrowhead lodged deep inside his left shoulder." → sem_base: A fonte menciona a ponta de flecha cravada no ombro esquerdo, mas não menciona que o achado foi feito por meio de raio-X.
+22:42:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:42:47 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2695→224 tokens, US$0.0000, 6.0s
+22:42:47 [scriptwriter] INFO: Roteiro salvo: 173 palavras, 1022 caracteres, confiança baixa
+22:42:47 [ciclo] WARNING: 'The 5,300-Year-Old Murder in the Ice' tem frase sem base na fonte — reescrevendo (2/2)
+22:42:47 [scriptwriter] INFO: Escrevendo roteiro: Ötzi the Iceman, murdered 5,300 years ago
+22:43:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:43:08 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2987→355 tokens, US$0.0000, 20.5s
+22:43:08 [scriptwriter] INFO: Editando para retenção...
+22:43:23 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:43:23 [llm] INFO: gemini/gemini-3.5-flash [critica] 469→307 tokens, US$0.0000, 15.4s
+22:43:23 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6.5, 'ritmo': 5.0, 'viradas': 7.0, 'climax': 7.0, 'final': 6.5}
+22:43:23 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+22:43:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:43:40 [llm] INFO: gemini/gemini-3.5-flash [provas] 2820→1098 tokens, US$0.0000, 17.1s
+22:43:40 [scriptwriter] INFO: Checagem 1: 15 frases, 2 com problema, 0 para conferir
+22:43:40 [scriptwriter] INFO: Corrigindo:
+- "When scientists examined his remains, they assumed he died of exposure." → sem_base: As fontes mencionam que inicialmente pensava-se tratar de um montanhista recém-falecido, mas não afirmam que os cientistas presumiram morte por exposição ao frio/hipotermia (exposure).
+- "He was shot from behind and bled to death alone." → sem_base: A fonte informa a presença da ponta de flecha no ombro esquerdo e indica homicídio, mas não afirma especificamente que ele foi atingido pelas costas ('shot from behind') nem que sangrou até a morte sozinho.
+22:43:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:43:54 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2772→246 tokens, US$0.0000, 13.3s
+22:44:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:44:08 [llm] INFO: gemini/gemini-3.5-flash [provas] 2821→885 tokens, US$0.0000, 14.4s
+22:44:08 [scriptwriter] INFO: Checagem 2: 15 frases, 1 com problema, 0 para conferir
+22:44:08 [scriptwriter] INFO: Corrigindo:
+- "Yet his killer left his priceless copper axe untouched beside his body." → sem_base: As fontes mencionam que o machado de cobre era valioso e foi encontrado entre os pertences de Ötzi, mas não afirmam que o assassino o deixou intocado ao lado do corpo.
+22:44:18 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:44:18 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2704→245 tokens, US$0.0000, 9.5s
+22:44:18 [scriptwriter] INFO: Roteiro salvo: 178 palavras, 1057 caracteres, confiança baixa
+22:44:18 [ciclo] WARNING: 'The 5,300-Year-Old Murder Hidden in Alpine Ice' continuou com frase sem base — pulado
+22:44:18 [ciclo] WARNING: Sem vídeo EN hoje
+22:44:18 [produzir] INFO: ▶ Produzindo: O mistério medieval das crianças verdes de Woolpit
+22:44:19 [tts] INFO: ElevenLabs: voz George, 1083 caracteres (restam 3842)
+22:44:26 [tts] INFO: Narração pronta (elevenlabs): 76.7s, 186 palavras
+22:44:26 [visual_planner] INFO: 4 imagens reais disponíveis nos artigos-fonte
+22:44:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:44:40 [llm] INFO: gemini/gemini-3.5-flash [visual] 916→1040 tokens, US$0.0000, 13.9s
+22:44:40 [visual_planner] INFO: 17 cenas (média 4.5s): 0 com imagem real, 17 com IA
+22:44:40 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+22:44:41 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+22:44:41 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+22:44:41 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+22:44:41 [produzir] INFO: ▶ Produzindo: The 34-Year Secret King Louis XIV Tried to Erase
+22:44:41 [produzir] INFO: Adiantado até 'plano visual': The 34-Year Secret King Louis XIV Tried to Erase
+22:44:41 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
