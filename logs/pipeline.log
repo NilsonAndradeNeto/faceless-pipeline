@@ -1,6 +1,3 @@
-18:14:39 [broll] INFO: Cena  6 (3.6s): wikimedia uma roda denteada.
-18:14:50 [broll] INFO: Cena  7 (5.4s): ia        Tudo começou em mil novecentos e um, quando mergulhadores ac
-18:15:00 [broll] INFO: Cena  8 (3.0s): ia        de profundidade na ilha de Anticítera.
 18:15:10 [broll] INFO: Cena  9 (4.2s): ia        Junto com estátuas de mármore, resgataram esse metal corroíd
 18:15:10 [broll] INFO: Limite de download, aguardando 10s
 18:15:20 [broll] INFO: Limite de download, aguardando 10s
@@ -3998,3 +3995,6 @@ AttributeError: 'list' object has no attribute 'get'
 10:16:40 [video_builder] INFO: Música: trilha_01.mp3
 10:17:43 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261207T014818Z_pt.mp4 (77.3s)
 10:17:43 [produzir] INFO: ✅ Pronto: O mistério medieval das crianças verdes de Woolpit
+20:58:25 [ciclo] INFO: — ciclo 08/12 20:58 —
+20:58:25 [ciclo] WARNING: Sem vídeo PT hoje
+20:58:25 [ciclo] WARNING: Sem vídeo EN hoje
