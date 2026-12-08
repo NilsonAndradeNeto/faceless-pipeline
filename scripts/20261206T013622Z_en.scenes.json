@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A prisoner in 17th-century rags sitting at a wooden table, pointing at a bowl of broth, his face obscured by a dark mask, dim candlelight in a stone cell, cinematic atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0484141001e99522.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -19,6 +26,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. Two 17th-century French musketeers in blue tabards standing guard, holding flintlock muskets ready, shadows cast on a damp stone wall, cold and oppressive atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3e2da21b3424aebe.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -30,6 +44,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. King Louis XIV from behind, wearing an ornate gold-embroidered coat and a large wig, sitting at a baroque desk, pressing a signet ring into red wax on a royal decree., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1c6feb1780cbfe7a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -41,6 +62,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A perspective view of three successive heavy oak doors with massive iron hinges and bolts, leading into a dark, narrow stone dungeon corridor, 17th-century architecture., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d851fd2b2037919f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -52,6 +80,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. Close-up of a thick, heavy iron-studded door closing, dust motes dancing in a single beam of light, the interior of a soundproofed stone vault, oppressive silence., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c4abb2afedc981f8.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -69,6 +104,13 @@
         "autor": "Unknown authorUnknown author"
       },
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A montage of four different grim stone fortresses perched on rocky cliffs under a stormy sky, 17th-century French military architecture, dark and forbidding atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4cd1da1184e0a2cb.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -86,6 +128,13 @@
         "autor": "AnonymousUnknown author"
       },
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A man being led through a forest at night, wearing a black velvet mask that covers his entire head, surrounded by guards with torches, cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Man_in_the_Iron_Masque_crop.jpg/1280px-Man_in_the_Iron_Masque_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d0f828f5969af7a2.jpg",
+      "credito": "Man in the Iron Masque crop.jpg — AnonymousUnknown author (Public domain)"
     }
   },
   {
@@ -97,6 +146,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A jailer with a ring of heavy iron keys hanging from his belt, handing a simple wooden bowl and bread to a masked prisoner in a dimly lit cell., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3460f9f4e3614cbf.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -108,6 +164,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A macro shot of a 17th-century handwritten letter in French, the word 'Valet' clearly visible in elegant cursive, a quill and inkwell nearby on a dark desk., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/aafb8b0d8fde5159.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -119,6 +182,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A luxurious 17th-century room with a Marshal's ornate baton and a plumed hat resting on a velvet cushion, golden sunlight streaming through a window, suggesting high status., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c379f650bdb9555a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -136,6 +206,13 @@
         "autor": "Plan.bastille.Saint.Antoine.Paris.png: Viollet le Duc\nderivative work: Hchc2009 "
       },
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. The massive stone towers of the Bastille fortress in Paris at twilight, seen from a low angle, flickering torches on the ramparts, dark and imposing., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/bb5152d1c7a92af9.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -147,6 +224,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A lonely grave in a 17th-century cemetery at night, a simple wooden cross with no name, a shovel leaning against a pile of fresh earth, misty atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5a7f9828695d5930.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -158,6 +242,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A silhouette of a man in a servant's livery watching through a crack in a gilded door, witnessing a secret meeting between powerful nobles in a candlelit palace room., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2dd5f64a7ffa57e5.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -169,6 +260,13 @@
     "visual": {
       "real": null,
       "ia": "France, 1669-1703, Reign of Louis XIV, period-accurate clothing and technology. A rusted, heavy iron mask abandoned on a cold stone floor, a single guttering candle nearby, dramatic shadows, mysterious and haunting atmosphere, 17th-century dungeon setting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6f1db25d252bcd5a.jpg",
+      "credito": "imagem gerada por IA"
     }
   }
 ]

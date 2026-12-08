@@ -44,11 +44,15 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-07",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2026-12-07 22:44:41"
+    "progresso": 1.0,
+    "atualizado": "2026-12-08 10:17:43"
   },
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "creditos_imagens": [],
+  "imagens_ia": 17,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261207T014818Z_pt.mp4",
+  "duracao_seg": 77.3
 }
