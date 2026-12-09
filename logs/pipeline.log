@@ -1,68 +1,3 @@
-18:15:10 [broll] INFO: Cena  9 (4.2s): ia        Junto com estátuas de mármore, resgataram esse metal corroíd
-18:15:10 [broll] INFO: Limite de download, aguardando 10s
-18:15:20 [broll] INFO: Limite de download, aguardando 10s
-18:15:30 [broll] INFO: Limite de download, aguardando 10s
-18:15:41 [broll] INFO: Limite de download, aguardando 10s
-18:15:51 [broll] WARNING: Cena 10: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/d/da/Mechanism_of_), tentando a próxima
-18:15:58 [broll] INFO: Cena 10 (3.9s): ia        Não era uma pedra. Era um mecanismo com mais de trinta engre
-18:15:59 [broll] INFO: Cena 11 (5.4s): wikimedia e a maior roda tinha duzentos e vinte e três dentes cortados
-18:16:01 [broll] INFO: Cena 12 (5.7s): wikimedia O aparelho previa eclipses, a velocidade irregular da Lua e 
-18:16:03 [broll] INFO: Cena 13 (5.2s): wikimedia Era um computador analógico construído no século dois antes 
-18:16:03 [broll] INFO: Limite de download, aguardando 10s
-18:16:13 [broll] INFO: Limite de download, aguardando 10s
-18:16:23 [broll] INFO: Limite de download, aguardando 10s
-18:16:33 [broll] INFO: Limite de download, aguardando 10s
-18:16:43 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/4/46/Clock_Tower_f), tentando a próxima
-18:16:57 [broll] INFO: Cena 14 (5.1s): ia        Máquinas com essa mesma complexidade só reapareceram mil e q
-18:17:06 [broll] INFO: Cena 15 (4.0s): ia        Toda essa tecnologia desapareceu da História sem deixar rast
-18:17:18 [broll] INFO: Cena 16 (5.0s): ia        Se o bronze antigo era sempre reciclado, quantos outros comp
-18:17:28 [broll] INFO: Cena 17 (1.2s): ia        derretidos?
-18:17:28 [video_builder] INFO: Cena 1/17 (imagem, 2.4s)
-18:17:28 [video_builder] INFO: Encoder: x264
-18:17:32 [video_builder] INFO: Cena 2/17 (imagem, 5.4s)
-18:17:40 [video_builder] INFO: Cena 3/17 (imagem, 6.0s)
-18:17:48 [video_builder] INFO: Cena 4/17 (imagem, 6.0s)
-18:17:56 [video_builder] INFO: Cena 5/17 (imagem, 6.0s)
-18:18:04 [video_builder] INFO: Cena 6/17 (imagem, 3.6s)
-18:18:10 [video_builder] INFO: Cena 7/17 (imagem, 5.4s)
-18:18:18 [video_builder] INFO: Cena 8/17 (imagem, 3.0s)
-18:18:23 [video_builder] INFO: Cena 9/17 (imagem, 4.2s)
-18:18:29 [video_builder] INFO: Cena 10/17 (imagem, 3.9s)
-18:18:35 [video_builder] INFO: Cena 11/17 (imagem, 5.4s)
-18:18:43 [video_builder] INFO: Cena 12/17 (imagem, 5.7s)
-18:18:51 [video_builder] INFO: Cena 13/17 (imagem, 5.2s)
-18:18:59 [video_builder] INFO: Cena 14/17 (imagem, 5.1s)
-18:19:06 [video_builder] INFO: Cena 15/17 (imagem, 4.0s)
-18:19:13 [video_builder] INFO: Cena 16/17 (imagem, 5.0s)
-18:19:20 [video_builder] INFO: Cena 17/17 (imagem, 1.2s)
-18:19:23 [video_builder] INFO: Música: trilha_06.mp3
-18:20:44 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261113T055813Z_pt.mp4 (77.7s)
-18:20:44 [produzir] INFO: ✅ Pronto: O computador secreto construído antes de Cristo
-18:20:44 [produzir] INFO: ▶ Produzindo: The Vanishing of the Flannan Isles Keepers
-18:20:48 [broll] INFO: Cena  1 (5.6s): ia        One lighthouse keeper ran straight into a freezing winter st
-18:20:51 [broll] INFO: Cena  2 (3.1s): ia        breaking every single rule he had.
-18:20:53 [broll] INFO: Cena  3 (5.1s): wikimedia On December 26, 1900, three men completely vanished from the
-18:20:54 [broll] INFO: Cena  4 (2.7s): wikimedia Scottish island of Eilean Mòr.
-18:21:06 [broll] INFO: Cena  5 (5.3s): ia        The light had gone dark eleven days earlier, bringing relief
-18:21:08 [broll] INFO: Cena  6 (4.3s): wikimedia rock alone. He climbed the cliff path and opened the door.
-18:21:18 [broll] INFO: Cena  7 (3.4s): ia        Inside, the kitchen was clean, but the clock had stopped.
-18:21:30 [broll] INFO: Cena  8 (3.8s): ia        Then came the chilling part. Two sets of raincoats were miss
-18:21:39 [broll] INFO: Cena  9 (3.4s): ia        yet the third set of oilskins still hung on the wall.
-18:21:50 [broll] INFO: Cena 10 (5.1s): ia        An experienced keeper had abandoned the light and charged in
-18:21:52 [broll] INFO: Cena 11 (5.1s): wikimedia coat. Searchers rushed across the island looking for signs o
-18:21:52 [broll] INFO: Limite de download, aguardando 10s
-18:22:02 [broll] INFO: Limite de download, aguardando 10s
-18:22:12 [broll] INFO: Limite de download, aguardando 10s
-18:22:22 [broll] INFO: Limite de download, aguardando 10s
-18:22:32 [broll] WARNING: Cena 12: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Eilean_a%27_G), tentando a próxima
-18:22:41 [broll] INFO: Cena 12 (3.6s): ia        the western landing, over a hundred feet above the sea.
-18:22:53 [broll] INFO: Cena 13 (4.4s): ia        Iron railings were bent. A rock weighing over a ton was move
-18:23:02 [broll] INFO: Cena 14 (5.2s): ia        Rope boxes were smashed to pieces. A giant wave had climbed 
-18:23:10 [broll] INFO: Cena 15 (3.3s): ia        all three away, leaving no bodies behind.
-18:23:22 [broll] INFO: Cena 16 (4.7s): ia        Why would a trained keeper run into that storm without coat 
-18:23:33 [broll] INFO: Cena 17 (1.4s): ia        What do you think happened?
-18:23:33 [video_builder] INFO: Cena 1/17 (imagem, 5.6s)
-18:23:41 [video_builder] INFO: Cena 2/17 (imagem, 3.1s)
 18:23:45 [video_builder] INFO: Cena 3/17 (imagem, 5.1s)
 18:23:55 [video_builder] INFO: Cena 4/17 (imagem, 2.7s)
 18:23:59 [video_builder] INFO: Cena 5/17 (imagem, 5.3s)
@@ -3998,3 +3933,68 @@ AttributeError: 'list' object has no attribute 'get'
 20:58:25 [ciclo] INFO: — ciclo 08/12 20:58 —
 20:58:25 [ciclo] WARNING: Sem vídeo PT hoje
 20:58:25 [ciclo] WARNING: Sem vídeo EN hoje
+07:41:34 [ciclo] INFO: — ciclo 09/12 07:41 —
+07:41:34 [ciclo] INFO: Fila PT vazia — gerando roteiro
+07:41:34 [scriptwriter] INFO: Escrevendo roteiro: O desaparecimento da Sala de Âmbar na Segunda Guerra
+07:41:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+07:41:52 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3336→425 tokens, US$0.0000, 18.4s
+07:41:52 [scriptwriter] INFO: Editando para retenção...
+07:42:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+07:42:46 [llm] INFO: gemini/gemini-3.5-flash [critica] 527→331 tokens, US$0.0000, 53.4s
+07:42:46 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+07:42:46 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+07:42:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+07:42:57 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+07:43:04 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+07:43:04 [llm] INFO: gemini/gemini-3-flash-preview [provas] 3228→872 tokens, US$0.0000, 7.4s
+07:43:04 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261208T125921Z_pt.json (tópico fica pendente)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
+    escrever(ler_json(arq))
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
+    frases = p.get("frases", [])
+             ^^^^^
+AttributeError: 'list' object has no attribute 'get'
+07:43:04 [ciclo] INFO: Fila EN vazia — gerando roteiro
+07:43:04 [scriptwriter] INFO: Escrevendo roteiro: The sealed tomb of China's first emperor
+07:43:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+07:43:24 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2892→333 tokens, US$0.0000, 19.7s
+07:43:24 [scriptwriter] INFO: Editando para retenção...
+07:43:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+07:43:45 [llm] INFO: gemini/gemini-3.5-flash [critica] 464→285 tokens, US$0.0000, 21.7s
+07:43:45 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 7, 'final': 7}
+07:43:45 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+07:43:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+07:43:47 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+07:45:17 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
+07:45:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+07:45:19 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
+07:45:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+07:45:20 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
+07:45:20 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
+07:45:20 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261208T130541Z_en.json (tópico fica pendente)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
+    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
+    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
+RuntimeError: Todos os provedores de LLM falharam: Error code: 503
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
+    escrever(ler_json(arq))
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 147, in checar_fatos
+    p = chat([{"role": "user", "content": PROMPT_PROVAS.format(fontes=fontes_txt, roteiro=roteiro)}],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
+    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
+agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
