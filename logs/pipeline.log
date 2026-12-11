@@ -1,46 +1,3 @@
-18:24:24 [video_builder] INFO: Cena 9/17 (imagem, 3.4s)
-18:24:29 [video_builder] INFO: Cena 10/17 (imagem, 5.1s)
-18:24:36 [video_builder] INFO: Cena 11/17 (imagem, 5.1s)
-18:24:44 [video_builder] INFO: Cena 12/17 (imagem, 3.6s)
-18:24:49 [video_builder] INFO: Cena 13/17 (imagem, 4.4s)
-18:24:55 [video_builder] INFO: Cena 14/17 (imagem, 5.2s)
-18:25:03 [video_builder] INFO: Cena 15/17 (imagem, 3.3s)
-18:25:08 [video_builder] INFO: Cena 16/17 (imagem, 4.7s)
-18:25:14 [video_builder] INFO: Cena 17/17 (imagem, 1.4s)
-18:25:18 [video_builder] INFO: Música: trilha_04.mp3
-18:26:29 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261114T055028Z_en.mp4 (69.5s)
-18:26:29 [produzir] INFO: ✅ Pronto: The Vanishing of the Flannan Isles Keepers
-18:26:29 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-18:26:29 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-22:38:42 [ciclo] INFO: — ciclo 14/11 22:38 —
-22:38:42 [ciclo] INFO: Fila PT vazia — gerando roteiro
-22:38:42 [researcher] INFO: Tema escolhido (pt): Por que as Linhas de Nazca só fazem sentido vistas do céu
-22:38:43 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-22:38:43 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 165→124 tokens, US$0.0000, 1.2s
-22:38:45 [researcher] INFO: Fontes: Nazca lines (en), Linhas de Nasca (pt)
-22:38:45 [scriptwriter] INFO: Escrevendo roteiro: Por que as Linhas de Nazca só fazem sentido vistas do céu
 22:39:29 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 22:39:29 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5493→396 tokens, US$0.0000, 43.5s
 22:39:29 [scriptwriter] INFO: Editando para retenção...
@@ -3998,3 +3955,46 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 13:39:13 [ciclo] INFO: — ciclo 10/12 13:39 —
 13:39:14 [ciclo] WARNING: Sem vídeo PT hoje
 13:39:14 [ciclo] WARNING: Sem vídeo EN hoje
+05:24:49 [ciclo] INFO: — ciclo 11/12 05:24 —
+05:24:49 [ciclo] INFO: Fila PT vazia — gerando roteiro
+05:24:49 [scriptwriter] INFO: Escrevendo roteiro: O desaparecimento da Sala de Âmbar na Segunda Guerra
+05:25:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:25:13 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3336→398 tokens, US$0.0000, 24.8s
+05:25:13 [scriptwriter] INFO: Editando para retenção...
+05:25:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:25:41 [llm] INFO: gemini/gemini-3.5-flash [critica] 513→331 tokens, US$0.0000, 27.3s
+05:25:41 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+05:25:41 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+05:26:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:26:07 [llm] INFO: gemini/gemini-3.5-flash [provas] 3228→956 tokens, US$0.0000, 25.9s
+05:26:07 [scriptwriter] INFO: Checagem 1: 13 frases, 2 com problema, 0 para conferir
+05:26:07 [scriptwriter] INFO: Corrigindo:
+- "Em outubro de 1941, curadores tentaram um plano desesperado contra a invasão alemã: esconder as paredes com papel de parede comum." → sem_base: As fontes indicam que a tentativa dos curadores ocorreu logo após o início da invasão nazista, e que em 14 de outubro de 1941 a câmara já havia chegado a Königsberg após ser desmontada pelos alemães.
+- "Em 1945, bombas e artilharia reduziram o castelo a ruínas, e a Sala de Âmbar desapareceu sem deixar rastro." → contradiz: Os bombardeios aéreos que destruíram a cidade ocorreram em agosto de 1944, e não em 1945.
+05:26:18 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:26:18 [llm] INFO: gemini/gemini-3.5-flash [correcao] 3209→274 tokens, US$0.0000, 10.9s
+05:26:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:26:31 [llm] INFO: gemini/gemini-3.5-flash [provas] 3223→991 tokens, US$0.0000, 13.6s
+05:26:31 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 0 para conferir
+05:26:31 [scriptwriter] INFO: Roteiro salvo: 170 palavras, 1013 caracteres, confiança alta
+05:26:31 [ciclo] INFO: Fila EN vazia — gerando roteiro
+05:26:31 [scriptwriter] INFO: Escrevendo roteiro: The sealed tomb of China's first emperor
+05:26:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:26:45 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2892→316 tokens, US$0.0000, 14.2s
+05:26:45 [scriptwriter] INFO: Editando para retenção...
+05:27:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:27:06 [llm] INFO: gemini/gemini-3.5-flash [critica] 444→276 tokens, US$0.0000, 20.4s
+05:27:06 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 8}
+05:27:06 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+05:27:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:27:43 [llm] INFO: gemini/gemini-3.5-flash [provas] 2725→732 tokens, US$0.0000, 37.2s
+05:27:43 [scriptwriter] INFO: Checagem 1: 10 frases, 2 com problema, 0 para conferir
+05:27:43 [scriptwriter] INFO: Corrigindo:
+- "Today, eight thousand terracotta soldiers still stand guard outside, but the main tomb chamber remains completely sealed." → contradiz: A fonte afirma que as escavações produziram cerca de 7.000 estátuas de guerreiros e cavalos de terracota ('about 7,000 statues'), contradizendo a afirmação de oito mil.
+- "Soil tests reveal toxic mercury fumes still pulse through the earth inside." → sem_base: As fontes fornecidas não mencionam testes de solo nem a detecção de vapores de mercúrio pulsando na terra.
+05:28:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:28:42 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2670→208 tokens, US$0.0000, 59.1s
+05:29:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+05:29:39 [llm] INFO: gemini/gemini-3.5-flash [provas] 2713→700 tokens, US$0.0000, 57.1s
+05:29:39 [scriptwriter] INFO: Checagem 2: 9 frases, 0 com problema, 0 para conferir
+05:29:39 [scriptwriter] INFO: Roteiro salvo: 165 palavras, 1034 caracteres, confiança alta
