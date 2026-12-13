@@ -1,3 +1,37 @@
 {
-  "data": "2026-12-12"
+  "data": "2026-12-12",
+  "pt": {
+    "script": "20261208T125921Z_pt",
+    "titulo": "O segredo por trás da Sala de Âmbar desaparecida",
+    "aprovacao": "automatica",
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      },
+      "instagram": {
+        "estado": "conta não conectada"
+      },
+      "tiktok": {
+        "estado": "conta não conectada"
+      }
+    }
+  },
+  "en": {
+    "script": "20261208T130541Z_en",
+    "titulo": "Why China Refuses to Open Its First Emperor's Tomb",
+    "aprovacao": "automatica",
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "tiktok": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
+  }
 }

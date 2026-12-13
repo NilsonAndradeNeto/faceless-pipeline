@@ -36,5 +36,15 @@
       "titulo": "Mausoleum of Qin Shi Huang",
       "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-12",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.33,
+    "atualizado": "2026-12-12 23:00:57"
+  },
+  "voz": "elevenlabs"
 }

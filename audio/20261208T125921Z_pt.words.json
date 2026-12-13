@@ -1,0 +1,852 @@
+[
+  {
+    "palavra": "Trinta",
+    "inicio": 0.07,
+    "fim": 0.406
+  },
+  {
+    "palavra": "e",
+    "inicio": 0.441,
+    "fim": 0.476
+  },
+  {
+    "palavra": "seis",
+    "inicio": 0.522,
+    "fim": 0.743
+  },
+  {
+    "palavra": "horas.",
+    "inicio": 0.813,
+    "fim": 1.335
+  },
+  {
+    "palavra": "Esse",
+    "inicio": 1.753,
+    "fim": 2.02
+  },
+  {
+    "palavra": "foi",
+    "inicio": 2.078,
+    "fim": 2.229
+  },
+  {
+    "palavra": "o",
+    "inicio": 2.264,
+    "fim": 2.287
+  },
+  {
+    "palavra": "tempo",
+    "inicio": 2.345,
+    "fim": 2.635
+  },
+  {
+    "palavra": "que",
+    "inicio": 2.67,
+    "fim": 2.752
+  },
+  {
+    "palavra": "soldados",
+    "inicio": 2.798,
+    "fim": 3.309
+  },
+  {
+    "palavra": "nazistas",
+    "inicio": 3.367,
+    "fim": 3.924
+  },
+  {
+    "palavra": "levaram",
+    "inicio": 4.005,
+    "fim": 4.377
+  },
+  {
+    "palavra": "para",
+    "inicio": 4.423,
+    "fim": 4.609
+  },
+  {
+    "palavra": "desmontar",
+    "inicio": 4.667,
+    "fim": 5.236
+  },
+  {
+    "palavra": "seis",
+    "inicio": 5.329,
+    "fim": 5.55
+  },
+  {
+    "palavra": "toneladas",
+    "inicio": 5.608,
+    "fim": 6.223
+  },
+  {
+    "palavra": "de",
+    "inicio": 6.269,
+    "fim": 6.339
+  },
+  {
+    "palavra": "âmbar",
+    "inicio": 6.432,
+    "fim": 6.687
+  },
+  {
+    "palavra": "e",
+    "inicio": 6.734,
+    "fim": 6.757
+  },
+  {
+    "palavra": "ouro",
+    "inicio": 6.815,
+    "fim": 7.129
+  },
+  {
+    "palavra": "de",
+    "inicio": 7.291,
+    "fim": 7.372
+  },
+  {
+    "palavra": "um",
+    "inicio": 7.407,
+    "fim": 7.454
+  },
+  {
+    "palavra": "palácio",
+    "inicio": 7.5,
+    "fim": 7.918
+  },
+  {
+    "palavra": "russo.",
+    "inicio": 7.953,
+    "fim": 8.51
+  },
+  {
+    "palavra": "Em",
+    "inicio": 8.928,
+    "fim": 9.091
+  },
+  {
+    "palavra": "1716,",
+    "inicio": 9.16,
+    "fim": 10.693
+  },
+  {
+    "palavra": "o",
+    "inicio": 10.832,
+    "fim": 10.913
+  },
+  {
+    "palavra": "czar",
+    "inicio": 11.029,
+    "fim": 11.424
+  },
+  {
+    "palavra": "Pedro",
+    "inicio": 11.505,
+    "fim": 11.831
+  },
+  {
+    "palavra": "Primeiro",
+    "inicio": 11.865,
+    "fim": 12.388
+  },
+  {
+    "palavra": "recebeu",
+    "inicio": 12.527,
+    "fim": 13.026
+  },
+  {
+    "palavra": "a",
+    "inicio": 13.084,
+    "fim": 13.108
+  },
+  {
+    "palavra": "Oitava",
+    "inicio": 13.154,
+    "fim": 13.653
+  },
+  {
+    "palavra": "Maravilha",
+    "inicio": 13.711,
+    "fim": 14.176
+  },
+  {
+    "palavra": "do",
+    "inicio": 14.211,
+    "fim": 14.292
+  },
+  {
+    "palavra": "Mundo:",
+    "inicio": 14.338,
+    "fim": 14.919
+  },
+  {
+    "palavra": "uma",
+    "inicio": 15.279,
+    "fim": 15.464
+  },
+  {
+    "palavra": "sala",
+    "inicio": 15.534,
+    "fim": 15.813
+  },
+  {
+    "palavra": "decorada",
+    "inicio": 15.871,
+    "fim": 16.347
+  },
+  {
+    "palavra": "com",
+    "inicio": 16.393,
+    "fim": 16.521
+  },
+  {
+    "palavra": "espelhos",
+    "inicio": 16.579,
+    "fim": 17.148
+  },
+  {
+    "palavra": "e",
+    "inicio": 17.264,
+    "fim": 17.334
+  },
+  {
+    "palavra": "folhas",
+    "inicio": 17.415,
+    "fim": 17.74
+  },
+  {
+    "palavra": "de",
+    "inicio": 17.775,
+    "fim": 17.833
+  },
+  {
+    "palavra": "ouro.",
+    "inicio": 17.891,
+    "fim": 18.356
+  },
+  {
+    "palavra": "Logo",
+    "inicio": 18.936,
+    "fim": 19.25
+  },
+  {
+    "palavra": "após",
+    "inicio": 19.273,
+    "fim": 19.563
+  },
+  {
+    "palavra": "o",
+    "inicio": 19.621,
+    "fim": 19.656
+  },
+  {
+    "palavra": "início",
+    "inicio": 19.714,
+    "fim": 20.062
+  },
+  {
+    "palavra": "da",
+    "inicio": 20.097,
+    "fim": 20.167
+  },
+  {
+    "palavra": "invasão",
+    "inicio": 20.213,
+    "fim": 20.631
+  },
+  {
+    "palavra": "nazista,",
+    "inicio": 20.655,
+    "fim": 21.328
+  },
+  {
+    "palavra": "curadores",
+    "inicio": 21.467,
+    "fim": 22.001
+  },
+  {
+    "palavra": "tentaram",
+    "inicio": 22.048,
+    "fim": 22.466
+  },
+  {
+    "palavra": "um",
+    "inicio": 22.501,
+    "fim": 22.559
+  },
+  {
+    "palavra": "plano",
+    "inicio": 22.617,
+    "fim": 22.895
+  },
+  {
+    "palavra": "desesperado:",
+    "inicio": 22.942,
+    "fim": 23.929
+  },
+  {
+    "palavra": "esconder",
+    "inicio": 24.416,
+    "fim": 24.869
+  },
+  {
+    "palavra": "as",
+    "inicio": 24.915,
+    "fim": 24.985
+  },
+  {
+    "palavra": "paredes",
+    "inicio": 25.043,
+    "fim": 25.484
+  },
+  {
+    "palavra": "com",
+    "inicio": 25.542,
+    "fim": 25.647
+  },
+  {
+    "palavra": "papel",
+    "inicio": 25.682,
+    "fim": 25.984
+  },
+  {
+    "palavra": "de",
+    "inicio": 26.042,
+    "fim": 26.1
+  },
+  {
+    "palavra": "parede",
+    "inicio": 26.158,
+    "fim": 26.483
+  },
+  {
+    "palavra": "comum.",
+    "inicio": 26.529,
+    "fim": 27.028
+  },
+  {
+    "palavra": "O",
+    "inicio": 27.446,
+    "fim": 27.516
+  },
+  {
+    "palavra": "plano",
+    "inicio": 27.597,
+    "fim": 27.864
+  },
+  {
+    "palavra": "falhou.",
+    "inicio": 27.911,
+    "fim": 28.515
+  },
+  {
+    "palavra": "Os",
+    "inicio": 29.002,
+    "fim": 29.165
+  },
+  {
+    "palavra": "soldados",
+    "inicio": 29.188,
+    "fim": 29.745
+  },
+  {
+    "palavra": "levaram",
+    "inicio": 29.815,
+    "fim": 30.186
+  },
+  {
+    "palavra": "as",
+    "inicio": 30.244,
+    "fim": 30.314
+  },
+  {
+    "palavra": "caixas",
+    "inicio": 30.395,
+    "fim": 30.802
+  },
+  {
+    "palavra": "para",
+    "inicio": 30.871,
+    "fim": 31.034
+  },
+  {
+    "palavra": "o",
+    "inicio": 31.057,
+    "fim": 31.08
+  },
+  {
+    "palavra": "castelo",
+    "inicio": 31.115,
+    "fim": 31.603
+  },
+  {
+    "palavra": "de",
+    "inicio": 31.649,
+    "fim": 31.719
+  },
+  {
+    "palavra": "Königsberg.",
+    "inicio": 31.777,
+    "fim": 32.706
+  },
+  {
+    "palavra": "Bombas",
+    "inicio": 33.286,
+    "fim": 33.716
+  },
+  {
+    "palavra": "em",
+    "inicio": 33.786,
+    "fim": 33.878
+  },
+  {
+    "palavra": "1944",
+    "inicio": 33.937,
+    "fim": 35.376
+  },
+  {
+    "palavra": "e",
+    "inicio": 35.643,
+    "fim": 35.806
+  },
+  {
+    "palavra": "artilharia",
+    "inicio": 35.852,
+    "fim": 36.56
+  },
+  {
+    "palavra": "reduziram",
+    "inicio": 36.723,
+    "fim": 37.338
+  },
+  {
+    "palavra": "o",
+    "inicio": 37.408,
+    "fim": 37.443
+  },
+  {
+    "palavra": "castelo",
+    "inicio": 37.489,
+    "fim": 38.0
+  },
+  {
+    "palavra": "a",
+    "inicio": 38.046,
+    "fim": 38.07
+  },
+  {
+    "palavra": "ruínas,",
+    "inicio": 38.116,
+    "fim": 38.789
+  },
+  {
+    "palavra": "e",
+    "inicio": 38.952,
+    "fim": 39.068
+  },
+  {
+    "palavra": "a",
+    "inicio": 39.115,
+    "fim": 39.149
+  },
+  {
+    "palavra": "Sala",
+    "inicio": 39.231,
+    "fim": 39.474
+  },
+  {
+    "palavra": "de",
+    "inicio": 39.533,
+    "fim": 39.625
+  },
+  {
+    "palavra": "Âmbar",
+    "inicio": 39.718,
+    "fim": 40.032
+  },
+  {
+    "palavra": "desapareceu",
+    "inicio": 40.148,
+    "fim": 40.961
+  },
+  {
+    "palavra": "sem",
+    "inicio": 41.03,
+    "fim": 41.17
+  },
+  {
+    "palavra": "deixar",
+    "inicio": 41.228,
+    "fim": 41.553
+  },
+  {
+    "palavra": "rastro.",
+    "inicio": 41.599,
+    "fim": 42.226
+  },
+  {
+    "palavra": "Muitos",
+    "inicio": 42.714,
+    "fim": 43.12
+  },
+  {
+    "palavra": "juram",
+    "inicio": 43.178,
+    "fim": 43.48
+  },
+  {
+    "palavra": "que",
+    "inicio": 43.538,
+    "fim": 43.619
+  },
+  {
+    "palavra": "esse",
+    "inicio": 43.666,
+    "fim": 43.805
+  },
+  {
+    "palavra": "tesouro",
+    "inicio": 43.863,
+    "fim": 44.374
+  },
+  {
+    "palavra": "afundou",
+    "inicio": 44.536,
+    "fim": 45.082
+  },
+  {
+    "palavra": "no",
+    "inicio": 45.14,
+    "fim": 45.21
+  },
+  {
+    "palavra": "navio",
+    "inicio": 45.268,
+    "fim": 45.697
+  },
+  {
+    "palavra": "Wilhelm",
+    "inicio": 45.767,
+    "fim": 46.231
+  },
+  {
+    "palavra": "Gustloff.",
+    "inicio": 46.313,
+    "fim": 47.044
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 47.462,
+    "fim": 47.625
+  },
+  {
+    "palavra": "arquivos",
+    "inicio": 47.694,
+    "fim": 48.101
+  },
+  {
+    "palavra": "secretos",
+    "inicio": 48.124,
+    "fim": 48.774
+  },
+  {
+    "palavra": "esconderam",
+    "inicio": 48.89,
+    "fim": 49.506
+  },
+  {
+    "palavra": "uma",
+    "inicio": 49.587,
+    "fim": 49.808
+  },
+  {
+    "palavra": "bomba.",
+    "inicio": 49.854,
+    "fim": 50.423
+  },
+  {
+    "palavra": "O",
+    "inicio": 50.736,
+    "fim": 50.806
+  },
+  {
+    "palavra": "perito",
+    "inicio": 50.887,
+    "fim": 51.247
+  },
+  {
+    "palavra": "soviético",
+    "inicio": 51.294,
+    "fim": 51.979
+  },
+  {
+    "palavra": "Alexander",
+    "inicio": 52.048,
+    "fim": 52.64
+  },
+  {
+    "palavra": "Brusov",
+    "inicio": 52.698,
+    "fim": 53.221
+  },
+  {
+    "palavra": "encontrou",
+    "inicio": 53.418,
+    "fim": 53.929
+  },
+  {
+    "palavra": "mosaicos",
+    "inicio": 53.976,
+    "fim": 54.568
+  },
+  {
+    "palavra": "queimados",
+    "inicio": 54.614,
+    "fim": 55.183
+  },
+  {
+    "palavra": "nos",
+    "inicio": 55.241,
+    "fim": 55.38
+  },
+  {
+    "palavra": "destroços",
+    "inicio": 55.438,
+    "fim": 56.112
+  },
+  {
+    "palavra": "e",
+    "inicio": 56.274,
+    "fim": 56.39
+  },
+  {
+    "palavra": "provou",
+    "inicio": 56.437,
+    "fim": 56.739
+  },
+  {
+    "palavra": "que",
+    "inicio": 56.785,
+    "fim": 56.866
+  },
+  {
+    "palavra": "o",
+    "inicio": 56.901,
+    "fim": 56.924
+  },
+  {
+    "palavra": "fogo",
+    "inicio": 56.994,
+    "fim": 57.331
+  },
+  {
+    "palavra": "destruiu",
+    "inicio": 57.377,
+    "fim": 57.853
+  },
+  {
+    "palavra": "a",
+    "inicio": 57.923,
+    "fim": 57.946
+  },
+  {
+    "palavra": "câmara",
+    "inicio": 58.004,
+    "fim": 58.387
+  },
+  {
+    "palavra": "entre",
+    "inicio": 58.457,
+    "fim": 58.724
+  },
+  {
+    "palavra": "nove",
+    "inicio": 58.782,
+    "fim": 59.188
+  },
+  {
+    "palavra": "e",
+    "inicio": 59.235,
+    "fim": 59.374
+  },
+  {
+    "palavra": "onze",
+    "inicio": 59.432,
+    "fim": 59.711
+  },
+  {
+    "palavra": "de",
+    "inicio": 59.757,
+    "fim": 59.804
+  },
+  {
+    "palavra": "abril.",
+    "inicio": 59.839,
+    "fim": 60.338
+  },
+  {
+    "palavra": "A",
+    "inicio": 60.698,
+    "fim": 60.767
+  },
+  {
+    "palavra": "virada?",
+    "inicio": 60.849,
+    "fim": 61.394
+  },
+  {
+    "palavra": "O",
+    "inicio": 61.882,
+    "fim": 61.952
+  },
+  {
+    "palavra": "próprio",
+    "inicio": 62.033,
+    "fim": 62.358
+  },
+  {
+    "palavra": "governo",
+    "inicio": 62.393,
+    "fim": 62.834
+  },
+  {
+    "palavra": "escondeu",
+    "inicio": 62.869,
+    "fim": 63.252
+  },
+  {
+    "palavra": "a",
+    "inicio": 63.287,
+    "fim": 63.31
+  },
+  {
+    "palavra": "verdade",
+    "inicio": 63.345,
+    "fim": 63.925
+  },
+  {
+    "palavra": "e",
+    "inicio": 64.041,
+    "fim": 64.158
+  },
+  {
+    "palavra": "forçou",
+    "inicio": 64.216,
+    "fim": 64.622
+  },
+  {
+    "palavra": "o",
+    "inicio": 64.645,
+    "fim": 64.668
+  },
+  {
+    "palavra": "cientista",
+    "inicio": 64.703,
+    "fim": 65.33
+  },
+  {
+    "palavra": "a",
+    "inicio": 65.411,
+    "fim": 65.458
+  },
+  {
+    "palavra": "mentir",
+    "inicio": 65.516,
+    "fim": 65.887
+  },
+  {
+    "palavra": "para",
+    "inicio": 65.945,
+    "fim": 66.108
+  },
+  {
+    "palavra": "alimentar",
+    "inicio": 66.131,
+    "fim": 66.689
+  },
+  {
+    "palavra": "a",
+    "inicio": 66.723,
+    "fim": 66.747
+  },
+  {
+    "palavra": "Guerra",
+    "inicio": 66.793,
+    "fim": 67.014
+  },
+  {
+    "palavra": "Fria.",
+    "inicio": 67.072,
+    "fim": 67.582
+  },
+  {
+    "palavra": "Para",
+    "inicio": 68.163,
+    "fim": 68.36
+  },
+  {
+    "palavra": "você,",
+    "inicio": 68.407,
+    "fim": 68.906
+  },
+  {
+    "palavra": "essas",
+    "inicio": 69.022,
+    "fim": 69.324
+  },
+  {
+    "palavra": "seis",
+    "inicio": 69.359,
+    "fim": 69.579
+  },
+  {
+    "palavra": "toneladas",
+    "inicio": 69.626,
+    "fim": 70.218
+  },
+  {
+    "palavra": "de",
+    "inicio": 70.276,
+    "fim": 70.346
+  },
+  {
+    "palavra": "âmbar",
+    "inicio": 70.427,
+    "fim": 70.659
+  },
+  {
+    "palavra": "viraram",
+    "inicio": 70.729,
+    "fim": 71.089
+  },
+  {
+    "palavra": "cinzas",
+    "inicio": 71.158,
+    "fim": 71.658
+  },
+  {
+    "palavra": "ou",
+    "inicio": 71.82,
+    "fim": 71.936
+  },
+  {
+    "palavra": "continuam",
+    "inicio": 71.994,
+    "fim": 72.482
+  },
+  {
+    "palavra": "escondidas",
+    "inicio": 72.552,
+    "fim": 73.144
+  },
+  {
+    "palavra": "no",
+    "inicio": 73.202,
+    "fim": 73.26
+  },
+  {
+    "palavra": "escuro?",
+    "inicio": 73.306,
+    "fim": 73.852
+  }
+]

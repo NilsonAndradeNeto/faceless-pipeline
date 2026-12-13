@@ -1,0 +1,308 @@
+[
+  {
+    "n": 1,
+    "texto": "Trinta e seis horas. Esse foi o tempo que soldados nazistas levaram para desmontar",
+    "inicio": 0.0,
+    "fim": 5.329,
+    "duracao": 5.329,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. WWII German Wehrmacht soldiers carefully packing ornate carved amber panels into wooden crates inside a opulent imperial palace room, dusty air, shafts of light through tall windows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/69e6bbf97897b984.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "seis toneladas de âmbar e ouro de um palácio russo.",
+    "inicio": 5.329,
+    "fim": 8.928,
+    "duracao": 3.599,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Rows of packed wooden crates labeled for transit inside a majestic Russian palace hall, piles of golden amber tiles visible, soft candlelight glow., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a10a4e6491e0eac3.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "Em 1716, o czar Pedro Primeiro recebeu a Oitava Maravilha",
+    "inicio": 8.928,
+    "fim": 14.211,
+    "duracao": 5.283,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Tsar Peter the Great receiving ornate gifts in an eighteenth-century St. Petersburg court, gilded halls, powdered wigs, luxurious silk garments, oil painting aesthetic., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/318bb26977d93bd4.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "do Mundo: uma sala decorada com espelhos e folhas de ouro.",
+    "inicio": 14.211,
+    "fim": 18.936,
+    "duracao": 4.725,
+    "visual": {
+      "real": {
+        "nome": "Original Amber Room's remains - mirror (1700-5., Hermitage) 01 by shakko.JPG",
+        "descricao": "Оригинальные предметы из утраченной Янтарной комнаты.\nЗеркало Кёнигсберг. 1700—1705 Янтарь, стекло, амальгама, дерево; резьба, полировка. Высота 44,0 см, ширина",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Original_Amber_Room%27s_remains_-_mirror_%281700-5.%2C_Hermitage%29_01_by_shakko.JPG/1280px-Original_Amber_Room%27s_remains_-_mirror_%281700-5.%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Shakko"
+      },
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. A breathtaking eighteenth-century room covered entirely in glowing amber panels, intricate gold leaf trim, and polished glass mirrors reflecting warm candlelight, opulent baroque design., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Original_Amber_Room%27s_remains_-_mirror_%281700-5.%2C_Hermitage%29_01_by_shakko.JPG/1280px-Original_Amber_Room%27s_remains_-_mirror_%281700-5.%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4110741146b8458a.jpg",
+      "credito": "Original Amber Room's remains - mirror (1700-5., Hermitage) 01 by shakko.JPG — Shakko (CC BY-SA 4.0)"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "Logo após o início da invasão nazista, curadores tentaram um plano desesperado:",
+    "inicio": 18.936,
+    "fim": 24.416,
+    "duracao": 5.48,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Desperate WWII museum curators in 1941 Soviet Union frantically covering magnificent amber walls with thin wallpaper rolls, dim emergency lighting, urgent mood., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/782939444bf403d2.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "esconder as paredes com papel de parede comum.",
+    "inicio": 24.416,
+    "fim": 27.446,
+    "duracao": 3.03,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Close-up shot of drab peeling paper wallpaper attempting to cover a brilliant golden amber wall inside a dark palace, revealing hints of intricate carved amber beneath., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3c91381f92f18633.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "O plano falhou. Os soldados levaram as caixas para o castelo de Königsberg.",
+    "inicio": 27.446,
+    "fim": 33.286,
+    "duracao": 5.84,
+    "visual": {
+      "real": {
+        "nome": "Königsberg (Luftaufnahme).JPG",
+        "descricao": "Luftaufnahme von Königsberg",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG/1280px-K%C3%B6nigsberg_%28Luftaufnahme%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Unknown authorUnknown author"
+      },
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Vintage 1940s military truck convoy carrying wooden crates entering the stone gates of Königsberg Castle under dark overcast skies, gritty historical film style., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/K%C3%B6nigsberg_%28Luftaufnahme%29.JPG/1280px-K%C3%B6nigsberg_%28Luftaufnahme%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/02dbe6cd2c6822c9.jpg",
+      "credito": "Königsberg (Luftaufnahme).JPG — Unknown authorUnknown author (Public domain)"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "Bombas em 1944 e artilharia reduziram o castelo a ruínas,",
+    "inicio": 33.286,
+    "fim": 38.952,
+    "duracao": 5.666,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Nighttime aerial view of a massive 1944 bombing raid over a medieval castle, explosions casting orange light on stone walls, smoke filling the night sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f066ef4ab0e10be5.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "e a Sala de Âmbar desapareceu sem deixar rastro.",
+    "inicio": 38.952,
+    "fim": 42.714,
+    "duracao": 3.762,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. The smoldering ruins of a destroyed stone castle at dawn, thick fog rolling over charred debris, empty burnt frames, no human presence., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/345f1ae1b10ff943.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "Muitos juram que esse tesouro afundou no navio Wilhelm Gustloff.",
+    "inicio": 42.714,
+    "fim": 47.462,
+    "duracao": 4.748,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. The ocean liner Wilhelm Gustloff sinking into dark freezing Baltic Sea waters at night, dramatic waves, searchlights cutting through fog, cinematic wide shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8e411ef65de27354.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Mas arquivos secretos esconderam uma bomba.",
+    "inicio": 47.462,
+    "fim": 50.736,
+    "duracao": 3.274,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. A hand in dark gloves opening a dusty classified Soviet military folder on an old wooden desk, red stamped confidential seals, dramatic low key light., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5f16a8b19840eda7.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "O perito soviético Alexander Brusov encontrou mosaicos queimados nos destroços",
+    "inicio": 50.736,
+    "fim": 56.274,
+    "duracao": 5.538,
+    "visual": {
+      "real": {
+        "nome": "Original Amber Room's remains - panno Feel and Touch (1751, Hermitage) 01 by shakko.JPG",
+        "descricao": "",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG/1280px-Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Shakko"
+      },
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. A Soviet investigator in a 1940s coat holding a lantern, examining scorched amber mosaic fragments among ash and burnt rubble inside a ruined castle cellar., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG/1280px-Original_Amber_Room%27s_remains_-_panno_Feel_and_Touch_%281751%2C_Hermitage%29_01_by_shakko.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/cb8df5796584ed38.jpg",
+      "credito": "Original Amber Room's remains - panno Feel and Touch (1751, Hermitage) 01 by shakko.JPG — Shakko (CC BY-SA 4.0)"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "e provou que o fogo destruiu a câmara entre nove e onze de abril.",
+    "inicio": 56.274,
+    "fim": 60.698,
+    "duracao": 4.424,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. A vintage calendar on a wooden table pointing to April 1945, surrounded by ash, charred amber shards, and an old desk lamp casting a warm glow., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/af6cca1d4d1b7309.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "A virada? O próprio governo escondeu a verdade e forçou o cientista a mentir",
+    "inicio": 60.698,
+    "fim": 65.945,
+    "duracao": 5.247,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. A 1950s Soviet scientist sitting in a dark interrogation room, looking down at forced report documents under a harsh single overhead light bulb, Cold War atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d04261106f7e745e.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "para alimentar a Guerra Fria. Para você, essas seis toneladas de âmbar viraram",
+    "inicio": 65.945,
+    "fim": 71.158,
+    "duracao": 5.213,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. Glowing embers floating off a pile of dark ash next to a glowing amber jewel, symbolic split screen of destruction versus hidden treasure., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e5f5656bf0607102.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "cinzas ou continuam escondidas no escuro?",
+    "inicio": 71.158,
+    "fim": 74.452,
+    "duracao": 3.294,
+    "visual": {
+      "real": null,
+      "ia": "Tsarskoye Selo and Königsberg, 1716 to 1940s WWII era, period-accurate clothing and technology. A mysterious dark underground bunker room, spotlight revealing a lone forgotten wooden crate glowing with warm amber light from inside the shadows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/065e2a13b77bbdf5.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

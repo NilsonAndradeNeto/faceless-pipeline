@@ -1,93 +1,3 @@
-22:39:29 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5493→396 tokens, US$0.0000, 43.5s
-22:39:29 [scriptwriter] INFO: Editando para retenção...
-22:40:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:40:01 [llm] INFO: gemini/gemini-3.5-flash [critica] 516→354 tokens, US$0.0000, 32.0s
-22:40:01 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6.5, 'ritmo': 7.0, 'viradas': 7.5, 'climax': 7.0, 'final': 8.0}
-22:40:01 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:40:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-22:40:02 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-22:41:32 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-22:43:02 [llm] INFO: gemini/gemini-3.8-flash travou, trocando para gemini-3.7-flash
-22:44:32 [llm] WARNING: gemini falhou (tentativa 1/1): Request timed out.
-22:44:32 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-22:44:32 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261115T013845Z_pt.json (tópico fica pendente)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
-    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
-    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
-RuntimeError: Todos os provedores de LLM falharam: Request timed out.
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 147, in checar_fatos
-    p = chat([{"role": "user", "content": PROMPT_PROVAS.format(fontes=fontes_txt, roteiro=roteiro)}],
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
-    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
-agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
-22:44:32 [ciclo] INFO: Fila EN vazia — gerando roteiro
-22:44:32 [researcher] INFO: Tema escolhido (en): The dancing plague of 1518 in Strasbourg
-22:44:33 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-22:44:33 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 160→263 tokens, US$0.0000, 0.9s
-22:44:33 [researcher] INFO: Fontes: Dancing plague of 1518 (en)
-22:44:33 [scriptwriter] INFO: Escrevendo roteiro: The dancing plague of 1518 in Strasbourg
-22:45:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:45:02 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2926→361 tokens, US$0.0000, 28.8s
-22:45:02 [scriptwriter] INFO: Editando para retenção...
-22:45:27 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:45:27 [llm] INFO: gemini/gemini-3.5-flash [critica] 485→301 tokens, US$0.0000, 24.7s
-22:45:27 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5.5, 'ritmo': 7.0, 'viradas': 7.5, 'climax': 7.0, 'final': 7.0}
-22:45:27 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:45:58 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:45:58 [llm] INFO: gemini/gemini-3.5-flash [provas] 2772→1036 tokens, US$0.0000, 30.8s
-22:45:58 [scriptwriter] INFO: Checagem 1: 13 frases, 3 com problema, 0 para conferir
-22:45:58 [scriptwriter] INFO: Corrigindo:
-- "In 1518, city leaders tried to cure a mysterious outbreak by forcing hundreds of people to dance until they dropped dead." → contradiz: Os médicos prescreveram a dança para que os afetados se curassem ('dance themselves free of it'), e não com o objetivo de forçá-los a dançar até a morte.
-- "Victims wept and begged for help, but their legs refused to obey." → sem_base: A fonte menciona gritos de socorro ('cries for help'), mas não relata que as vítimas choravam ou que suas pernas se recusavam a obedecer.
-- "Priests even forced survivors into red shoes sprinkled with holy water, watching them dance until blood pooled in their soles." → sem_base: A fonte cita sapatos vermelhos com água benta no ritual de absolvição do santuário de São Vito, mas não afirma que os padres forçavam os sobreviventes a dançar neles até sangrarem.
-22:46:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:46:14 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2803→231 tokens, US$0.0000, 15.8s
-22:46:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:46:31 [llm] INFO: gemini/gemini-3.5-flash [provas] 2768→823 tokens, US$0.0000, 17.0s
-22:46:31 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 1 para conferir
-22:46:31 [scriptwriter] INFO: Roteiro salvo: 176 palavras, 1118 caracteres, confiança media
-22:46:31 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-22:46:31 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-22:46:31 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
-22:46:31 [ciclo] ERROR: Falha ao publicar en youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
     return publicar_youtube(meta, Path(video))
@@ -3998,3 +3908,93 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 05:29:39 [scriptwriter] INFO: Checagem 2: 9 frases, 0 com problema, 0 para conferir
 05:29:39 [scriptwriter] INFO: Roteiro salvo: 165 palavras, 1034 caracteres, confiança alta
 00:07:12 [ciclo] INFO: — ciclo 12/12 00:07 —
+22:55:30 [ciclo] INFO: — ciclo 12/12 22:55 —
+22:55:30 [ciclo] INFO: Aprovado automaticamente: O segredo por trás da Sala de Âmbar desaparecida
+22:55:30 [ciclo] INFO: Vídeo PT de hoje: O segredo por trás da Sala de Âmbar desaparecida
+22:55:30 [ciclo] INFO: Aprovado automaticamente: Why China Refuses to Open Its First Emperor's Tomb
+22:55:30 [ciclo] INFO: Vídeo EN de hoje: Why China Refuses to Open Its First Emperor's Tomb
+22:55:30 [produzir] INFO: ▶ Produzindo: O segredo por trás da Sala de Âmbar desaparecida
+22:55:30 [tts] INFO: ElevenLabs: voz George, 1013 caracteres (restam 2759)
+22:55:37 [tts] INFO: Narração pronta (elevenlabs): 73.9s, 170 palavras
+22:55:38 [visual_planner] INFO: 14 imagens reais disponíveis nos artigos-fonte
+22:55:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:55:54 [llm] INFO: gemini/gemini-3.5-flash [visual] 1366→963 tokens, US$0.0000, 15.9s
+22:55:54 [visual_planner] INFO: 16 cenas (média 4.7s): 3 com imagem real, 13 com IA
+22:55:58 [broll] INFO: Cena  1 (5.3s): ia        Trinta e seis horas. Esse foi o tempo que soldados nazistas 
+22:56:02 [broll] INFO: Cena  2 (3.6s): ia        seis toneladas de âmbar e ouro de um palácio russo.
+22:56:06 [broll] INFO: Cena  3 (5.3s): ia        Em 1716, o czar Pedro Primeiro recebeu a Oitava Maravilha
+22:56:08 [broll] INFO: Cena  4 (4.7s): wikimedia do Mundo: uma sala decorada com espelhos e folhas de ouro.
+22:56:19 [broll] INFO: Cena  5 (5.5s): ia        Logo após o início da invasão nazista, curadores tentaram um
+22:56:27 [broll] INFO: Cena  6 (3.0s): ia        esconder as paredes com papel de parede comum.
+22:56:27 [broll] INFO: Cena  7 (5.8s): wikimedia O plano falhou. Os soldados levaram as caixas para o castelo
+22:56:35 [broll] INFO: Cena  8 (5.7s): ia        Bombas em 1944 e artilharia reduziram o castelo a ruínas,
+22:56:46 [broll] INFO: Cena  9 (3.8s): ia        e a Sala de Âmbar desapareceu sem deixar rastro.
+22:56:58 [broll] INFO: Cena 10 (4.7s): ia        Muitos juram que esse tesouro afundou no navio Wilhelm Gustl
+22:57:08 [broll] INFO: Cena 11 (3.3s): ia        Mas arquivos secretos esconderam uma bomba.
+22:57:08 [broll] INFO: Cena 12 (5.5s): wikimedia O perito soviético Alexander Brusov encontrou mosaicos queim
+22:57:17 [broll] INFO: Cena 13 (4.4s): ia        e provou que o fogo destruiu a câmara entre nove e onze de a
+22:57:26 [broll] INFO: Cena 14 (5.2s): ia        A virada? O próprio governo escondeu a verdade e forçou o ci
+22:57:38 [broll] INFO: Cena 15 (5.2s): ia        para alimentar a Guerra Fria. Para você, essas seis tonelada
+22:57:46 [broll] INFO: Cena 16 (3.3s): ia        cinzas ou continuam escondidas no escuro?
+22:57:46 [video_builder] INFO: Cena 1/16 (imagem, 5.3s)
+22:57:47 [video_builder] INFO: Encoder: x264
+22:57:52 [video_builder] INFO: Cena 2/16 (imagem, 3.6s)
+22:57:56 [video_builder] INFO: Cena 3/16 (imagem, 5.3s)
+22:58:01 [video_builder] INFO: Cena 4/16 (imagem, 4.7s)
+22:58:06 [video_builder] INFO: Cena 5/16 (imagem, 5.5s)
+22:58:12 [video_builder] INFO: Cena 6/16 (imagem, 3.0s)
+22:58:16 [video_builder] INFO: Cena 7/16 (imagem, 5.8s)
+22:58:23 [video_builder] INFO: Cena 8/16 (imagem, 5.7s)
+22:58:29 [video_builder] INFO: Cena 9/16 (imagem, 3.8s)
+22:58:33 [video_builder] INFO: Cena 10/16 (imagem, 4.7s)
+22:58:38 [video_builder] INFO: Cena 11/16 (imagem, 3.3s)
+22:58:42 [video_builder] INFO: Cena 12/16 (imagem, 5.5s)
+22:58:48 [video_builder] INFO: Cena 13/16 (imagem, 4.4s)
+22:58:53 [video_builder] INFO: Cena 14/16 (imagem, 5.2s)
+22:58:58 [video_builder] INFO: Cena 15/16 (imagem, 5.2s)
+22:59:04 [video_builder] INFO: Cena 16/16 (imagem, 3.3s)
+22:59:08 [video_builder] INFO: Música: trilha_06.mp3
+23:00:11 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261208T125921Z_pt.mp4 (74.5s)
+23:00:11 [produzir] INFO: ✅ Pronto: O segredo por trás da Sala de Âmbar desaparecida
+23:00:11 [produzir] INFO: ▶ Produzindo: Why China Refuses to Open Its First Emperor's Tomb
+23:00:11 [tts] INFO: ElevenLabs: voz George, 1034 caracteres (restam 1746)
+23:00:17 [tts] INFO: Narração pronta (elevenlabs): 64.1s, 165 palavras
+23:00:17 [visual_planner] INFO: 8 imagens reais disponíveis nos artigos-fonte
+23:00:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:00:31 [llm] INFO: gemini/gemini-3.5-flash [visual] 961→896 tokens, US$0.0000, 13.3s
+23:00:31 [visual_planner] INFO: 14 cenas (média 4.6s): 2 com imagem real, 12 com IA
+23:00:35 [broll] INFO: Cena  1 (5.4s): ia        In March 1974, a peasant named Yang Zhifa sold two carts of 
+23:00:39 [broll] INFO: Cena  2 (6.1s): ia        for just ten yuan, completely unaware he had just stumbled u
+23:00:43 [broll] INFO: Cena  3 (5.2s): ia        Beneath his feet lay a massive tomb built over thirty-nine y
+23:00:49 [broll] INFO: Cena  4 (3.9s): ia        men for China's first emperor. Deep under Mount Li,
+23:00:57 [broll] INFO: Cena  5 (4.1s): ia        workers poured bronze directly into three layers of groundwa
+23:00:57 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+23:00:57 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+23:00:57 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+23:00:57 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+23:00:57 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+23:00:58 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+23:00:58 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+23:00:58 [ciclo] INFO: Conta tiktok (PT) ainda não conectada

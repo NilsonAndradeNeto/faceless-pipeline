@@ -40,5 +40,23 @@
       "titulo": "Câmara de Âmbar",
       "url": "https://pt.wikipedia.org/wiki/C%C3%A2mara_de_%C3%82mbar"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-12",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-12 23:00:11"
+  },
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Königsberg (Luftaufnahme).JPG — Unknown authorUnknown author (Public domain)",
+    "Original Amber Room's remains - mirror (1700-5., Hermitage) 01 by shakko.JPG — Shakko (CC BY-SA 4.0)",
+    "Original Amber Room's remains - panno Feel and Touch (1751, Hermitage) 01 by shakko.JPG — Shakko (CC BY-SA 4.0)"
+  ],
+  "imagens_ia": 13,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261208T125921Z_pt.mp4",
+  "duracao_seg": 74.5
 }
