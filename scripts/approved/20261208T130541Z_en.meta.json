@@ -40,11 +40,18 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-12",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.33,
-    "atualizado": "2026-12-13 12:46:11"
+    "progresso": 1.0,
+    "atualizado": "2026-12-14 03:23:27"
   },
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Terracotta Army Pit 1 front rank.JPG — BrokenSphere (CC BY-SA 3.0)",
+    "Tomb of the First Emperor Qin Shi Huang Di, Xi'an, China - panoramio.jpg — Aaron Zhu (CC BY-SA 3.0)"
+  ],
+  "imagens_ia": 12,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261208T130541Z_en.mp4",
+  "duracao_seg": 64.7
 }
