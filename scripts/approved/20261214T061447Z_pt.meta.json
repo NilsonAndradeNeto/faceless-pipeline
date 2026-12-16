@@ -1,0 +1,60 @@
+{
+  "id": "20261214T061447Z_pt",
+  "lang": "pt",
+  "tema": "Como Stonehenge foi construído há 5 mil anos",
+  "titulo": "O segredo sombrio escondido em Stonehenge",
+  "hook": "Cinquenta mil fragmentos de ossos humanos estão escondidos sob estas pedras monumentais.",
+  "descricao": "Descubra o mistério por trás da construção de Stonehenge e a origem das pessoas enterradas sob as pedras. Você acredita que este era um solo sagrado ou algo mais sombrio?",
+  "hashtags": [
+    "stonehenge",
+    "arqueologia",
+    "misterios",
+    "historia",
+    "inglaterra",
+    "curiosidades"
+  ],
+  "palavras": 155,
+  "caracteres": 1010,
+  "notas_editor_antes": {
+    "gancho": 6,
+    "ritmo": 7,
+    "viradas": 8,
+    "climax": 8,
+    "final": 7
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [],
+    "confianca": "alta"
+  },
+  "versoes": {
+    "rascunho": "Trinta milhões de horas de trabalho sob o frio de Salisbury. Mas o que eles carregaram por centenas de quilômetros esconde algo perturbador. Há cinco mil anos, homens cavaram fossos usando apenas chifres de veado. Eles depositaram ossos e ferramentas de pedra no fundo da terra escura. Séculos depois, o cenário mudou. Pedras azuis de quatro toneladas surgiram vindo do norte. Elas viajaram duzentos e quarenta quilômetros desde as montanhas de Gales. Naquela época, não existia a roda nem cavalos para transporte. Eles atravessaram rios e pântanos usando apenas cordas e força bruta. Ergueram blocos de cinquenta toneladas com encaixes perfeitos de marcenaria. O sol se alinha com precisão matemática nessas rochas há milênios. Só que o silêncio do lugar esconde uma estatística assustadora. Cinquenta mil fragmentos de ossos humanos estavam enterrados nos buracos do círculo. Análises químicas provaram que aquelas pessoas vieram de onde as pedras saíram. Elas viajaram toda essa distância apenas para morrerem e serem enterradas ali. O que havia de tão sagrado nesse solo para atrair tantos mortos? Você acredita que Stonehenge era um templo de cura ou um cemitério de elite?",
+    "editado": "Cinquenta mil fragmentos de ossos humanos estão escondidos sob estas pedras monumentais. Há cinco mil anos, homens cavaram fossos profundos usando apenas chifres de veado para depositar restos mortais na terra escura. Mas o mistério fica perturbador. Séculos depois, pedras azuis de quatro toneladas surgiram vindo das montanhas de Gales. Sem rodas, sem cavalos e sem tecnologia, eles arrastaram esses blocos por duzentos e quarenta quilômetros através de pântanos e rios, usando apenas cordas e força bruta. Ergueram estruturas de cinquenta toneladas com encaixes de marcenaria tão perfeitos que o sol se alinha com precisão matemática ali há milênios. Só que o silêncio do lugar esconde uma revelação assustadora. Análises químicas provaram que aquelas pessoas vieram exatamente de onde as pedras saíram. Elas percorreram centenas de quilômetros apenas para morrerem e serem enterradas ao lado das rochas que trouxeram. O que havia de tão sagrado nesse solo para atrair tantos mortos de tão longe? Você acredita que Stonehenge era um templo de cura ou um cemitério de elite? Deixe sua teoria nos comentários."
+  },
+  "fontes": [
+    {
+      "titulo": "Stonehenge",
+      "url": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "titulo": "Stonehenge",
+      "url": "https://pt.wikipedia.org/wiki/Stonehenge"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-16",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-16 16:59:54"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Sun behind the Heel Stone.jpg — Andrew Dunn (CC BY-SA 2.0)"
+  ],
+  "imagens_ia": 14,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261214T061447Z_pt.mp4",
+  "duracao_seg": 76.5
+}

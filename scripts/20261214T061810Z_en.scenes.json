@@ -1,0 +1,272 @@
+[
+  {
+    "n": 1,
+    "texto": "Two thousand slaves were slaughtered the moment they finished digging one man's grave.",
+    "inicio": 0.0,
+    "fim": 5.97,
+    "duracao": 5.97,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. Vertical 9:16 view of a massive pit freshly dug in the dusty 13th-century Mongolian steppe, wooden shovels and ropes abandoned on dirt edges under stormy twilight skies., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6b15f71e9992cf95.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "In August 1227, a dying conqueror ordered his tomb to be invisible,",
+    "inicio": 5.97,
+    "fim": 11.57,
+    "duracao": 5.6,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. Inside a dimly lit 13th-century royal yurt, a frail elderly Mongol emperor resting on fur blankets gives final whispered commands to loyal commanders wrapped in traditional silk armor., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e7242f115a345f85.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "triggering a chain reaction that cost thousands of lives.",
+    "inicio": 11.57,
+    "fim": 15.47,
+    "duracao": 3.9,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. Cinematic vertical shot of distant silhouettes of 13th-century Mongol cavalry riders galloping through a foggy grassland, shadowy figures fading into a misty bleak landscape at dusk., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/326474c6ab5a429d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "After bringing his body back to the sacred Mongol mountains,",
+    "inicio": 15.47,
+    "fim": 18.93,
+    "duracao": 3.46,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A solemn 13th-century Mongol funeral procession carrying a wooden litter draped in dark silk toward a majestic, snow-capped sacred mountain in the distance under heavy clouds., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0d6002dd1f03f5b2.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "imperial guards executed all two thousand workers.",
+    "inicio": 18.93,
+    "fim": 22.95,
+    "duracao": 4.02,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. Shadowy figures of armored Mongol imperial guards standing with drawn bowstrings on a ridge, silhouetted against a dramatic sunset, weapons tilted towards a deep quiet valley., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/80b2b63fb69284b6.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "Then, another troop executed those guards.",
+    "inicio": 22.95,
+    "fim": 26.03,
+    "duracao": 3.08,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A desolate Mongolian grassland where forgotten helmets and broken wooden spears lie scattered on the windblown grass, dark rain clouds rolling in overhead, evoking silent tragedy., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/629e4ce45bbe4f38.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "They butchered anyone crossing their path, stampeded thousands of horses to erase every footprint,",
+    "inicio": 26.03,
+    "fim": 31.95,
+    "duracao": 5.92,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. Thousands of wild horses stampeding together across vast Mongolian steppes, creating massive clouds of dust that completely flatten the terrain under bright daylight, vertical framing., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/dc57b99fae4185fb.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "diverted a river over the grave, planted trees, and took their own lives.",
+    "inicio": 31.95,
+    "fim": 37.19,
+    "duracao": 5.24,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A wide muddy river artificially rushing through a newly planted pine forest, muddy water swirling over freshly turned earth and submerged wooden logs under grey skies., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c31e182433ea86be.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "The entire two hundred forty square kilometer region became the Great Taboo,",
+    "inicio": 37.19,
+    "fim": 42.05,
+    "duracao": 4.86,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. An expansive, untouched wilderness landscape of rugged Mongolian mountains and dense forests under an ominous sky, completely devoid of human settlements, ancient restricted territory atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/360a116896d76b94.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "where trespassing meant immediate execution.",
+    "inicio": 42.05,
+    "fim": 45.39,
+    "duracao": 3.34,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A lone 13th-century Mongol border guard on horseback patrolling a grassy mountain pass, holding a long spear decorated with horsehair, scanning the horizon grimly., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/cda71f85ed2c6921.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Yet thirty years later, an ancient text claims his family found it again.",
+    "inicio": 45.39,
+    "fim": 49.75,
+    "duracao": 4.36,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. Close-up of an ancient Mongolian ink scroll written in traditional script, resting on a rustic wooden table beside an oil lamp flickering in a dark tent., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c7db5a6edd1134a0.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "They had sacrificed a baby camel on the site, using the mother’s weeping to lead them back through",
+    "inicio": 49.75,
+    "fim": 54.99,
+    "duracao": 5.24,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A mother camel standing alone on a windswept grassy hill looking toward the horizon, misty mountain peaks in the background under cold gloomy sunlight, atmospheric historical detail., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6a6e882a36d5a765.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "the wilderness. Today, modern drone scans show a hidden mountain mound built by human",
+    "inicio": 54.99,
+    "fim": 60.21,
+    "duracao": 5.22,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. High-tech modern drone flying above a remote forested mountain peak, displaying glowing digital terrain scanning overlays onto the green earth far below in vertical format., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b7a01d5097c581c5.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "hands, but strict laws still forbid anyone from ever digging there.",
+    "inicio": 60.21,
+    "fim": 65.21,
+    "duracao": 5.0,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A modern official warning sign with Mongolian text standing at the edge of a protected mountain forest, a low wooden boundary fence stretching into the wild landscape., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/fdde0fffbe373f50.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "Do you think his tomb should finally be opened, or left buried forever?",
+    "inicio": 65.21,
+    "fim": 69.22999999999999,
+    "duracao": 4.02,
+    "visual": {
+      "real": null,
+      "ia": "Mongolian Steppe, 13th Century, Mongol Empire, period-accurate clothing and technology. A mysterious sealed stone mound half-buried under moss and grass in a silent Mongolian valley, sunbeams breaking through dramatic storm clouds onto the untouched earth., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c7c2df1d65dfcb38.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

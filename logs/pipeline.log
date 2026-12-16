@@ -1,146 +1,3 @@
-22:45:19 [ciclo] INFO: Fila EN vazia — gerando roteiro
-22:45:19 [researcher] INFO: Tema escolhido (en): The Antikythera mechanism, an ancient Greek computer
-22:45:20 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-22:45:20 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 162→108 tokens, US$0.0000, 0.5s
-22:45:20 [researcher] INFO: Fontes: Antikythera mechanism (en)
-22:45:20 [scriptwriter] INFO: Escrevendo roteiro: The Antikythera mechanism, an ancient Greek computer
-22:46:09 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:46:09 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2950→354 tokens, US$0.0000, 48.8s
-22:46:09 [scriptwriter] INFO: Editando para retenção...
-22:46:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:46:28 [llm] INFO: gemini/gemini-3.5-flash [critica] 470→292 tokens, US$0.0000, 18.9s
-22:46:28 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 7, 'final': 8}
-22:46:28 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:46:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:46:42 [llm] INFO: gemini/gemini-3.5-flash [provas] 2797→1072 tokens, US$0.0000, 14.0s
-22:46:42 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261116T014520Z_en.json (tópico fica pendente)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
-    frases = p.get("frases", [])
-             ^^^^^
-AttributeError: 'list' object has no attribute 'get'
-22:46:42 [produzir] INFO: ▶ Produzindo: The 1518 Epidemic That Forced People to Dance to Death
-22:46:42 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-22:46:42 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-22:46:43 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-22:46:43 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-22:46:43 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-22:46:43 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-22:46:43 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-22:46:43 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
-06:18:02 [ciclo] INFO: — ciclo 16/11 06:18 —
-06:18:02 [ciclo] INFO: Fila EN vazia — gerando roteiro
-06:18:02 [scriptwriter] INFO: Escrevendo roteiro: The Antikythera mechanism, an ancient Greek computer
-06:18:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:18:46 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2950→349 tokens, US$0.0000, 43.8s
-06:18:46 [scriptwriter] INFO: Editando para retenção...
-06:18:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:18:57 [llm] INFO: gemini/gemini-3.5-flash [critica] 464→273 tokens, US$0.0000, 10.9s
-06:18:57 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 6}
-06:18:57 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-06:19:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:19:15 [llm] INFO: gemini/gemini-3.5-flash [provas] 2778→1048 tokens, US$0.0000, 17.9s
-06:19:15 [scriptwriter] INFO: Checagem 1: 14 frases, 0 com problema, 0 para conferir
-06:19:15 [scriptwriter] INFO: Roteiro salvo: 166 palavras, 1093 caracteres, confiança alta
-06:19:15 [produzir] INFO: ▶ Produzindo: The 1518 Epidemic That Forced People to Dance to Death
-06:19:15 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-06:19:15 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-06:19:15 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-06:19:15 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-06:19:15 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-17:10:27 [ciclo] INFO: — ciclo 16/11 17:10 —
-17:10:27 [ciclo] INFO: Aprovado automaticamente: O mistério do coronel que sumiu na Amazônia
-17:10:27 [ciclo] INFO: Vídeo PT de hoje: O mistério do coronel que sumiu na Amazônia
-17:10:27 [ciclo] INFO: Aprovado automaticamente: The 2,000-Year-Old Greek Computer That Shouldn't Exist
-17:10:27 [ciclo] INFO: Vídeo EN de hoje: The 2,000-Year-Old Greek Computer That Shouldn't Exist
-17:10:27 [produzir] INFO: ▶ Produzindo: O mistério do coronel que sumiu na Amazônia
-17:10:28 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 948 caracteres, restam só 771) — usando a voz do Gemini
-17:10:46 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 74.1s
-17:10:50 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-17:10:50 [tts] INFO: Legenda alinhada: 163 de 167 palavras batem com o Whisper
-17:10:50 [tts] WARNING: Cortando 5.6s de fala extra no início do áudio do Gemini
-17:10:50 [tts] INFO: Narração pronta (gemini): 67.9s, 167 palavras
-17:10:50 [visual_planner] INFO: 4 imagens reais disponíveis nos artigos-fonte
-17:11:35 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:11:35 [llm] INFO: gemini/gemini-3.5-flash [visual] 843→997 tokens, US$0.0000, 44.9s
-17:11:35 [visual_planner] INFO: 16 cenas (média 4.3s): 3 com imagem real, 13 com IA
-17:11:35 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-17:11:36 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-17:11:36 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-17:11:36 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-17:11:36 [produzir] INFO: ▶ Produzindo: The 2,000-Year-Old Greek Computer That Shouldn't Exist
-17:11:36 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1093 caracteres, restam só 771) — usando a voz do Gemini
-17:11:54 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 75.8s
-17:11:58 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-17:11:58 [tts] INFO: Legenda alinhada: 151 de 166 palavras batem com o Whisper
-17:11:58 [tts] INFO: Narração pronta (gemini): 75.1s, 166 palavras
-17:11:58 [visual_planner] INFO: 14 imagens reais disponíveis nos artigos-fonte
-17:13:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:13:19 [llm] INFO: gemini/gemini-3.5-flash [visual] 1338→1136 tokens, US$0.0000, 81.1s
-17:13:19 [visual_planner] INFO: 17 cenas (média 4.5s): 2 com imagem real, 15 com IA
-17:13:19 [produzir] INFO: Adiantado até 'plano visual': The 2,000-Year-Old Greek Computer That Shouldn't Exist
-17:13:19 [produzir] INFO: ▶ Produzindo: The 1518 Epidemic That Forced People to Dance to Death
-17:13:19 [produzir] INFO: Adiantado até 'plano visual': The 1518 Epidemic That Forced People to Dance to Death
-17:13:19 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-00:34:29 [ciclo] INFO: — ciclo 17/11 00:34 —
-00:34:29 [ciclo] INFO: Fila PT vazia — gerando roteiro
-00:34:29 [researcher] INFO: Tema escolhido (pt): O Voo 19 e a origem da fama do Triângulo das Bermudas
-00:34:30 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-00:34:30 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 168→138 tokens, US$0.0000, 1.0s
-00:34:30 [researcher] INFO: Fontes: Flight 19 (en), Voo 19 (pt)
-00:34:30 [scriptwriter] INFO: Escrevendo roteiro: O Voo 19 e a origem da fama do Triângulo das Bermudas
-00:35:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:35:06 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 4049→418 tokens, US$0.0000, 35.6s
-00:35:06 [scriptwriter] INFO: Editando para retenção...
-00:35:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:35:45 [llm] INFO: gemini/gemini-3.5-flash [critica] 520→340 tokens, US$0.0000, 38.9s
-00:35:45 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 7, 'final': 7.5}
-00:35:45 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-00:36:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:36:15 [llm] INFO: gemini/gemini-3.5-flash [provas] 3942→1116 tokens, US$0.0000, 30.1s
-00:36:15 [scriptwriter] INFO: Checagem 1: 13 frases, 2 com problema, 0 para conferir
-00:36:15 [scriptwriter] INFO: Corrigindo:
-- "Às seis da tarde, o combustível acabou." → sem_base: As fontes indicam que mensagens de rádio ainda eram transmitidas às 18:04 e 18:20 (ou até 19:04), nas quais o líder orientava sobre o procedimento para quando o combustível atingisse o nível crítico (10 galões), não afirmando que acabou exatamente às 18:00.
-- "Nenhuma mancha de óleo, corpo ou destroço dos seis aviões jamais foi achado." → contradiz: A fonte relata que o capitão do navio petroleiro buscou por sobreviventes em meio a uma poça/mancha de óleo e gasolina de aviação no mar.
-00:36:30 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:36:30 [llm] INFO: gemini/gemini-3.5-flash [correcao] 3913→282 tokens, US$0.0000, 15.2s
-00:37:16 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:37:16 [llm] INFO: gemini/gemini-3.5-flash [provas] 3942→929 tokens, US$0.0000, 45.5s
-00:37:16 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 0 para conferir
-00:37:16 [scriptwriter] INFO: Roteiro salvo: 173 palavras, 1006 caracteres, confiança alta
-00:37:16 [ciclo] INFO: Fila EN vazia — gerando roteiro
-00:37:16 [researcher] INFO: Tema escolhido (en): The Tunguska event: the explosion that flattened 80 million trees
-00:37:17 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-00:37:17 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 165→147 tokens, US$0.0000, 1.5s
-00:37:17 [researcher] INFO: Fontes: Tunguska event (en)
-00:37:17 [scriptwriter] INFO: Escrevendo roteiro: The Tunguska event: the explosion that flattened 80 million trees
 00:38:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 00:38:06 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2934→329 tokens, US$0.0000, 48.8s
 00:38:06 [scriptwriter] INFO: Editando para retenção...
@@ -3998,3 +3855,146 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 01:47:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 01:47:11 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 4982→233 tokens, US$0.0000, 7.6s
 01:47:11 [scriptwriter] INFO: Roteiro salvo: 145 palavras, 880 caracteres, confiança baixa
+16:51:01 [ciclo] INFO: — ciclo 16/12 16:51 —
+16:51:01 [ciclo] WARNING: 'O segredo de 5 mil anos por trás de Stonehenge' tem frase sem base na fonte — reescrevendo (1/2)
+16:51:01 [scriptwriter] INFO: Escrevendo roteiro: Como Stonehenge foi construído há 5 mil anos
+16:51:05 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:51:05 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:51:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:51:34 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5249→394 tokens, US$0.0000, 28.9s
+16:51:34 [scriptwriter] INFO: Editando para retenção...
+16:53:04 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+16:53:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:53:13 [llm] INFO: gemini/gemini-3-flash-preview [critica] 533→335 tokens, US$0.0000, 9.0s
+16:53:13 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 8, 'final': 7}
+16:53:13 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+16:53:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:53:14 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:53:23 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:53:23 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5147→836 tokens, US$0.0000, 9.2s
+16:53:23 [scriptwriter] INFO: Checagem 1: 12 frases, 1 com problema, 0 para conferir
+16:53:23 [scriptwriter] INFO: Corrigindo:
+- "Sem rodas, sem cavalos e sem tecnologia, eles arrastaram esses blocos por duzentos e quarenta quilômetros através de pântanos e rios, usando apenas cordas e força bruta." → sem_base: As fontes confirmam a distância e a origem das pedras, mas não mencionam detalhes sobre o uso de cordas, força bruta ou a travessia específica de pântanos e rios.
+16:54:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:54:02 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5054→252 tokens, US$0.0000, 39.1s
+16:55:32 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+16:55:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:55:42 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5120→981 tokens, US$0.0000, 9.8s
+16:55:42 [scriptwriter] INFO: Checagem 2: 12 frases, 0 com problema, 0 para conferir
+16:55:42 [scriptwriter] INFO: Roteiro salvo: 155 palavras, 1010 caracteres, confiança alta
+16:55:42 [ciclo] INFO: Aprovado automaticamente: O segredo sombrio escondido em Stonehenge
+16:55:42 [ciclo] INFO: Vídeo PT de hoje: O segredo sombrio escondido em Stonehenge
+16:55:42 [ciclo] INFO: Aprovado automaticamente: The Brutal Secret of Genghis Khan's Lost Tomb
+16:55:42 [ciclo] INFO: Vídeo EN de hoje: The Brutal Secret of Genghis Khan's Lost Tomb
+16:55:42 [produzir] INFO: ▶ Produzindo: O segredo sombrio escondido em Stonehenge
+16:55:43 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1010 caracteres, restam só 712) — usando a voz do Gemini
+16:56:00 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 76.8s
+16:56:02 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+16:56:02 [tts] INFO: Legenda alinhada: 103 de 155 palavras batem com o Whisper
+16:56:02 [tts] WARNING: Cortando 0.5s de fala extra no início do áudio do Gemini
+16:56:02 [tts] INFO: Narração pronta (gemini): 75.9s, 155 palavras
+16:56:03 [visual_planner] INFO: 25 imagens reais disponíveis nos artigos-fonte
+16:56:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:56:47 [llm] INFO: gemini/gemini-3.5-flash [visual] 1523→913 tokens, US$0.0000, 44.3s
+16:56:47 [visual_planner] INFO: 15 cenas (média 5.1s): 1 com imagem real, 14 com IA
+16:56:51 [broll] INFO: Cena  1 (5.7s): ia        Cinquenta mil fragmentos de ossos humanos estão
+16:56:55 [broll] INFO: Cena  2 (6.0s): ia        escondidos sob estas pedras
+16:57:00 [broll] INFO: Cena  3 (5.9s): ia        monumentais. Há cinco mil
+16:57:03 [broll] INFO: Cena  4 (6.0s): ia        anos, homens cavaram fossos
+16:57:06 [broll] INFO: Cena  5 (5.9s): ia        profundos usando apenas chifres
+16:57:10 [broll] INFO: Cena  6 (5.5s): ia        de veado para depositar restos mortais na terra escura. Mas 
+16:57:14 [broll] INFO: Cena  7 (5.2s): ia        Ergueram estruturas de cinquenta toneladas com encaixes de m
+16:57:16 [broll] INFO: Cena  8 (4.5s): wikimedia perfeitos que o sol se alinha com precisão matemática ali há
+16:57:19 [broll] INFO: Cena  9 (4.7s): ia        Só que o silêncio do lugar esconde uma revelação assustadora
+16:57:22 [broll] INFO: Cena 10 (5.0s): ia        Análises químicas provaram que aquelas pessoas vieram exatam
+16:57:26 [broll] INFO: Cena 11 (5.1s): ia        pedras saíram. Elas percorreram centenas de quilômetros apen
+16:57:30 [broll] INFO: Cena 12 (4.1s): ia        e serem enterradas ao lado das rochas que trouxeram.
+16:57:33 [broll] INFO: Cena 13 (5.7s): ia        O que havia de tão sagrado nesse solo para atrair tantos mor
+16:57:36 [broll] INFO: Cena 14 (5.2s): ia        Você acredita que Stonehenge era um templo de cura ou um cem
+16:57:39 [broll] INFO: Cena 15 (1.8s): ia        Deixe sua teoria nos comentários.
+16:57:39 [video_builder] INFO: Cena 1/15 (imagem, 5.7s)
+16:57:40 [video_builder] INFO: Encoder: x264
+16:57:44 [video_builder] INFO: Cena 2/15 (imagem, 6.0s)
+16:57:51 [video_builder] INFO: Cena 3/15 (imagem, 5.9s)
+16:57:57 [video_builder] INFO: Cena 4/15 (imagem, 6.0s)
+16:58:03 [video_builder] INFO: Cena 5/15 (imagem, 5.9s)
+16:58:09 [video_builder] INFO: Cena 6/15 (imagem, 5.5s)
+16:58:14 [video_builder] INFO: Cena 7/15 (imagem, 5.2s)
+16:58:20 [video_builder] INFO: Cena 8/15 (imagem, 4.5s)
+16:58:23 [video_builder] INFO: Cena 9/15 (imagem, 4.7s)
+16:58:28 [video_builder] INFO: Cena 10/15 (imagem, 5.0s)
+16:58:33 [video_builder] INFO: Cena 11/15 (imagem, 5.1s)
+16:58:38 [video_builder] INFO: Cena 12/15 (imagem, 4.1s)
+16:58:43 [video_builder] INFO: Cena 13/15 (imagem, 5.7s)
+16:58:48 [video_builder] INFO: Cena 14/15 (imagem, 5.2s)
+16:58:53 [video_builder] INFO: Cena 15/15 (imagem, 1.8s)
+16:58:56 [video_builder] INFO: Música: trilha_04.mp3
+16:59:54 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261214T061447Z_pt.mp4 (76.5s)
+16:59:54 [produzir] INFO: ✅ Pronto: O segredo sombrio escondido em Stonehenge
+16:59:54 [produzir] INFO: ▶ Produzindo: The Brutal Secret of Genghis Khan's Lost Tomb
+16:59:54 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1061 caracteres, restam só 712) — usando a voz do Gemini
+17:00:11 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 74.3s
+17:00:13 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+17:00:13 [tts] INFO: Legenda alinhada: 160 de 170 palavras batem com o Whisper
+17:00:13 [tts] WARNING: Cortando 5.3s de fala extra no início do áudio do Gemini
+17:00:13 [tts] INFO: Narração pronta (gemini): 68.6s, 170 palavras
+17:00:13 [visual_planner] INFO: 2 imagens reais disponíveis nos artigos-fonte
+17:00:55 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:00:55 [llm] INFO: gemini/gemini-3.5-flash [visual] 796→942 tokens, US$0.0000, 42.1s
+17:00:55 [visual_planner] INFO: 15 cenas (média 4.6s): 0 com imagem real, 15 com IA
+17:01:00 [broll] INFO: Cena  1 (6.0s): ia        Two thousand slaves were slaughtered the moment they finishe
+17:01:04 [broll] INFO: Cena  2 (5.6s): ia        In August 1227, a dying conqueror ordered his tomb to be inv
+17:01:11 [broll] INFO: Cena  3 (3.9s): ia        triggering a chain reaction that cost thousands of lives.
+17:01:15 [broll] INFO: Cena  4 (3.5s): ia        After bringing his body back to the sacred Mongol mountains,
+17:01:18 [broll] INFO: Cena  5 (4.0s): ia        imperial guards executed all two thousand workers.
+17:01:20 [broll] INFO: Cena  6 (3.1s): ia        Then, another troop executed those guards.
+17:01:23 [broll] INFO: Cena  7 (5.9s): ia        They butchered anyone crossing their path, stampeded thousan
+17:01:26 [broll] INFO: Cena  8 (5.2s): ia        diverted a river over the grave, planted trees, and took the
+17:01:30 [broll] INFO: Cena  9 (4.9s): ia        The entire two hundred forty square kilometer region became 
+17:01:33 [broll] INFO: Cena 10 (3.3s): ia        where trespassing meant immediate execution.
+17:01:38 [broll] INFO: Cena 11 (4.4s): ia        Yet thirty years later, an ancient text claims his family fo
+17:01:42 [broll] INFO: Cena 12 (5.2s): ia        They had sacrificed a baby camel on the site, using the moth
+17:01:47 [broll] INFO: Cena 13 (5.2s): ia        the wilderness. Today, modern drone scans show a hidden moun
+17:01:50 [broll] INFO: Cena 14 (5.0s): ia        hands, but strict laws still forbid anyone from ever digging
+17:01:55 [broll] INFO: Cena 15 (4.0s): ia        Do you think his tomb should finally be opened, or left buri
+17:01:55 [video_builder] INFO: Cena 1/15 (imagem, 6.0s)
+17:02:01 [video_builder] INFO: Cena 2/15 (imagem, 5.6s)
+17:02:07 [video_builder] INFO: Cena 3/15 (imagem, 3.9s)
+17:02:11 [video_builder] INFO: Cena 4/15 (imagem, 3.5s)
+17:02:15 [video_builder] INFO: Cena 5/15 (imagem, 4.0s)
+17:02:19 [video_builder] INFO: Cena 6/15 (imagem, 3.1s)
+17:02:23 [video_builder] INFO: Cena 7/15 (imagem, 5.9s)
+17:02:29 [video_builder] INFO: Cena 8/15 (imagem, 5.2s)
+17:02:34 [video_builder] INFO: Cena 9/15 (imagem, 4.9s)
+17:02:39 [video_builder] INFO: Cena 10/15 (imagem, 3.3s)
+17:02:43 [video_builder] INFO: Cena 11/15 (imagem, 4.4s)
+17:02:47 [video_builder] INFO: Cena 12/15 (imagem, 5.2s)
+17:02:52 [video_builder] INFO: Cena 13/15 (imagem, 5.2s)
+17:02:58 [video_builder] INFO: Cena 14/15 (imagem, 5.0s)
+17:03:03 [video_builder] INFO: Cena 15/15 (imagem, 4.0s)
+17:03:08 [video_builder] INFO: Música: trilha_02.mp3
+17:04:03 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261214T061810Z_en.mp4 (69.2s)
+17:04:03 [produzir] INFO: ✅ Pronto: The Brutal Secret of Genghis Khan's Lost Tomb
+17:04:03 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)

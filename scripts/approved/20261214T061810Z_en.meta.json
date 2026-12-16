@@ -36,5 +36,19 @@
       "titulo": "Burial place of Genghis Khan",
       "url": "https://en.wikipedia.org/wiki/Burial_place_of_Genghis_Khan"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-16",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-16 17:04:03"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [],
+  "imagens_ia": 15,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261214T061810Z_en.mp4",
+  "duracao_seg": 69.2
 }

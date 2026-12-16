@@ -1,0 +1,777 @@
+[
+  {
+    "palavra": "Cinquenta",
+    "inicio": 0.15,
+    "fim": 0.5
+  },
+  {
+    "palavra": "mil",
+    "inicio": 0.5,
+    "fim": 0.85
+  },
+  {
+    "palavra": "fragmentos",
+    "inicio": 0.85,
+    "fim": 1.2
+  },
+  {
+    "palavra": "de",
+    "inicio": 1.2,
+    "fim": 1.22
+  },
+  {
+    "palavra": "ossos",
+    "inicio": 1.22,
+    "fim": 2.707
+  },
+  {
+    "palavra": "humanos",
+    "inicio": 2.707,
+    "fim": 4.195
+  },
+  {
+    "palavra": "estão",
+    "inicio": 4.195,
+    "fim": 5.682
+  },
+  {
+    "palavra": "escondidos",
+    "inicio": 5.682,
+    "fim": 7.169
+  },
+  {
+    "palavra": "sob",
+    "inicio": 7.169,
+    "fim": 8.657
+  },
+  {
+    "palavra": "estas",
+    "inicio": 8.657,
+    "fim": 10.144
+  },
+  {
+    "palavra": "pedras",
+    "inicio": 10.144,
+    "fim": 11.632
+  },
+  {
+    "palavra": "monumentais.",
+    "inicio": 11.632,
+    "fim": 13.119
+  },
+  {
+    "palavra": "Há",
+    "inicio": 13.119,
+    "fim": 14.606
+  },
+  {
+    "palavra": "cinco",
+    "inicio": 14.606,
+    "fim": 16.094
+  },
+  {
+    "palavra": "mil",
+    "inicio": 16.094,
+    "fim": 17.581
+  },
+  {
+    "palavra": "anos,",
+    "inicio": 17.581,
+    "fim": 19.068
+  },
+  {
+    "palavra": "homens",
+    "inicio": 19.068,
+    "fim": 20.556
+  },
+  {
+    "palavra": "cavaram",
+    "inicio": 20.556,
+    "fim": 22.043
+  },
+  {
+    "palavra": "fossos",
+    "inicio": 22.043,
+    "fim": 23.531
+  },
+  {
+    "palavra": "profundos",
+    "inicio": 23.531,
+    "fim": 25.018
+  },
+  {
+    "palavra": "usando",
+    "inicio": 25.018,
+    "fim": 26.505
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 26.505,
+    "fim": 27.993
+  },
+  {
+    "palavra": "chifres",
+    "inicio": 27.993,
+    "fim": 29.48
+  },
+  {
+    "palavra": "de",
+    "inicio": 29.48,
+    "fim": 29.8
+  },
+  {
+    "palavra": "veado",
+    "inicio": 29.8,
+    "fim": 29.819
+  },
+  {
+    "palavra": "para",
+    "inicio": 29.819,
+    "fim": 29.838
+  },
+  {
+    "palavra": "depositar",
+    "inicio": 29.838,
+    "fim": 29.858
+  },
+  {
+    "palavra": "restos",
+    "inicio": 29.858,
+    "fim": 29.877
+  },
+  {
+    "palavra": "mortais",
+    "inicio": 29.877,
+    "fim": 29.896
+  },
+  {
+    "palavra": "na",
+    "inicio": 29.896,
+    "fim": 29.915
+  },
+  {
+    "palavra": "terra",
+    "inicio": 29.915,
+    "fim": 29.935
+  },
+  {
+    "palavra": "escura.",
+    "inicio": 29.935,
+    "fim": 29.954
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 29.954,
+    "fim": 29.973
+  },
+  {
+    "palavra": "o",
+    "inicio": 29.973,
+    "fim": 29.992
+  },
+  {
+    "palavra": "mistério",
+    "inicio": 29.992,
+    "fim": 30.012
+  },
+  {
+    "palavra": "fica",
+    "inicio": 30.012,
+    "fim": 30.031
+  },
+  {
+    "palavra": "perturbador.",
+    "inicio": 30.031,
+    "fim": 30.05
+  },
+  {
+    "palavra": "Séculos",
+    "inicio": 30.05,
+    "fim": 30.069
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 30.069,
+    "fim": 30.088
+  },
+  {
+    "palavra": "pedras",
+    "inicio": 30.088,
+    "fim": 30.108
+  },
+  {
+    "palavra": "azuis",
+    "inicio": 30.108,
+    "fim": 30.127
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.127,
+    "fim": 30.146
+  },
+  {
+    "palavra": "quatro",
+    "inicio": 30.146,
+    "fim": 30.165
+  },
+  {
+    "palavra": "toneladas",
+    "inicio": 30.165,
+    "fim": 30.185
+  },
+  {
+    "palavra": "surgiram",
+    "inicio": 30.185,
+    "fim": 30.204
+  },
+  {
+    "palavra": "vindo",
+    "inicio": 30.204,
+    "fim": 30.223
+  },
+  {
+    "palavra": "das",
+    "inicio": 30.223,
+    "fim": 30.242
+  },
+  {
+    "palavra": "montanhas",
+    "inicio": 30.242,
+    "fim": 30.262
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.262,
+    "fim": 30.281
+  },
+  {
+    "palavra": "Gales.",
+    "inicio": 30.281,
+    "fim": 30.3
+  },
+  {
+    "palavra": "Esses",
+    "inicio": 30.3,
+    "fim": 31.16
+  },
+  {
+    "palavra": "blocos",
+    "inicio": 31.16,
+    "fim": 31.56
+  },
+  {
+    "palavra": "foram",
+    "inicio": 31.56,
+    "fim": 31.82
+  },
+  {
+    "palavra": "transportados",
+    "inicio": 31.82,
+    "fim": 32.56
+  },
+  {
+    "palavra": "por",
+    "inicio": 32.56,
+    "fim": 32.86
+  },
+  {
+    "palavra": "duzentos",
+    "inicio": 32.86,
+    "fim": 33.133
+  },
+  {
+    "palavra": "e",
+    "inicio": 33.133,
+    "fim": 33.407
+  },
+  {
+    "palavra": "quarenta",
+    "inicio": 33.407,
+    "fim": 33.68
+  },
+  {
+    "palavra": "quilômetros.",
+    "inicio": 33.68,
+    "fim": 35.02
+  },
+  {
+    "palavra": "Ergueram",
+    "inicio": 35.02,
+    "fim": 36.12
+  },
+  {
+    "palavra": "estruturas",
+    "inicio": 36.12,
+    "fim": 36.72
+  },
+  {
+    "palavra": "de",
+    "inicio": 36.72,
+    "fim": 36.94
+  },
+  {
+    "palavra": "cinquenta",
+    "inicio": 36.94,
+    "fim": 37.54
+  },
+  {
+    "palavra": "toneladas",
+    "inicio": 37.54,
+    "fim": 38.22
+  },
+  {
+    "palavra": "com",
+    "inicio": 37.8,
+    "fim": 38.74
+  },
+  {
+    "palavra": "encaixes",
+    "inicio": 38.74,
+    "fim": 39.2
+  },
+  {
+    "palavra": "de",
+    "inicio": 39.2,
+    "fim": 39.36
+  },
+  {
+    "palavra": "marcenaria",
+    "inicio": 39.36,
+    "fim": 39.9
+  },
+  {
+    "palavra": "tão",
+    "inicio": 39.9,
+    "fim": 40.2
+  },
+  {
+    "palavra": "perfeitos",
+    "inicio": 40.2,
+    "fim": 40.82
+  },
+  {
+    "palavra": "que",
+    "inicio": 40.82,
+    "fim": 41.34
+  },
+  {
+    "palavra": "o",
+    "inicio": 41.34,
+    "fim": 41.5
+  },
+  {
+    "palavra": "sol",
+    "inicio": 41.5,
+    "fim": 41.72
+  },
+  {
+    "palavra": "se",
+    "inicio": 41.72,
+    "fim": 41.88
+  },
+  {
+    "palavra": "alinha",
+    "inicio": 41.88,
+    "fim": 42.16
+  },
+  {
+    "palavra": "com",
+    "inicio": 42.16,
+    "fim": 42.36
+  },
+  {
+    "palavra": "precisão",
+    "inicio": 42.36,
+    "fim": 42.94
+  },
+  {
+    "palavra": "matemática",
+    "inicio": 42.94,
+    "fim": 43.76
+  },
+  {
+    "palavra": "ali",
+    "inicio": 43.76,
+    "fim": 44.02
+  },
+  {
+    "palavra": "há",
+    "inicio": 44.02,
+    "fim": 44.4
+  },
+  {
+    "palavra": "milênios.",
+    "inicio": 44.4,
+    "fim": 45.16
+  },
+  {
+    "palavra": "Só",
+    "inicio": 44.74,
+    "fim": 46.08
+  },
+  {
+    "palavra": "que",
+    "inicio": 46.08,
+    "fim": 46.2
+  },
+  {
+    "palavra": "o",
+    "inicio": 46.2,
+    "fim": 46.32
+  },
+  {
+    "palavra": "silêncio",
+    "inicio": 46.32,
+    "fim": 46.72
+  },
+  {
+    "palavra": "do",
+    "inicio": 46.72,
+    "fim": 46.88
+  },
+  {
+    "palavra": "lugar",
+    "inicio": 46.88,
+    "fim": 47.14
+  },
+  {
+    "palavra": "esconde",
+    "inicio": 47.14,
+    "fim": 47.94
+  },
+  {
+    "palavra": "uma",
+    "inicio": 47.94,
+    "fim": 48.1
+  },
+  {
+    "palavra": "revelação",
+    "inicio": 48.1,
+    "fim": 48.68
+  },
+  {
+    "palavra": "assustadora.",
+    "inicio": 48.68,
+    "fim": 49.48
+  },
+  {
+    "palavra": "Análises",
+    "inicio": 49.48,
+    "fim": 50.64
+  },
+  {
+    "palavra": "químicas",
+    "inicio": 50.64,
+    "fim": 51.14
+  },
+  {
+    "palavra": "provaram",
+    "inicio": 51.14,
+    "fim": 51.64
+  },
+  {
+    "palavra": "que",
+    "inicio": 51.64,
+    "fim": 51.8
+  },
+  {
+    "palavra": "aquelas",
+    "inicio": 51.8,
+    "fim": 52.06
+  },
+  {
+    "palavra": "pessoas",
+    "inicio": 51.6,
+    "fim": 52.5
+  },
+  {
+    "palavra": "vieram",
+    "inicio": 52.5,
+    "fim": 52.9
+  },
+  {
+    "palavra": "exatamente",
+    "inicio": 52.9,
+    "fim": 53.62
+  },
+  {
+    "palavra": "de",
+    "inicio": 53.62,
+    "fim": 54.08
+  },
+  {
+    "palavra": "onde",
+    "inicio": 54.08,
+    "fim": 54.34
+  },
+  {
+    "palavra": "as",
+    "inicio": 54.34,
+    "fim": 54.52
+  },
+  {
+    "palavra": "pedras",
+    "inicio": 54.52,
+    "fim": 54.84
+  },
+  {
+    "palavra": "saíram.",
+    "inicio": 54.84,
+    "fim": 55.3
+  },
+  {
+    "palavra": "Elas",
+    "inicio": 55.3,
+    "fim": 56.12
+  },
+  {
+    "palavra": "percorreram",
+    "inicio": 56.12,
+    "fim": 56.7
+  },
+  {
+    "palavra": "centenas",
+    "inicio": 56.7,
+    "fim": 57.34
+  },
+  {
+    "palavra": "de",
+    "inicio": 57.34,
+    "fim": 57.5
+  },
+  {
+    "palavra": "quilômetros",
+    "inicio": 57.5,
+    "fim": 58.04
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 58.04,
+    "fim": 58.78
+  },
+  {
+    "palavra": "para",
+    "inicio": 58.88,
+    "fim": 59.12
+  },
+  {
+    "palavra": "morrerem",
+    "inicio": 59.12,
+    "fim": 59.64
+  },
+  {
+    "palavra": "e",
+    "inicio": 59.64,
+    "fim": 60.06
+  },
+  {
+    "palavra": "serem",
+    "inicio": 60.06,
+    "fim": 60.28
+  },
+  {
+    "palavra": "enterradas",
+    "inicio": 60.28,
+    "fim": 60.94
+  },
+  {
+    "palavra": "ao",
+    "inicio": 60.94,
+    "fim": 61.32
+  },
+  {
+    "palavra": "lado",
+    "inicio": 61.32,
+    "fim": 61.52
+  },
+  {
+    "palavra": "das",
+    "inicio": 61.52,
+    "fim": 61.78
+  },
+  {
+    "palavra": "rochas",
+    "inicio": 61.78,
+    "fim": 62.18
+  },
+  {
+    "palavra": "que",
+    "inicio": 62.18,
+    "fim": 62.38
+  },
+  {
+    "palavra": "trouxeram.",
+    "inicio": 62.38,
+    "fim": 63.24
+  },
+  {
+    "palavra": "O",
+    "inicio": 63.76,
+    "fim": 63.88
+  },
+  {
+    "palavra": "que",
+    "inicio": 63.88,
+    "fim": 63.98
+  },
+  {
+    "palavra": "havia",
+    "inicio": 63.98,
+    "fim": 64.2
+  },
+  {
+    "palavra": "de",
+    "inicio": 64.2,
+    "fim": 64.38
+  },
+  {
+    "palavra": "tão",
+    "inicio": 64.38,
+    "fim": 64.68
+  },
+  {
+    "palavra": "sagrado",
+    "inicio": 64.68,
+    "fim": 65.26
+  },
+  {
+    "palavra": "nesse",
+    "inicio": 65.26,
+    "fim": 65.52
+  },
+  {
+    "palavra": "solo",
+    "inicio": 65.52,
+    "fim": 65.88
+  },
+  {
+    "palavra": "para",
+    "inicio": 65.88,
+    "fim": 66.38
+  },
+  {
+    "palavra": "atrair",
+    "inicio": 66.38,
+    "fim": 66.82
+  },
+  {
+    "palavra": "tantos",
+    "inicio": 66.82,
+    "fim": 67.32
+  },
+  {
+    "palavra": "mortos",
+    "inicio": 67.32,
+    "fim": 67.9
+  },
+  {
+    "palavra": "de",
+    "inicio": 67.9,
+    "fim": 68.16
+  },
+  {
+    "palavra": "tão",
+    "inicio": 68.16,
+    "fim": 68.32
+  },
+  {
+    "palavra": "longe?",
+    "inicio": 68.32,
+    "fim": 68.9
+  },
+  {
+    "palavra": "Você",
+    "inicio": 69.44,
+    "fim": 69.64
+  },
+  {
+    "palavra": "acredita",
+    "inicio": 69.64,
+    "fim": 70.22
+  },
+  {
+    "palavra": "que",
+    "inicio": 70.22,
+    "fim": 70.4
+  },
+  {
+    "palavra": "Stonehenge",
+    "inicio": 70.4,
+    "fim": 71.14
+  },
+  {
+    "palavra": "era",
+    "inicio": 71.14,
+    "fim": 71.4
+  },
+  {
+    "palavra": "um",
+    "inicio": 71.4,
+    "fim": 71.52
+  },
+  {
+    "palavra": "templo",
+    "inicio": 71.52,
+    "fim": 71.84
+  },
+  {
+    "palavra": "de",
+    "inicio": 71.84,
+    "fim": 72.0
+  },
+  {
+    "palavra": "cura",
+    "inicio": 72.0,
+    "fim": 72.4
+  },
+  {
+    "palavra": "ou",
+    "inicio": 72.4,
+    "fim": 72.72
+  },
+  {
+    "palavra": "um",
+    "inicio": 72.72,
+    "fim": 72.88
+  },
+  {
+    "palavra": "cemitério",
+    "inicio": 72.88,
+    "fim": 73.36
+  },
+  {
+    "palavra": "de",
+    "inicio": 73.36,
+    "fim": 73.54
+  },
+  {
+    "palavra": "elite?",
+    "inicio": 73.54,
+    "fim": 73.98
+  },
+  {
+    "palavra": "Deixe",
+    "inicio": 74.62,
+    "fim": 74.8
+  },
+  {
+    "palavra": "sua",
+    "inicio": 74.8,
+    "fim": 74.98
+  },
+  {
+    "palavra": "teoria",
+    "inicio": 74.98,
+    "fim": 75.28
+  },
+  {
+    "palavra": "nos",
+    "inicio": 75.28,
+    "fim": 75.5
+  },
+  {
+    "palavra": "comentários.",
+    "inicio": 75.5,
+    "fim": 75.86
+  }
+]
