@@ -1,30 +1,3 @@
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-18:41:16 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-22:43:29 [ciclo] INFO: — ciclo 15/11 22:43 —
-22:43:29 [ciclo] INFO: Fila PT vazia — gerando roteiro
-22:43:29 [researcher] INFO: Tema escolhido (pt): O sumiço do coronel Percy Fawcett na Amazônia brasileira
-22:43:30 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-22:43:30 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 165→390 tokens, US$0.0000, 1.7s
-22:43:31 [researcher] INFO: Fontes: Percy Fawcett (en), Percy Fawcett (pt)
-22:43:31 [scriptwriter] INFO: Escrevendo roteiro: O sumiço do coronel Percy Fawcett na Amazônia brasileira
-22:44:03 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:44:03 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 4796→386 tokens, US$0.0000, 32.1s
-22:44:03 [scriptwriter] INFO: Editando para retenção...
-22:44:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:44:42 [llm] INFO: gemini/gemini-3.5-flash [critica] 493→302 tokens, US$0.0000, 38.8s
-22:44:42 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 6, 'climax': 7, 'final': 7}
-22:44:42 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:45:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:45:19 [llm] INFO: gemini/gemini-3.5-flash [provas] 4658→754 tokens, US$0.0000, 37.8s
-22:45:19 [scriptwriter] INFO: Checagem 1: 12 frases, 0 com problema, 1 para conferir
-22:45:19 [scriptwriter] INFO: Roteiro salvo: 167 palavras, 948 caracteres, confiança media
 22:45:19 [ciclo] INFO: Fila EN vazia — gerando roteiro
 22:45:19 [researcher] INFO: Tema escolhido (en): The Antikythera mechanism, an ancient Greek computer
 22:45:20 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
@@ -3998,3 +3971,30 @@ Traceback (most recent call last):
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
     raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
 agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
+01:42:22 [ciclo] INFO: — ciclo 16/12 01:42 —
+01:42:22 [ciclo] INFO: Fila PT vazia — gerando roteiro
+01:42:22 [scriptwriter] INFO: Escrevendo roteiro: Como Stonehenge foi construído há 5 mil anos
+01:43:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+01:43:02 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5249→409 tokens, US$0.0000, 39.1s
+01:43:02 [scriptwriter] INFO: Editando para retenção...
+01:43:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+01:43:52 [llm] INFO: gemini/gemini-3.5-flash [critica] 529→319 tokens, US$0.0000, 50.8s
+01:43:52 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 7, 'final': 7}
+01:43:52 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+01:44:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+01:44:42 [llm] INFO: gemini/gemini-3.5-flash [provas] 5131→939 tokens, US$0.0000, 49.7s
+01:44:42 [scriptwriter] INFO: Checagem 1: 11 frases, 2 com problema, 0 para conferir
+01:44:42 [scriptwriter] INFO: Corrigindo:
+- "Sem rodas e sem metal, arrastaram pedras de quatro toneladas por rios e colinas." → sem_base: Embora a fonte confirme o peso de 4 toneladas para as pedras azuis, não há qualquer menção nas fontes sobre a ausência de rodas/metal ou sobre o transporte por rios e colinas.
+- "Eles moveram as rochas e trouxeram os próprios mortos junto." → sem_base: As fontes mencionam migração e sepultamento de pessoas vindas de Gales na época da construção, mas não afirmam que restos mortais já falecidos foram transportados junto com as pedras.
+01:45:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+01:45:07 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5083→230 tokens, US$0.0000, 24.7s
+01:45:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+01:45:33 [llm] INFO: gemini/gemini-3.5-flash [provas] 5094→815 tokens, US$0.0000, 26.6s
+01:45:33 [scriptwriter] INFO: Checagem 2: 9 frases, 1 com problema, 0 para conferir
+01:45:33 [scriptwriter] INFO: Corrigindo:
+- "Mas análises químicas nos restos mortais revelaram um detalhe assustador: as pessoas ali enterradas vieram exatamente do mesmo lugar." → contradiz: A fonte afirma que muitas das pessoas (não todas) provavelmente vieram de perto da origem das pedras azuis no País de Gales, e não que todas vieram exatamente do mesmo lugar.
+01:47:04 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+01:47:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+01:47:11 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 4982→233 tokens, US$0.0000, 7.6s
+01:47:11 [scriptwriter] INFO: Roteiro salvo: 145 palavras, 880 caracteres, confiança baixa
