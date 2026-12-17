@@ -1,0 +1,253 @@
+[
+  {
+    "n": 1,
+    "texto": "Na manhã de trinta de junho, o camponês Semenov sentou para tomar café",
+    "inicio": 0.0,
+    "fim": 5.604,
+    "duracao": 5.604,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. 1908 Siberian peasant, wooden cabin interior, wearing a traditional rubashka, sitting at a rustic table with a samovar, soft morning light through a small window, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "e sentiu sua camisa queimar no próprio corpo.",
+    "inicio": 5.604,
+    "fim": 9.279,
+    "duracao": 3.675,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Close-up of a man's shoulder in a white linen shirt, the fabric singeing and smoking from an unseen intense heat source, bright orange glow from the side, rustic 1900s interior, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "A sessenta quilômetros dali, uma força mil vezes maior que Hiroshima",
+    "inicio": 9.279,
+    "fim": 14.332,
+    "duracao": 5.053,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Massive white blinding flash on the distant Siberian horizon, a towering column of smoke and fire rising into the sky, vast pine forest below, cinematic wide shot, 1908 style, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "acabava de explodir na Sibéria.",
+    "inicio": 14.332,
+    "fim": 16.628,
+    "duracao": 2.296,
+    "visual": {
+      "real": {
+        "nome": "Russia-CIA WFB Map--Tunguska.png",
+        "descricao": "Map showing the approximate location of the Tunguska event of 1908.",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Russia-CIA_WFB_Map--Tunguska.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "This is a hacked version of the public domain map Russia-CIA WFB Map.png.\nUser:B"
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Aerial view of the remote Siberian wilderness in 1908, a colossal shockwave rippling through the atmosphere, dense pine forest under a bright morning sky, photorealistic, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "O choque foi tão violento que quebrou janelas a duzentos quilômetros",
+    "inicio": 16.628,
+    "fim": 21.681,
+    "duracao": 5.053,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Shattering glass window of a remote wooden trading post in 1908, shards flying inward, dust rising, vintage Russian architecture, blurry forest in the background, high speed capture, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "e iluminou a noite em Londres a ponto de ser possível",
+    "inicio": 21.681,
+    "fim": 26.734,
+    "duracao": 5.053,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. 1908 London street at night, cobblestones and gas lamps, the sky is glowing an eerie iridescent green and gold, silhouettes of Victorian buildings, atmospheric and mysterious, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "ler o jornal sem luz artificial.",
+    "inicio": 26.734,
+    "fim": 29.491,
+    "duracao": 2.757,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Close-up of a person's hands holding a 1908 British newspaper, the text clearly visible under a bright midnight sky, shadows of a wrought iron fence, grainy historical texture, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "Oitenta milhões de árvores foram derrubadas no chão,",
+    "inicio": 29.491,
+    "fim": 32.61,
+    "duracao": 3.119,
+    "visual": {
+      "real": {
+        "nome": "Tunguska Ereignis-1.jpg",
+        "descricao": "Tunguska event. Trees were knocked down and burned over hundreds of square km by the Tunguska meteoroid impact. This image is cropped from the original, taken i",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tunguska_Ereignis-1.jpg/1280px-Tunguska_Ereignis-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Leonid Kulik, the expedition to the Tunguska event"
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Thousands of charred pine trees flattened in the same direction across rolling hills, desolate landscape, grey overcast sky, cinematic historical photography style, 1920s aesthetic, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "formando o desenho perfeito de asas de borboleta.",
+    "inicio": 32.61,
+    "fim": 36.43,
+    "duracao": 3.82,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. High altitude aerial view of the Tunguska impact site, fallen trees arranged in a distinct symmetrical butterfly shape, scorched earth, misty Siberian taiga, 1920s aerial photography aesthetic, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "Mas o verdadeiro pesadelo científico só começou treze anos depois.",
+    "inicio": 36.43,
+    "fim": 40.69,
+    "duracao": 4.26,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. 1920s Soviet scientist in a heavy wool coat, looking over a desk covered in maps and handwritten notes, flickering kerosene lamp light, stressed expression, dark moody atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Quando o pesquisador Leonid Kulik liderou a primeira expedição,",
+    "inicio": 40.69,
+    "fim": 44.67,
+    "duracao": 3.98,
+    "visual": {
+      "real": {
+        "nome": "Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+        "descricao": "Топи Тунгуски, в районе которых упал феномен. Фотография из журнала \"Вокруг света\", 1931 год. Оригинальное фото сделано между 1927 и 1930 годом (предположительн",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG/1280px-%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Не указан в первоисточнике, неизвестен."
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Leonid Kulik leading a group of men with pack horses through a swampy, devastated forest, 1920s expedition gear, rugged terrain, black and white grainy film style, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "ele deduziu que a explosão foi causada por um gigantesco impacto de meteorito.",
+    "inicio": 44.67,
+    "fim": 49.21,
+    "duracao": 4.54,
+    "visual": {
+      "real": {
+        "nome": "Tunguska and Chelyabinsk meteoroid size.png",
+        "descricao": "Comparison of sizes of Empire State Building and Eiffel Tower to Chelyabinsk (CM) and Tunguska (TM) meteoroids.",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tunguska_and_Chelyabinsk_meteoroid_size.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Phoenix CZE"
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. A massive glowing meteoroid entering the atmosphere at a steep angle, trailing fire and smoke over the Siberian taiga, dramatic perspective from the ground, 1900s illustration style, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "No entanto, o que ele descobriu desafiou a lógica.",
+    "inicio": 49.21,
+    "fim": 53.07,
+    "duracao": 3.86,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Close-up of a vintage compass needle spinning wildly, held by a gloved hand, background of dead standing trees, misty and mysterious atmosphere, 1920s expedition aesthetic, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Não havia cratera, nenhum pedaço de metal e absolutamente nenhum rastro",
+    "inicio": 53.07,
+    "fim": 58.17,
+    "duracao": 5.1,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. A wide shot of a muddy swamp in the middle of the impact zone, no hole or crater, just stagnant water and moss, scientists searching with metal rods, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "físico do objeto. No centro exato da explosão,",
+    "inicio": 58.17,
+    "fim": 62.17,
+    "duracao": 4.0,
+    "visual": {
+      "real": {
+        "nome": "Osharovo settlement on the Podkamennaya Tunguska River.jpg",
+        "descricao": "Osharovo settlement on the Podkamennaya Tunguska River, view from a helicopter (Evenkiysky District, Krasnoyarsk Krai, Russia)",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Osharovo_settlement_on_the_Podkamennaya_Tunguska_River.jpg/1280px-Osharovo_settlement_on_the_Podkamennaya_Tunguska_River.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "ShavPS"
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. The epicenter of the Tunguska event, a clearing surrounded by devastation, eerie silence, low hanging fog, cinematic lighting, historical documentary style, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "as árvores continuavam em pé, totalmente nuas e mortas.",
+    "inicio": 62.17,
+    "fim": 66.83,
+    "duracao": 4.66,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. Tall, barkless, scorched tree trunks standing upright like telephone poles in the epicenter, surrounded by fallen timber, haunting atmosphere, monochromatic tones, 1920s expedition, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "O céu se partiu em dois e pegou fogo, mas até hoje ninguém encontrou um único",
+    "inicio": 66.83,
+    "fim": 71.95,
+    "duracao": 5.12,
+    "visual": {
+      "real": {
+        "nome": "JohnStone.jpg",
+        "descricao": "Thin section of a fragment of \"John's stone\" from the epicenter of the Tunguska event. \"John's stone\" was suspected of being a Tunguska meteorite fragment, but ",
+        "licenca": "CC BY 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/JohnStone.jpg/1280px-JohnStone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Cmbrenneisen58"
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. A dramatic depiction of the sky tearing open with a blinding white rift, fire raining down on the horizon, 1908 Siberian landscape, surreal and terrifying, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 18,
+    "texto": "fragmento real do que caiu. O que você acredita que teria força para destruir",
+    "inicio": 71.95,
+    "fim": 77.07,
+    "duracao": 5.12,
+    "visual": {
+      "real": {
+        "nome": "Earth Eastern Hemisphere.jpg",
+        "descricao": "NASA Blue Marble of the Earth's Eastern Hemisphere. Composition of images taken by Moderate Resolution Imaging Spectroradiometer (MODIS), flying on board of the",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Earth_Eastern_Hemisphere.jpg/1280px-Earth_Eastern_Hemisphere.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "NASA"
+      },
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. A mysterious glowing orb of blue energy hovering silently above the devastated forest, ethereal light, particles floating in the air, cinematic mystery style, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 19,
+    "texto": "tudo e simplesmente sumir?",
+    "inicio": 77.07,
+    "fim": 80.71,
+    "duracao": 3.64,
+    "visual": {
+      "real": null,
+      "ia": "Siberia, Russia, 1908 to 1930s, Tunguska region, period-accurate clothing and technology. A single old leather boot half-buried in the Siberian moss, overgrown with wildflowers, the vast empty taiga in the background, a sense of lost history, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  }
+]

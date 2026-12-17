@@ -36,5 +36,15 @@
       "titulo": "Batavia (1628 ship)",
       "url": "https://en.wikipedia.org/wiki/Batavia_(1628_ship)"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-17",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.1,
+    "atualizado": "2026-12-17 13:25:36"
+  },
+  "voz": "gemini"
 }

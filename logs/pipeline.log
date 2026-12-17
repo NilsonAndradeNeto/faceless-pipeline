@@ -1,39 +1,3 @@
-00:57:06 [video_builder] INFO: Cena 16/16 (imagem, 4.7s)
-00:57:11 [video_builder] INFO: Música: trilha_02.mp3
-00:58:06 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261116T014331Z_pt.mp4 (68.5s)
-00:58:06 [produzir] INFO: ✅ Pronto: O mistério do coronel que sumiu na Amazônia
-00:58:06 [produzir] INFO: ▶ Produzindo: The 2,000-Year-Old Greek Computer That Shouldn't Exist
-00:58:29 [broll] INFO: Cena  1 (5.8s): ia        In nineteen hundred,
-00:58:36 [broll] INFO: Cena  2 (5.6s): ia        divers pulled a corroded lump from a shipwreck forty-five me
-00:58:49 [broll] INFO: Cena  3 (4.3s): ia        unaware they were holding a functional computer from two hun
-00:58:58 [broll] INFO: Cena  4 (4.5s): ia        For two full years, it sat forgotten on a museum shelf.
-00:59:10 [broll] INFO: Cena  5 (5.1s): ia        Then, on May seventeenth, nineteen two, the crust cracked op
-00:59:20 [broll] INFO: Cena  6 (4.3s): ia        Archaeologist Valerios Stais looked closer and froze.
-00:59:28 [broll] INFO: Cena  7 (3.3s): ia        Embedded in the rock was a precision gear wheel.
-00:59:38 [broll] INFO: Cena  8 (5.1s): ia        For decades, scholars insisted it was impossible, claiming a
-00:59:48 [broll] INFO: Cena  9 (5.2s): ia        complex mechanics. But then, scientists ran the fragments th
-00:59:48 [broll] INFO: Cena 10 (4.7s): wikimedia scans. What they discovered inside changed history forever.
-00:59:56 [broll] INFO: Cena 11 (4.5s): ia        Hidden in the corroded rock were thirty meshing bronze gears
-01:00:06 [broll] INFO: Cena 12 (5.9s): ia        This device could predict eclipses decades in advance and ca
-01:00:06 [broll] INFO: Limite de download, aguardando 60s
-01:01:06 [broll] INFO: Limite de download, aguardando 60s
-01:02:06 [broll] INFO: Limite de download, aguardando 60s
-01:03:06 [broll] INFO: Limite de download, aguardando 60s
-01:04:06 [broll] WARNING: Cena 13: erro numa fonte (429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this messag), tentando a próxima
-01:04:06 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-01:04:06 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-01:04:06 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-01:04:06 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-01:04:06 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-16:00:39 [ciclo] INFO: — ciclo 17/11 16:00 —
-16:00:39 [ciclo] INFO: Aprovado automaticamente: O mistério dos aviões sem relógio no Atlântico
-16:00:39 [ciclo] INFO: Vídeo PT de hoje: O mistério dos aviões sem relógio no Atlântico
-16:00:39 [ciclo] WARNING: 'The 1908 Explosion That Destroyed 80 Million Trees' tem frase sem base na fonte — reescrevendo (1/2)
-16:00:39 [scriptwriter] INFO: Escrevendo roteiro: The Tunguska event: the explosion that flattened 80 million trees
-16:00:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-16:00:41 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-16:00:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-16:00:41 [llm] INFO: gemini/gemini-3-flash-preview no limite, trocando para gemini-3.8-flash
 16:00:44 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
 16:00:44 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
 16:01:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
@@ -3998,3 +3962,39 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 05:22:57 [llm] INFO: gemini/gemini-3.5-flash [provas] 2807→1035 tokens, US$0.0000, 38.4s
 05:22:57 [scriptwriter] INFO: Checagem 2: 15 frases, 0 com problema, 0 para conferir
 05:22:57 [scriptwriter] INFO: Roteiro salvo: 168 palavras, 1005 caracteres, confiança alta
+13:22:22 [ciclo] INFO: — ciclo 17/12 13:22 —
+13:22:22 [ciclo] INFO: Aprovado automaticamente: O mistério de Tunguska e as árvores que não caíram
+13:22:22 [ciclo] INFO: Vídeo PT de hoje: O mistério de Tunguska e as árvores que não caíram
+13:22:22 [ciclo] INFO: Aprovado automaticamente: The Bloodiest Mutiny in Maritime History
+13:22:22 [ciclo] INFO: Vídeo EN de hoje: The Bloodiest Mutiny in Maritime History
+13:22:22 [produzir] INFO: ▶ Produzindo: O mistério de Tunguska e as árvores que não caíram
+13:22:23 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1095 caracteres, restam só 712) — usando a voz do Gemini
+13:22:43 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 80.6s
+13:22:47 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+13:22:47 [tts] INFO: Legenda alinhada: 118 de 184 palavras batem com o Whisper
+13:22:47 [tts] WARNING: Cortando 1.0s de fala extra no início do áudio do Gemini
+13:22:47 [tts] INFO: Narração pronta (gemini): 80.1s, 184 palavras
+13:22:48 [visual_planner] INFO: 11 imagens reais disponíveis nos artigos-fonte
+13:24:19 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+13:24:35 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:24:35 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1314→1410 tokens, US$0.0000, 16.4s
+13:24:35 [visual_planner] INFO: 19 cenas (média 4.2s): 7 com imagem real, 12 com IA
+13:24:35 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+13:24:36 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+13:24:36 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+13:24:36 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+13:24:36 [produzir] INFO: ▶ Produzindo: The Bloodiest Mutiny in Maritime History
+13:24:36 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1005 caracteres, restam só 712) — usando a voz do Gemini
+13:24:52 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 67.9s
+13:24:55 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+13:24:55 [tts] INFO: Legenda alinhada: 156 de 168 palavras batem com o Whisper
+13:24:55 [tts] WARNING: Cortando 4.9s de fala extra no início do áudio do Gemini
+13:24:55 [tts] INFO: Narração pronta (gemini): 62.8s, 168 palavras
+13:24:55 [visual_planner] INFO: 9 imagens reais disponíveis nos artigos-fonte
+13:24:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+13:24:59 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+13:25:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:25:36 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1152→1209 tokens, US$0.0000, 37.5s
+13:25:36 [visual_planner] INFO: 16 cenas (média 4.0s): 9 com imagem real, 7 com IA
+13:25:36 [produzir] INFO: Adiantado até 'plano visual': The Bloodiest Mutiny in Maritime History
+13:25:36 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo

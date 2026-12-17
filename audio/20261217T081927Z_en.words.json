@@ -1,0 +1,842 @@
+[
+  {
+    "palavra": "In",
+    "inicio": 0.15,
+    "fim": 1.03
+  },
+  {
+    "palavra": "1629,",
+    "inicio": 1.03,
+    "fim": 1.87
+  },
+  {
+    "palavra": "a",
+    "inicio": 1.87,
+    "fim": 2.69
+  },
+  {
+    "palavra": "bankrupt",
+    "inicio": 2.69,
+    "fim": 3.09
+  },
+  {
+    "palavra": "apothecary",
+    "inicio": 2.61,
+    "fim": 3.77
+  },
+  {
+    "palavra": "took",
+    "inicio": 3.77,
+    "fim": 4.01
+  },
+  {
+    "palavra": "over",
+    "inicio": 4.01,
+    "fim": 4.21
+  },
+  {
+    "palavra": "a",
+    "inicio": 4.21,
+    "fim": 4.37
+  },
+  {
+    "palavra": "shipwrecked",
+    "inicio": 4.37,
+    "fim": 4.91
+  },
+  {
+    "palavra": "island",
+    "inicio": 4.91,
+    "fim": 5.19
+  },
+  {
+    "palavra": "and",
+    "inicio": 5.19,
+    "fim": 5.65
+  },
+  {
+    "palavra": "butchered",
+    "inicio": 5.65,
+    "fim": 5.99
+  },
+  {
+    "palavra": "125",
+    "inicio": 5.99,
+    "fim": 6.65
+  },
+  {
+    "palavra": "innocent",
+    "inicio": 6.65,
+    "fim": 7.39
+  },
+  {
+    "palavra": "people",
+    "inicio": 7.39,
+    "fim": 7.85
+  },
+  {
+    "palavra": "in",
+    "inicio": 7.85,
+    "fim": 8.17
+  },
+  {
+    "palavra": "the",
+    "inicio": 8.17,
+    "fim": 8.27
+  },
+  {
+    "palavra": "dark.",
+    "inicio": 8.27,
+    "fim": 8.51
+  },
+  {
+    "palavra": "It",
+    "inicio": 8.51,
+    "fim": 9.27
+  },
+  {
+    "palavra": "began",
+    "inicio": 9.19,
+    "fim": 9.63
+  },
+  {
+    "palavra": "when",
+    "inicio": 9.63,
+    "fim": 9.91
+  },
+  {
+    "palavra": "the",
+    "inicio": 9.91,
+    "fim": 10.11
+  },
+  {
+    "palavra": "Dutch",
+    "inicio": 10.11,
+    "fim": 10.37
+  },
+  {
+    "palavra": "ship",
+    "inicio": 10.37,
+    "fim": 10.71
+  },
+  {
+    "palavra": "Batavia",
+    "inicio": 10.71,
+    "fim": 11.31
+  },
+  {
+    "palavra": "struck",
+    "inicio": 11.31,
+    "fim": 11.93
+  },
+  {
+    "palavra": "a",
+    "inicio": 11.93,
+    "fim": 12.15
+  },
+  {
+    "palavra": "reef",
+    "inicio": 12.15,
+    "fim": 12.35
+  },
+  {
+    "palavra": "off",
+    "inicio": 12.35,
+    "fim": 12.61
+  },
+  {
+    "palavra": "the",
+    "inicio": 12.61,
+    "fim": 12.75
+  },
+  {
+    "palavra": "Australian",
+    "inicio": 12.75,
+    "fim": 13.23
+  },
+  {
+    "palavra": "coast.",
+    "inicio": 13.23,
+    "fim": 14.23
+  },
+  {
+    "palavra": "Three",
+    "inicio": 14.23,
+    "fim": 14.42
+  },
+  {
+    "palavra": "hundred",
+    "inicio": 14.42,
+    "fim": 14.61
+  },
+  {
+    "palavra": "survivors",
+    "inicio": 14.61,
+    "fim": 15.15
+  },
+  {
+    "palavra": "made",
+    "inicio": 15.15,
+    "fim": 15.47
+  },
+  {
+    "palavra": "it",
+    "inicio": 15.47,
+    "fim": 15.61
+  },
+  {
+    "palavra": "ashore,",
+    "inicio": 15.31,
+    "fim": 16.13
+  },
+  {
+    "palavra": "but",
+    "inicio": 16.13,
+    "fim": 16.23
+  },
+  {
+    "palavra": "Commander",
+    "inicio": 16.23,
+    "fim": 16.91
+  },
+  {
+    "palavra": "Pelsaert",
+    "inicio": 16.91,
+    "fim": 17.41
+  },
+  {
+    "palavra": "left",
+    "inicio": 17.41,
+    "fim": 17.67
+  },
+  {
+    "palavra": "in",
+    "inicio": 17.67,
+    "fim": 17.85
+  },
+  {
+    "palavra": "a",
+    "inicio": 17.85,
+    "fim": 17.91
+  },
+  {
+    "palavra": "tiny",
+    "inicio": 17.91,
+    "fim": 18.15
+  },
+  {
+    "palavra": "boat,",
+    "inicio": 18.15,
+    "fim": 18.97
+  },
+  {
+    "palavra": "sailing",
+    "inicio": 18.97,
+    "fim": 19.21
+  },
+  {
+    "palavra": "two",
+    "inicio": 19.21,
+    "fim": 19.61
+  },
+  {
+    "palavra": "thousand",
+    "inicio": 19.61,
+    "fim": 20.01
+  },
+  {
+    "palavra": "miles",
+    "inicio": 20.01,
+    "fim": 20.35
+  },
+  {
+    "palavra": "across",
+    "inicio": 20.35,
+    "fim": 20.67
+  },
+  {
+    "palavra": "the",
+    "inicio": 20.67,
+    "fim": 20.89
+  },
+  {
+    "palavra": "ocean",
+    "inicio": 20.89,
+    "fim": 21.13
+  },
+  {
+    "palavra": "to",
+    "inicio": 21.13,
+    "fim": 21.33
+  },
+  {
+    "palavra": "find",
+    "inicio": 21.33,
+    "fim": 21.53
+  },
+  {
+    "palavra": "help.",
+    "inicio": 21.53,
+    "fim": 21.97
+  },
+  {
+    "palavra": "He",
+    "inicio": 22.47,
+    "fim": 22.61
+  },
+  {
+    "palavra": "left",
+    "inicio": 22.61,
+    "fim": 22.77
+  },
+  {
+    "palavra": "Jeronimus",
+    "inicio": 22.77,
+    "fim": 23.27
+  },
+  {
+    "palavra": "in",
+    "inicio": 23.27,
+    "fim": 23.41
+  },
+  {
+    "palavra": "charge.",
+    "inicio": 23.41,
+    "fim": 23.89
+  },
+  {
+    "palavra": "But",
+    "inicio": 24.45,
+    "fim": 24.61
+  },
+  {
+    "palavra": "Jeronimus",
+    "inicio": 24.61,
+    "fim": 25.05
+  },
+  {
+    "palavra": "wasn't",
+    "inicio": 25.05,
+    "fim": 25.33
+  },
+  {
+    "palavra": "a",
+    "inicio": 25.33,
+    "fim": 25.47
+  },
+  {
+    "palavra": "leader—he",
+    "inicio": 25.47,
+    "fim": 26.37
+  },
+  {
+    "palavra": "was",
+    "inicio": 26.37,
+    "fim": 26.47
+  },
+  {
+    "palavra": "a",
+    "inicio": 26.47,
+    "fim": 26.57
+  },
+  {
+    "palavra": "monster.",
+    "inicio": 26.57,
+    "fim": 26.87
+  },
+  {
+    "palavra": "To",
+    "inicio": 27.53,
+    "fim": 27.69
+  },
+  {
+    "palavra": "eliminate",
+    "inicio": 27.69,
+    "fim": 27.97
+  },
+  {
+    "palavra": "threats,",
+    "inicio": 27.97,
+    "fim": 28.53
+  },
+  {
+    "palavra": "he",
+    "inicio": 28.53,
+    "fim": 28.79
+  },
+  {
+    "palavra": "sent",
+    "inicio": 28.79,
+    "fim": 29.01
+  },
+  {
+    "palavra": "twenty",
+    "inicio": 29.01,
+    "fim": 29.25
+  },
+  {
+    "palavra": "soldiers",
+    "inicio": 29.25,
+    "fim": 29.63
+  },
+  {
+    "palavra": "to",
+    "inicio": 29.63,
+    "fim": 29.89
+  },
+  {
+    "palavra": "a",
+    "inicio": 29.89,
+    "fim": 30.03
+  },
+  {
+    "palavra": "waterless",
+    "inicio": 30.03,
+    "fim": 30.47
+  },
+  {
+    "palavra": "island",
+    "inicio": 30.47,
+    "fim": 30.75
+  },
+  {
+    "palavra": "to",
+    "inicio": 30.75,
+    "fim": 30.99
+  },
+  {
+    "palavra": "die",
+    "inicio": 30.99,
+    "fim": 31.11
+  },
+  {
+    "palavra": "of",
+    "inicio": 31.11,
+    "fim": 31.27
+  },
+  {
+    "palavra": "thirst.",
+    "inicio": 31.27,
+    "fim": 31.49
+  },
+  {
+    "palavra": "Then,",
+    "inicio": 32.21,
+    "fim": 32.55
+  },
+  {
+    "palavra": "the",
+    "inicio": 32.55,
+    "fim": 32.85
+  },
+  {
+    "palavra": "executions",
+    "inicio": 32.85,
+    "fim": 33.19
+  },
+  {
+    "palavra": "started.",
+    "inicio": 33.19,
+    "fim": 33.75
+  },
+  {
+    "palavra": "His",
+    "inicio": 34.43,
+    "fim": 34.61
+  },
+  {
+    "palavra": "men",
+    "inicio": 34.61,
+    "fim": 34.85
+  },
+  {
+    "palavra": "orchestrated",
+    "inicio": 34.85,
+    "fim": 35.41
+  },
+  {
+    "palavra": "a",
+    "inicio": 35.41,
+    "fim": 35.59
+  },
+  {
+    "palavra": "massacre,",
+    "inicio": 35.59,
+    "fim": 35.99
+  },
+  {
+    "palavra": "murdering",
+    "inicio": 35.99,
+    "fim": 36.67
+  },
+  {
+    "palavra": "over",
+    "inicio": 36.67,
+    "fim": 36.83
+  },
+  {
+    "palavra": "a",
+    "inicio": 36.83,
+    "fim": 36.99
+  },
+  {
+    "palavra": "hundred",
+    "inicio": 36.99,
+    "fim": 37.17
+  },
+  {
+    "palavra": "survivors,",
+    "inicio": 37.17,
+    "fim": 38.15
+  },
+  {
+    "palavra": "including",
+    "inicio": 38.15,
+    "fim": 38.35
+  },
+  {
+    "palavra": "women",
+    "inicio": 38.35,
+    "fim": 38.69
+  },
+  {
+    "palavra": "and",
+    "inicio": 38.69,
+    "fim": 38.91
+  },
+  {
+    "palavra": "infants.",
+    "inicio": 38.91,
+    "fim": 39.23
+  },
+  {
+    "palavra": "The",
+    "inicio": 39.97,
+    "fim": 40.11
+  },
+  {
+    "palavra": "survivors",
+    "inicio": 40.11,
+    "fim": 40.47
+  },
+  {
+    "palavra": "were",
+    "inicio": 40.47,
+    "fim": 40.63
+  },
+  {
+    "palavra": "trapped",
+    "inicio": 40.63,
+    "fim": 40.87
+  },
+  {
+    "palavra": "on",
+    "inicio": 40.87,
+    "fim": 41.07
+  },
+  {
+    "palavra": "a",
+    "inicio": 41.07,
+    "fim": 41.19
+  },
+  {
+    "palavra": "strip",
+    "inicio": 41.19,
+    "fim": 41.37
+  },
+  {
+    "palavra": "of",
+    "inicio": 41.37,
+    "fim": 41.55
+  },
+  {
+    "palavra": "sand",
+    "inicio": 41.55,
+    "fim": 41.95
+  },
+  {
+    "palavra": "with",
+    "inicio": 41.95,
+    "fim": 42.33
+  },
+  {
+    "palavra": "a",
+    "inicio": 42.33,
+    "fim": 42.45
+  },
+  {
+    "palavra": "killer.",
+    "inicio": 42.45,
+    "fim": 42.65
+  },
+  {
+    "palavra": "But",
+    "inicio": 43.33,
+    "fim": 43.55
+  },
+  {
+    "palavra": "the",
+    "inicio": 43.55,
+    "fim": 43.71
+  },
+  {
+    "palavra": "soldiers",
+    "inicio": 43.71,
+    "fim": 44.03
+  },
+  {
+    "palavra": "he",
+    "inicio": 44.03,
+    "fim": 44.21
+  },
+  {
+    "palavra": "sent",
+    "inicio": 44.21,
+    "fim": 44.37
+  },
+  {
+    "palavra": "away",
+    "inicio": 44.37,
+    "fim": 44.69
+  },
+  {
+    "palavra": "didn't",
+    "inicio": 44.69,
+    "fim": 45.27
+  },
+  {
+    "palavra": "die.",
+    "inicio": 45.27,
+    "fim": 45.51
+  },
+  {
+    "palavra": "They",
+    "inicio": 45.03,
+    "fim": 46.13
+  },
+  {
+    "palavra": "found",
+    "inicio": 46.13,
+    "fim": 46.33
+  },
+  {
+    "palavra": "fresh",
+    "inicio": 46.33,
+    "fim": 46.55
+  },
+  {
+    "palavra": "water",
+    "inicio": 46.55,
+    "fim": 46.89
+  },
+  {
+    "palavra": "and",
+    "inicio": 46.89,
+    "fim": 47.11
+  },
+  {
+    "palavra": "prepared",
+    "inicio": 47.11,
+    "fim": 47.35
+  },
+  {
+    "palavra": "to",
+    "inicio": 47.35,
+    "fim": 47.55
+  },
+  {
+    "palavra": "fight",
+    "inicio": 47.55,
+    "fim": 47.71
+  },
+  {
+    "palavra": "back.",
+    "inicio": 47.71,
+    "fim": 48.07
+  },
+  {
+    "palavra": "When",
+    "inicio": 48.55,
+    "fim": 48.77
+  },
+  {
+    "palavra": "Pelsaert",
+    "inicio": 48.77,
+    "fim": 49.13
+  },
+  {
+    "palavra": "finally",
+    "inicio": 49.13,
+    "fim": 49.51
+  },
+  {
+    "palavra": "returned,",
+    "inicio": 49.51,
+    "fim": 49.91
+  },
+  {
+    "palavra": "he",
+    "inicio": 49.91,
+    "fim": 50.55
+  },
+  {
+    "palavra": "found",
+    "inicio": 50.55,
+    "fim": 50.81
+  },
+  {
+    "palavra": "a",
+    "inicio": 50.81,
+    "fim": 50.99
+  },
+  {
+    "palavra": "literal",
+    "inicio": 50.99,
+    "fim": 51.29
+  },
+  {
+    "palavra": "war.",
+    "inicio": 51.29,
+    "fim": 51.83
+  },
+  {
+    "palavra": "He",
+    "inicio": 52.29,
+    "fim": 52.39
+  },
+  {
+    "palavra": "executed",
+    "inicio": 52.39,
+    "fim": 52.83
+  },
+  {
+    "palavra": "the",
+    "inicio": 52.83,
+    "fim": 53.05
+  },
+  {
+    "palavra": "mutineers,",
+    "inicio": 53.05,
+    "fim": 53.71
+  },
+  {
+    "palavra": "starting",
+    "inicio": 53.71,
+    "fim": 54.05
+  },
+  {
+    "palavra": "with",
+    "inicio": 54.05,
+    "fim": 54.27
+  },
+  {
+    "palavra": "Jeronimus",
+    "inicio": 54.27,
+    "fim": 54.67
+  },
+  {
+    "palavra": "himself.",
+    "inicio": 54.67,
+    "fim": 55.35
+  },
+  {
+    "palavra": "Two",
+    "inicio": 55.77,
+    "fim": 55.95
+  },
+  {
+    "palavra": "mutineers",
+    "inicio": 55.95,
+    "fim": 56.35
+  },
+  {
+    "palavra": "were",
+    "inicio": 56.35,
+    "fim": 56.51
+  },
+  {
+    "palavra": "abandoned",
+    "inicio": 56.51,
+    "fim": 56.87
+  },
+  {
+    "palavra": "on",
+    "inicio": 56.87,
+    "fim": 57.11
+  },
+  {
+    "palavra": "the",
+    "inicio": 57.11,
+    "fim": 57.17
+  },
+  {
+    "palavra": "mainland",
+    "inicio": 57.17,
+    "fim": 57.41
+  },
+  {
+    "palavra": "and",
+    "inicio": 57.41,
+    "fim": 57.73
+  },
+  {
+    "palavra": "never",
+    "inicio": 57.73,
+    "fim": 58.33
+  },
+  {
+    "palavra": "seen",
+    "inicio": 58.33,
+    "fim": 58.59
+  },
+  {
+    "palavra": "again.",
+    "inicio": 58.59,
+    "fim": 58.85
+  },
+  {
+    "palavra": "Did",
+    "inicio": 59.61,
+    "fim": 59.75
+  },
+  {
+    "palavra": "they",
+    "inicio": 59.75,
+    "fim": 59.87
+  },
+  {
+    "palavra": "survive,",
+    "inicio": 59.87,
+    "fim": 60.15
+  },
+  {
+    "palavra": "or",
+    "inicio": 60.85,
+    "fim": 61.11
+  },
+  {
+    "palavra": "did",
+    "inicio": 61.11,
+    "fim": 61.75
+  },
+  {
+    "palavra": "the",
+    "inicio": 61.75,
+    "fim": 61.87
+  },
+  {
+    "palavra": "desert",
+    "inicio": 61.87,
+    "fim": 62.15
+  },
+  {
+    "palavra": "swallow",
+    "inicio": 62.15,
+    "fim": 62.51
+  },
+  {
+    "palavra": "them?",
+    "inicio": 62.51,
+    "fim": 62.81
+  }
+]

@@ -1,0 +1,922 @@
+[
+  {
+    "palavra": "Na",
+    "inicio": 0.15,
+    "fim": 0.5
+  },
+  {
+    "palavra": "manhã",
+    "inicio": 0.5,
+    "fim": 0.85
+  },
+  {
+    "palavra": "de",
+    "inicio": 0.85,
+    "fim": 1.01
+  },
+  {
+    "palavra": "trinta",
+    "inicio": 1.01,
+    "fim": 1.469
+  },
+  {
+    "palavra": "de",
+    "inicio": 1.469,
+    "fim": 1.929
+  },
+  {
+    "palavra": "junho,",
+    "inicio": 1.929,
+    "fim": 2.388
+  },
+  {
+    "palavra": "o",
+    "inicio": 2.388,
+    "fim": 2.847
+  },
+  {
+    "palavra": "camponês",
+    "inicio": 2.847,
+    "fim": 3.307
+  },
+  {
+    "palavra": "Semenov",
+    "inicio": 3.307,
+    "fim": 3.766
+  },
+  {
+    "palavra": "sentou",
+    "inicio": 3.766,
+    "fim": 4.226
+  },
+  {
+    "palavra": "para",
+    "inicio": 4.226,
+    "fim": 4.685
+  },
+  {
+    "palavra": "tomar",
+    "inicio": 4.685,
+    "fim": 5.144
+  },
+  {
+    "palavra": "café",
+    "inicio": 5.144,
+    "fim": 5.604
+  },
+  {
+    "palavra": "e",
+    "inicio": 5.604,
+    "fim": 6.063
+  },
+  {
+    "palavra": "sentiu",
+    "inicio": 6.063,
+    "fim": 6.522
+  },
+  {
+    "palavra": "sua",
+    "inicio": 6.522,
+    "fim": 6.982
+  },
+  {
+    "palavra": "camisa",
+    "inicio": 6.982,
+    "fim": 7.441
+  },
+  {
+    "palavra": "queimar",
+    "inicio": 7.441,
+    "fim": 7.9
+  },
+  {
+    "palavra": "no",
+    "inicio": 7.9,
+    "fim": 8.36
+  },
+  {
+    "palavra": "próprio",
+    "inicio": 8.36,
+    "fim": 8.819
+  },
+  {
+    "palavra": "corpo.",
+    "inicio": 8.819,
+    "fim": 9.279
+  },
+  {
+    "palavra": "A",
+    "inicio": 9.279,
+    "fim": 9.738
+  },
+  {
+    "palavra": "sessenta",
+    "inicio": 9.738,
+    "fim": 10.197
+  },
+  {
+    "palavra": "quilômetros",
+    "inicio": 10.197,
+    "fim": 10.657
+  },
+  {
+    "palavra": "dali,",
+    "inicio": 10.657,
+    "fim": 11.116
+  },
+  {
+    "palavra": "uma",
+    "inicio": 11.116,
+    "fim": 11.575
+  },
+  {
+    "palavra": "força",
+    "inicio": 11.575,
+    "fim": 12.035
+  },
+  {
+    "palavra": "mil",
+    "inicio": 12.035,
+    "fim": 12.494
+  },
+  {
+    "palavra": "vezes",
+    "inicio": 12.494,
+    "fim": 12.953
+  },
+  {
+    "palavra": "maior",
+    "inicio": 12.953,
+    "fim": 13.413
+  },
+  {
+    "palavra": "que",
+    "inicio": 13.413,
+    "fim": 13.872
+  },
+  {
+    "palavra": "Hiroshima",
+    "inicio": 13.872,
+    "fim": 14.332
+  },
+  {
+    "palavra": "acabava",
+    "inicio": 14.332,
+    "fim": 14.791
+  },
+  {
+    "palavra": "de",
+    "inicio": 14.791,
+    "fim": 15.25
+  },
+  {
+    "palavra": "explodir",
+    "inicio": 15.25,
+    "fim": 15.71
+  },
+  {
+    "palavra": "na",
+    "inicio": 15.71,
+    "fim": 16.169
+  },
+  {
+    "palavra": "Sibéria.",
+    "inicio": 16.169,
+    "fim": 16.628
+  },
+  {
+    "palavra": "O",
+    "inicio": 16.628,
+    "fim": 17.088
+  },
+  {
+    "palavra": "choque",
+    "inicio": 17.088,
+    "fim": 17.547
+  },
+  {
+    "palavra": "foi",
+    "inicio": 17.547,
+    "fim": 18.007
+  },
+  {
+    "palavra": "tão",
+    "inicio": 18.007,
+    "fim": 18.466
+  },
+  {
+    "palavra": "violento",
+    "inicio": 18.466,
+    "fim": 18.925
+  },
+  {
+    "palavra": "que",
+    "inicio": 18.925,
+    "fim": 19.385
+  },
+  {
+    "palavra": "quebrou",
+    "inicio": 19.385,
+    "fim": 19.844
+  },
+  {
+    "palavra": "janelas",
+    "inicio": 19.844,
+    "fim": 20.303
+  },
+  {
+    "palavra": "a",
+    "inicio": 20.303,
+    "fim": 20.763
+  },
+  {
+    "palavra": "duzentos",
+    "inicio": 20.763,
+    "fim": 21.222
+  },
+  {
+    "palavra": "quilômetros",
+    "inicio": 21.222,
+    "fim": 21.681
+  },
+  {
+    "palavra": "e",
+    "inicio": 21.681,
+    "fim": 22.141
+  },
+  {
+    "palavra": "iluminou",
+    "inicio": 22.141,
+    "fim": 22.6
+  },
+  {
+    "palavra": "a",
+    "inicio": 22.6,
+    "fim": 23.06
+  },
+  {
+    "palavra": "noite",
+    "inicio": 23.06,
+    "fim": 23.519
+  },
+  {
+    "palavra": "em",
+    "inicio": 23.519,
+    "fim": 23.978
+  },
+  {
+    "palavra": "Londres",
+    "inicio": 23.978,
+    "fim": 24.438
+  },
+  {
+    "palavra": "a",
+    "inicio": 24.438,
+    "fim": 24.897
+  },
+  {
+    "palavra": "ponto",
+    "inicio": 24.897,
+    "fim": 25.356
+  },
+  {
+    "palavra": "de",
+    "inicio": 25.356,
+    "fim": 25.816
+  },
+  {
+    "palavra": "ser",
+    "inicio": 25.816,
+    "fim": 26.275
+  },
+  {
+    "palavra": "possível",
+    "inicio": 26.275,
+    "fim": 26.734
+  },
+  {
+    "palavra": "ler",
+    "inicio": 26.734,
+    "fim": 27.194
+  },
+  {
+    "palavra": "o",
+    "inicio": 27.194,
+    "fim": 27.653
+  },
+  {
+    "palavra": "jornal",
+    "inicio": 27.653,
+    "fim": 28.113
+  },
+  {
+    "palavra": "sem",
+    "inicio": 28.113,
+    "fim": 28.572
+  },
+  {
+    "palavra": "luz",
+    "inicio": 28.572,
+    "fim": 29.031
+  },
+  {
+    "palavra": "artificial.",
+    "inicio": 29.031,
+    "fim": 29.491
+  },
+  {
+    "palavra": "Oitenta",
+    "inicio": 29.491,
+    "fim": 29.95
+  },
+  {
+    "palavra": "milhões",
+    "inicio": 29.95,
+    "fim": 30.51
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.51,
+    "fim": 30.83
+  },
+  {
+    "palavra": "árvores",
+    "inicio": 30.83,
+    "fim": 31.21
+  },
+  {
+    "palavra": "foram",
+    "inicio": 31.21,
+    "fim": 31.47
+  },
+  {
+    "palavra": "derrubadas",
+    "inicio": 31.47,
+    "fim": 32.05
+  },
+  {
+    "palavra": "no",
+    "inicio": 32.05,
+    "fim": 32.21
+  },
+  {
+    "palavra": "chão,",
+    "inicio": 32.21,
+    "fim": 32.61
+  },
+  {
+    "palavra": "formando",
+    "inicio": 32.61,
+    "fim": 33.31
+  },
+  {
+    "palavra": "o",
+    "inicio": 33.31,
+    "fim": 33.45
+  },
+  {
+    "palavra": "desenho",
+    "inicio": 33.45,
+    "fim": 33.79
+  },
+  {
+    "palavra": "perfeito",
+    "inicio": 33.79,
+    "fim": 34.35
+  },
+  {
+    "palavra": "de",
+    "inicio": 34.35,
+    "fim": 34.61
+  },
+  {
+    "palavra": "asas",
+    "inicio": 34.61,
+    "fim": 34.93
+  },
+  {
+    "palavra": "de",
+    "inicio": 34.93,
+    "fim": 35.05
+  },
+  {
+    "palavra": "borboleta.",
+    "inicio": 35.05,
+    "fim": 35.67
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 36.43,
+    "fim": 36.65
+  },
+  {
+    "palavra": "o",
+    "inicio": 36.65,
+    "fim": 36.75
+  },
+  {
+    "palavra": "verdadeiro",
+    "inicio": 36.75,
+    "fim": 37.19
+  },
+  {
+    "palavra": "pesadelo",
+    "inicio": 37.19,
+    "fim": 37.71
+  },
+  {
+    "palavra": "científico",
+    "inicio": 37.71,
+    "fim": 38.33
+  },
+  {
+    "palavra": "só",
+    "inicio": 38.33,
+    "fim": 38.49
+  },
+  {
+    "palavra": "começou",
+    "inicio": 38.49,
+    "fim": 38.77
+  },
+  {
+    "palavra": "treze",
+    "inicio": 38.77,
+    "fim": 39.15
+  },
+  {
+    "palavra": "anos",
+    "inicio": 39.15,
+    "fim": 39.43
+  },
+  {
+    "palavra": "depois.",
+    "inicio": 39.43,
+    "fim": 39.69
+  },
+  {
+    "palavra": "Quando",
+    "inicio": 40.69,
+    "fim": 40.91
+  },
+  {
+    "palavra": "o",
+    "inicio": 40.91,
+    "fim": 41.01
+  },
+  {
+    "palavra": "pesquisador",
+    "inicio": 41.01,
+    "fim": 41.53
+  },
+  {
+    "palavra": "Leonid",
+    "inicio": 41.53,
+    "fim": 42.05
+  },
+  {
+    "palavra": "Kulik",
+    "inicio": 42.05,
+    "fim": 42.49
+  },
+  {
+    "palavra": "liderou",
+    "inicio": 42.49,
+    "fim": 43.07
+  },
+  {
+    "palavra": "a",
+    "inicio": 43.07,
+    "fim": 43.15
+  },
+  {
+    "palavra": "primeira",
+    "inicio": 43.15,
+    "fim": 43.53
+  },
+  {
+    "palavra": "expedição,",
+    "inicio": 43.53,
+    "fim": 44.35
+  },
+  {
+    "palavra": "ele",
+    "inicio": 44.67,
+    "fim": 44.83
+  },
+  {
+    "palavra": "deduziu",
+    "inicio": 44.83,
+    "fim": 45.17
+  },
+  {
+    "palavra": "que",
+    "inicio": 45.17,
+    "fim": 45.31
+  },
+  {
+    "palavra": "a",
+    "inicio": 45.31,
+    "fim": 45.39
+  },
+  {
+    "palavra": "explosão",
+    "inicio": 45.39,
+    "fim": 45.73
+  },
+  {
+    "palavra": "foi",
+    "inicio": 45.73,
+    "fim": 45.89
+  },
+  {
+    "palavra": "causada",
+    "inicio": 45.89,
+    "fim": 46.33
+  },
+  {
+    "palavra": "por",
+    "inicio": 46.33,
+    "fim": 46.51
+  },
+  {
+    "palavra": "um",
+    "inicio": 46.51,
+    "fim": 46.61
+  },
+  {
+    "palavra": "gigantesco",
+    "inicio": 46.61,
+    "fim": 47.29
+  },
+  {
+    "palavra": "impacto",
+    "inicio": 47.29,
+    "fim": 47.71
+  },
+  {
+    "palavra": "de",
+    "inicio": 47.71,
+    "fim": 47.91
+  },
+  {
+    "palavra": "meteorito.",
+    "inicio": 47.91,
+    "fim": 48.91
+  },
+  {
+    "palavra": "No",
+    "inicio": 49.21,
+    "fim": 49.39
+  },
+  {
+    "palavra": "entanto,",
+    "inicio": 49.39,
+    "fim": 49.87
+  },
+  {
+    "palavra": "o",
+    "inicio": 49.87,
+    "fim": 50.23
+  },
+  {
+    "palavra": "que",
+    "inicio": 50.23,
+    "fim": 50.37
+  },
+  {
+    "palavra": "ele",
+    "inicio": 50.37,
+    "fim": 50.53
+  },
+  {
+    "palavra": "descobriu",
+    "inicio": 50.53,
+    "fim": 51.05
+  },
+  {
+    "palavra": "desafiou",
+    "inicio": 51.05,
+    "fim": 51.75
+  },
+  {
+    "palavra": "a",
+    "inicio": 51.75,
+    "fim": 51.87
+  },
+  {
+    "palavra": "lógica.",
+    "inicio": 51.87,
+    "fim": 52.25
+  },
+  {
+    "palavra": "Não",
+    "inicio": 53.07,
+    "fim": 53.23
+  },
+  {
+    "palavra": "havia",
+    "inicio": 53.23,
+    "fim": 53.49
+  },
+  {
+    "palavra": "cratera,",
+    "inicio": 53.49,
+    "fim": 54.45
+  },
+  {
+    "palavra": "nenhum",
+    "inicio": 54.45,
+    "fim": 54.73
+  },
+  {
+    "palavra": "pedaço",
+    "inicio": 54.73,
+    "fim": 55.31
+  },
+  {
+    "palavra": "de",
+    "inicio": 55.31,
+    "fim": 55.43
+  },
+  {
+    "palavra": "metal",
+    "inicio": 55.43,
+    "fim": 55.65
+  },
+  {
+    "palavra": "e",
+    "inicio": 55.65,
+    "fim": 56.39
+  },
+  {
+    "palavra": "absolutamente",
+    "inicio": 56.39,
+    "fim": 56.85
+  },
+  {
+    "palavra": "nenhum",
+    "inicio": 56.85,
+    "fim": 57.63
+  },
+  {
+    "palavra": "rastro",
+    "inicio": 57.63,
+    "fim": 58.17
+  },
+  {
+    "palavra": "físico",
+    "inicio": 58.17,
+    "fim": 58.65
+  },
+  {
+    "palavra": "do",
+    "inicio": 58.65,
+    "fim": 58.79
+  },
+  {
+    "palavra": "objeto.",
+    "inicio": 58.79,
+    "fim": 59.25
+  },
+  {
+    "palavra": "No",
+    "inicio": 60.05,
+    "fim": 60.23
+  },
+  {
+    "palavra": "centro",
+    "inicio": 60.23,
+    "fim": 60.55
+  },
+  {
+    "palavra": "exato",
+    "inicio": 60.55,
+    "fim": 61.05
+  },
+  {
+    "palavra": "da",
+    "inicio": 61.05,
+    "fim": 61.21
+  },
+  {
+    "palavra": "explosão,",
+    "inicio": 61.21,
+    "fim": 62.17
+  },
+  {
+    "palavra": "as",
+    "inicio": 62.17,
+    "fim": 62.33
+  },
+  {
+    "palavra": "árvores",
+    "inicio": 62.33,
+    "fim": 62.67
+  },
+  {
+    "palavra": "continuavam",
+    "inicio": 62.67,
+    "fim": 63.27
+  },
+  {
+    "palavra": "em",
+    "inicio": 63.27,
+    "fim": 63.51
+  },
+  {
+    "palavra": "pé,",
+    "inicio": 63.51,
+    "fim": 64.23
+  },
+  {
+    "palavra": "totalmente",
+    "inicio": 64.23,
+    "fim": 64.59
+  },
+  {
+    "palavra": "nuas",
+    "inicio": 64.59,
+    "fim": 65.13
+  },
+  {
+    "palavra": "e",
+    "inicio": 65.13,
+    "fim": 65.31
+  },
+  {
+    "palavra": "mortas.",
+    "inicio": 65.31,
+    "fim": 65.79
+  },
+  {
+    "palavra": "O",
+    "inicio": 66.83,
+    "fim": 66.99
+  },
+  {
+    "palavra": "céu",
+    "inicio": 66.99,
+    "fim": 67.15
+  },
+  {
+    "palavra": "se",
+    "inicio": 67.15,
+    "fim": 67.31
+  },
+  {
+    "palavra": "partiu",
+    "inicio": 67.31,
+    "fim": 67.55
+  },
+  {
+    "palavra": "em",
+    "inicio": 67.55,
+    "fim": 67.73
+  },
+  {
+    "palavra": "dois",
+    "inicio": 67.73,
+    "fim": 67.97
+  },
+  {
+    "palavra": "e",
+    "inicio": 67.97,
+    "fim": 68.23
+  },
+  {
+    "palavra": "pegou",
+    "inicio": 68.23,
+    "fim": 68.43
+  },
+  {
+    "palavra": "fogo,",
+    "inicio": 68.43,
+    "fim": 69.03
+  },
+  {
+    "palavra": "mas",
+    "inicio": 69.03,
+    "fim": 69.61
+  },
+  {
+    "palavra": "até",
+    "inicio": 69.61,
+    "fim": 69.85
+  },
+  {
+    "palavra": "hoje",
+    "inicio": 69.85,
+    "fim": 70.19
+  },
+  {
+    "palavra": "ninguém",
+    "inicio": 70.19,
+    "fim": 70.79
+  },
+  {
+    "palavra": "encontrou",
+    "inicio": 70.79,
+    "fim": 71.43
+  },
+  {
+    "palavra": "um",
+    "inicio": 71.43,
+    "fim": 71.63
+  },
+  {
+    "palavra": "único",
+    "inicio": 71.63,
+    "fim": 71.95
+  },
+  {
+    "palavra": "fragmento",
+    "inicio": 71.95,
+    "fim": 72.67
+  },
+  {
+    "palavra": "real",
+    "inicio": 72.67,
+    "fim": 72.89
+  },
+  {
+    "palavra": "do",
+    "inicio": 72.89,
+    "fim": 73.11
+  },
+  {
+    "palavra": "que",
+    "inicio": 73.11,
+    "fim": 73.23
+  },
+  {
+    "palavra": "caiu.",
+    "inicio": 73.23,
+    "fim": 73.65
+  },
+  {
+    "palavra": "O",
+    "inicio": 74.71,
+    "fim": 74.83
+  },
+  {
+    "palavra": "que",
+    "inicio": 74.83,
+    "fim": 74.93
+  },
+  {
+    "palavra": "você",
+    "inicio": 74.93,
+    "fim": 75.17
+  },
+  {
+    "palavra": "acredita",
+    "inicio": 75.17,
+    "fim": 75.61
+  },
+  {
+    "palavra": "que",
+    "inicio": 75.61,
+    "fim": 75.77
+  },
+  {
+    "palavra": "teria",
+    "inicio": 75.77,
+    "fim": 75.93
+  },
+  {
+    "palavra": "força",
+    "inicio": 75.93,
+    "fim": 76.31
+  },
+  {
+    "palavra": "para",
+    "inicio": 76.31,
+    "fim": 76.57
+  },
+  {
+    "palavra": "destruir",
+    "inicio": 76.57,
+    "fim": 77.07
+  },
+  {
+    "palavra": "tudo",
+    "inicio": 77.07,
+    "fim": 77.49
+  },
+  {
+    "palavra": "e",
+    "inicio": 77.49,
+    "fim": 78.21
+  },
+  {
+    "palavra": "simplesmente",
+    "inicio": 78.21,
+    "fim": 78.71
+  },
+  {
+    "palavra": "sumir?",
+    "inicio": 78.71,
+    "fim": 80.11
+  }
+]
