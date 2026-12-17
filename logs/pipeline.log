@@ -1,54 +1,3 @@
-00:38:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:38:06 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2934→329 tokens, US$0.0000, 48.8s
-00:38:06 [scriptwriter] INFO: Editando para retenção...
-00:38:58 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:38:58 [llm] INFO: gemini/gemini-3.5-flash [critica] 460→269 tokens, US$0.0000, 51.4s
-00:38:58 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 6, 'climax': 7, 'final': 7}
-00:38:58 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-00:39:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:39:43 [llm] INFO: gemini/gemini-3.5-flash [provas] 2755→880 tokens, US$0.0000, 45.3s
-00:39:43 [scriptwriter] INFO: Checagem 1: 10 frases, 4 com problema, 0 para conferir
-00:39:43 [scriptwriter] INFO: Corrigindo:
-- "Thousands of miles away, seismographs in Germany violently shook, while atmospheric waves traveled twice around the entire globe." → sem_base: A fonte menciona que ondas atmosféricas foram detectadas ao redor do mundo, mas não informa que elas viajaram 'duas vezes ao redor do globo'.
-- "Yet because the site was hidden deep inside the remote Siberian taiga, no expedition arrived for nineteen long years." → contradiz: A fonte indica que a primeira expedição científica foi organizada em 1921 (13 anos depois), enquanto o epicentro foi alcançado em 1927 (19 anos depois). Dizer que nenhuma expedição chegou por 19 anos contradiz a expedição de 1921.
-- "Forty miles away in Vanavara, a man felt heat radiating before the blast threw him." → sem_base: A fonte menciona Vanavara (a 60 km do epicentro) e relata que o calor e a onda de choque derrubaram pessoas, mas não descreve a história desse homem específico em Vanavara sentindo o calor antes do impacto.
-- "The shockwave flattened eighty million trees, crushing eight hundred square miles of forest in seconds." → sem_base: A fonte fala em 'vários milhões de árvores' ('several million trees'), não em oitenta milhões ('eighty million').
-00:40:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:40:02 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2865→214 tokens, US$0.0000, 19.6s
-00:40:56 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-00:40:56 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-00:40:58 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-00:40:58 [llm] INFO: gemini/gemini-3-flash-preview no limite, trocando para gemini-3.8-flash
-00:40:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-00:40:59 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-00:41:26 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:41:26 [llm] INFO: gemini/gemini-3.7-flash [provas] 2756→946 tokens, US$0.0000, 26.8s
-00:41:26 [scriptwriter] INFO: Checagem 2: 10 frases, 1 com problema, 0 para conferir
-00:41:26 [scriptwriter] INFO: Corrigindo:
-- "But when explorer Leonid Kulik finally reached the site expecting a massive impact crater, the real mystery began." → sem_base: A fonte relata que Leonid Kulik organizou uma expedição em 1921 e alcançou o epicentro em 1927, mas não afirma que ele esperava encontrar uma cratera de impacto.
-00:41:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-00:41:39 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2651→214 tokens, US$0.0000, 13.0s
-00:41:39 [scriptwriter] INFO: Roteiro salvo: 164 palavras, 1018 caracteres, confiança baixa
-00:41:39 [produzir] INFO: ▶ Produzindo: The 1518 Epidemic That Forced People to Dance to Death
-00:41:48 [broll] INFO: Cena 11 (5.1s): ia        with up to fifteen dancers collapsing dead every single day 
-00:41:54 [broll] INFO: Cena 12 (4.0s): ia        sheer exhaustion. Victims often cried out for help.
-00:42:03 [broll] INFO: Cena 13 (2.6s): ia        Dancers were eventually led to Saint Vitus's shrine,
-00:42:12 [broll] INFO: Cena 14 (4.3s): ia        wearing red shoes sprinkled with holy water to pray for abso
-00:42:20 [broll] INFO: Cena 15 (2.9s): ia        By September, the plague vanished.
-00:42:30 [broll] INFO: Cena 16 (5.0s): ia        Scientists suspect moldy rye bread, while historians argue m
-00:42:40 [broll] INFO: Cena 17 (2.6s): ia        but neither theory fully explains it.
-00:42:49 [broll] INFO: Cena 18 (4.2s): ia        If your body suddenly turned against you, would you blame po
-00:42:59 [broll] INFO: Cena 19 (2.1s): ia        or a curse?
-00:42:59 [video_builder] INFO: Cena 1/19 (imagem, 5.5s)
-00:43:00 [video_builder] INFO: Encoder: x264
-00:43:04 [video_builder] INFO: Cena 2/19 (imagem, 3.9s)
-00:43:09 [video_builder] INFO: Cena 3/19 (imagem, 5.0s)
-00:43:14 [video_builder] INFO: Cena 4/19 (imagem, 3.4s)
-00:43:18 [video_builder] INFO: Cena 5/19 (imagem, 5.5s)
-00:43:23 [video_builder] INFO: Cena 6/19 (imagem, 3.0s)
-00:43:26 [video_builder] INFO: Cena 7/19 (imagem, 5.5s)
-00:43:32 [video_builder] INFO: Cena 8/19 (imagem, 3.5s)
-00:43:35 [video_builder] INFO: Cena 9/19 (imagem, 2.9s)
 00:43:38 [video_builder] INFO: Cena 10/19 (imagem, 5.3s)
 00:43:43 [video_builder] INFO: Cena 11/19 (imagem, 5.1s)
 00:43:48 [video_builder] INFO: Cena 12/19 (imagem, 4.0s)
@@ -3998,3 +3947,54 @@ Traceback (most recent call last):
   File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
     raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+22:21:30 [ciclo] INFO: — ciclo 16/12 22:21 —
+22:21:30 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+22:21:30 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+22:21:30 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
+22:21:30 [ciclo] ERROR: Falha ao publicar en youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+22:21:31 [ciclo] INFO: Token do Instagram (EN) recusado: {"error":{"message":"Unsupported get request. Object with ID '17841465999982694' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph 
+22:21:31 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
