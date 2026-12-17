@@ -45,11 +45,22 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-17",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2026-12-17 13:24:36"
+    "progresso": 1.0,
+    "atualizado": "2026-12-17 18:04:06"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Earth Eastern Hemisphere.jpg — NASA (Public domain)",
+    "JohnStone.jpg — Cmbrenneisen58 (CC BY 4.0)",
+    "Osharovo settlement on the Podkamennaya Tunguska River.jpg — ShavPS (CC BY-SA 3.0)",
+    "Tunguska Ereignis-1.jpg — Leonid Kulik, the expedition to the Tunguska event (Public domain)",
+    "Tunguska and Chelyabinsk meteoroid size.png — Phoenix CZE (CC BY-SA 4.0)",
+    "Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG — Не указан в первоисточнике, неизвестен. (Public domain)"
+  ],
+  "imagens_ia": 13,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261217T081446Z_pt.mp4",
+  "duracao_seg": 80.7
 }
