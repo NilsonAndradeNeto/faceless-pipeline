@@ -4,7 +4,14 @@
     "script": "20261218T062323Z_pt",
     "titulo": "O naufrágio do Batavia e o motim mortal na Austrália",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
   },
   "en": {
     "script": null,
