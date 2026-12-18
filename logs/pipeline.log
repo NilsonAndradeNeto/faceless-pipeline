@@ -1,53 +1,3 @@
-22:39:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-22:39:41 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-22:39:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:39:50 [llm] INFO: gemini/gemini-3-flash-preview [critica] 485→294 tokens, US$0.0000, 9.4s
-22:39:50 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 9, 'ritmo': 9, 'viradas': 9, 'climax': 10, 'final': 9}
-22:39:50 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:39:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-22:39:52 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-22:40:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:40:14 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2779→858 tokens, US$0.0000, 22.0s
-22:40:14 [scriptwriter] INFO: Checagem 1: 13 frases, 2 com problema, 0 para conferir
-22:40:14 [scriptwriter] INFO: Corrigindo:
-- "When researchers finally reached the site in 1927, they expected a massive crater." → sem_base: A fonte confirma que a expedição descobriu o epicentro em 1927, mas não menciona qual era a expectativa dos pesquisadores sobre encontrar uma cratera.
-- "Instead, they found eighty million trees flattened in a haunting, perfect butterfly shape." → contradiz: O roteiro afirma que 80 milhões de árvores foram derrubadas, mas a fonte diz que foram 'vários milhões' (several million).
-22:40:17 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-22:40:17 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-22:41:47 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-22:41:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-22:41:50 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-22:41:53 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-22:41:53 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
-22:41:53 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-22:41:53 [ciclo] ERROR: Erro numa etapa do ciclo (as outras continuam)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
-    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
-    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
-RuntimeError: Todos os provedores de LLM falharam: Error code: 503
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 309, in ciclo
-    etapa()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 306, in <lambda>
-    lambda: definir_videos_do_dia(agora), avisos_telegram, produzir_aprovados, avisos_telegram,
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 135, in definir_videos_do_dia
-    if situacao == "pendente" and not aprovar_automatico(arq, meta):
-                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 110, in aprovar_automatico
-    meta = refazer(meta)
-           ^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 94, in refazer
-    return escrever(ler_json(topico))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 159, in checar_fatos
     roteiro = chat([{"role": "user", "content": PROMPT_CORRECAO.format(
@@ -3998,3 +3948,53 @@ Traceback (most recent call last):
     raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
 18:06:58 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+21:20:59 [ciclo] INFO: — ciclo 17/12 21:20 —
+21:20:59 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+21:20:59 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+21:20:59 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
+21:20:59 [ciclo] ERROR: Falha ao publicar en youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+21:21:01 [ciclo] INFO: Token do Instagram (EN) recusado: {"error":{"message":"Unsupported get request. Object with ID '17841465999982694' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph 
