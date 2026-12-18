@@ -1,24 +1,3 @@
-07:05:22 [broll] INFO: Cena  3 (4.2s): wikimedia todos pousariam juntos. Em mil novecentos e quarenta e cinco
-07:05:33 [broll] INFO: Cena  4 (3.8s): ia        catorze homens decolaram da Flórida em cinco aviões da Marin
-07:05:42 [broll] INFO: Cena  5 (4.8s): ia        Tudo parecia um treino comum, até que as bússolas do comanda
-07:05:44 [broll] INFO: Cena  6 (4.5s): wikimedia Ele achou que estava no Golfo do México, mas voava cego para
-07:05:54 [broll] INFO: Cena  7 (3.2s): ia        A noite caiu e uma tempestade brutal começou.
-07:06:04 [broll] INFO: Cena  8 (3.4s): ia        Em pânico, um cadete gritou no rádio: "Se voarmos para o oes
-07:06:12 [broll] INFO: Cena  9 (5.8s): ia        voltamos pra casa!" Mas a disciplina militar os forçou a seg
-07:06:20 [broll] INFO: Cena 10 (2.3s): ia        Com o combustível no fim, eles teriam que pousar no mar.
-07:06:20 [broll] INFO: Limite de download, aguardando 60s
-07:07:20 [broll] INFO: Limite de download, aguardando 60s
-07:08:20 [broll] INFO: Limite de download, aguardando 60s
-07:09:20 [broll] INFO: Limite de download, aguardando 60s
-07:10:20 [broll] WARNING: Cena 11: erro numa fonte (429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this messag), tentando a próxima
-07:10:28 [broll] INFO: Cena 11 (5.5s): ia        Um hidroavião com treze homens decolou às pressas para salvá
-07:10:37 [broll] INFO: Cena 12 (5.4s): ia        Minutos depois, um navio petroleiro viu uma explosão colossa
-07:10:39 [broll] INFO: Cena 13 (5.2s): wikimedia o resgate explodiu no ar. Buscas gigantescas varreram mais d
-07:10:47 [broll] INFO: Cena 14 (6.2s): ia        quadrados de oceano. Nenhum corpo ou destroço dos seis aviõe
-07:10:57 [broll] INFO: Cena 15 (4.6s): ia        O que você acha que engoliu vinte e sete homens sem deixar u
-07:10:57 [video_builder] INFO: Cena 1/15 (imagem, 6.2s)
-07:11:03 [video_builder] INFO: Cena 2/15 (imagem, 4.9s)
-07:11:07 [video_builder] INFO: Cena 3/15 (imagem, 4.2s)
 07:11:12 [video_builder] INFO: Cena 4/15 (imagem, 3.8s)
 07:11:16 [video_builder] INFO: Cena 5/15 (imagem, 4.8s)
 07:11:20 [video_builder] INFO: Cena 6/15 (imagem, 4.5s)
@@ -3998,3 +3977,24 @@ Traceback (most recent call last):
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
     raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
 agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
+13:07:39 [ciclo] INFO: — ciclo 18/12 13:07 —
+13:07:39 [ciclo] INFO: Aprovado automaticamente: O naufrágio do Batavia e o motim mortal na Austrália
+13:07:39 [ciclo] INFO: Vídeo PT de hoje: O naufrágio do Batavia e o motim mortal na Austrália
+13:07:39 [ciclo] WARNING: Sem vídeo EN hoje
+13:07:39 [produzir] INFO: ▶ Produzindo: O naufrágio do Batavia e o motim mortal na Austrália
+13:07:40 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1122 caracteres, restam só 712) — usando a voz do Gemini
+13:07:59 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 80.0s
+13:08:02 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+13:08:02 [tts] INFO: Legenda alinhada: 113 de 178 palavras batem com o Whisper
+13:08:02 [tts] WARNING: Cortando 1.4s de fala extra no início do áudio do Gemini
+13:08:03 [tts] INFO: Narração pronta (gemini): 78.5s, 178 palavras
+13:08:03 [visual_planner] INFO: 17 imagens reais disponíveis nos artigos-fonte
+13:09:34 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+13:10:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:10:01 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1616→1432 tokens, US$0.0000, 27.5s
+13:10:01 [visual_planner] INFO: 19 cenas (média 4.2s): 6 com imagem real, 13 com IA
+13:10:02 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+13:10:02 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+13:10:02 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+13:10:02 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+13:10:02 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo

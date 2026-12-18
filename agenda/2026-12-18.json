@@ -1,3 +1,14 @@
 {
-  "data": "2026-12-18"
+  "data": "2026-12-18",
+  "pt": {
+    "script": "20261218T062323Z_pt",
+    "titulo": "O naufrágio do Batavia e o motim mortal na Austrália",
+    "aprovacao": "automatica",
+    "posts": {}
+  },
+  "en": {
+    "script": null,
+    "motivo": "nenhum roteiro válido na fila",
+    "posts": {}
+  }
 }

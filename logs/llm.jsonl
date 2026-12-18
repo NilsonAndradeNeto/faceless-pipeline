@@ -549,3 +549,4 @@
 {"ts": "2026-12-18T03:27:11", "provedor": "groq", "modelo": "openai/gpt-oss-120b", "tarefa": "termos_busca", "tokens_entrada": 162, "tokens_saida": 332, "custo_usd": 0.0, "segundos": 0.9}
 {"ts": "2026-12-18T03:28:03", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "roteiro", "tokens_entrada": 2185, "tokens_saida": 393, "custo_usd": 0.0, "segundos": 52.0}
 {"ts": "2026-12-18T03:29:43", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 501, "tokens_saida": 313, "custo_usd": 0.0, "segundos": 9.6}
+{"ts": "2026-12-18T13:10:01", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "visual", "tokens_entrada": 1616, "tokens_saida": 1432, "custo_usd": 0.0, "segundos": 27.5}

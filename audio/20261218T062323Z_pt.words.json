@@ -1,0 +1,892 @@
+[
+  {
+    "palavra": "Cento",
+    "inicio": 0.15,
+    "fim": 0.5
+  },
+  {
+    "palavra": "e",
+    "inicio": 0.5,
+    "fim": 0.85
+  },
+  {
+    "palavra": "vinte",
+    "inicio": 0.85,
+    "fim": 1.2
+  },
+  {
+    "palavra": "e",
+    "inicio": 1.2,
+    "fim": 1.55
+  },
+  {
+    "palavra": "cinco",
+    "inicio": 1.55,
+    "fim": 1.9
+  },
+  {
+    "palavra": "sobreviventes",
+    "inicio": 1.9,
+    "fim": 2.25
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.25,
+    "fim": 2.27
+  },
+  {
+    "palavra": "um",
+    "inicio": 2.27,
+    "fim": 2.271
+  },
+  {
+    "palavra": "naufrágio",
+    "inicio": 2.271,
+    "fim": 2.273
+  },
+  {
+    "palavra": "não",
+    "inicio": 2.273,
+    "fim": 2.274
+  },
+  {
+    "palavra": "morreram",
+    "inicio": 2.274,
+    "fim": 2.275
+  },
+  {
+    "palavra": "no",
+    "inicio": 2.275,
+    "fim": 2.277
+  },
+  {
+    "palavra": "oceano,",
+    "inicio": 2.277,
+    "fim": 2.278
+  },
+  {
+    "palavra": "mas",
+    "inicio": 2.278,
+    "fim": 2.279
+  },
+  {
+    "palavra": "foram",
+    "inicio": 2.279,
+    "fim": 2.281
+  },
+  {
+    "palavra": "assassinados",
+    "inicio": 2.281,
+    "fim": 2.282
+  },
+  {
+    "palavra": "por",
+    "inicio": 2.282,
+    "fim": 2.283
+  },
+  {
+    "palavra": "quem",
+    "inicio": 2.283,
+    "fim": 2.285
+  },
+  {
+    "palavra": "deveria",
+    "inicio": 2.285,
+    "fim": 2.286
+  },
+  {
+    "palavra": "salvá-los.",
+    "inicio": 2.286,
+    "fim": 2.287
+  },
+  {
+    "palavra": "Em",
+    "inicio": 2.287,
+    "fim": 2.289
+  },
+  {
+    "palavra": "junho",
+    "inicio": 2.289,
+    "fim": 2.29
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.29,
+    "fim": 2.55
+  },
+  {
+    "palavra": "1629,",
+    "inicio": 2.55,
+    "fim": 2.551
+  },
+  {
+    "palavra": "o",
+    "inicio": 2.551,
+    "fim": 2.552
+  },
+  {
+    "palavra": "navio",
+    "inicio": 2.552,
+    "fim": 2.553
+  },
+  {
+    "palavra": "Batavia",
+    "inicio": 2.553,
+    "fim": 2.554
+  },
+  {
+    "palavra": "afundou",
+    "inicio": 2.554,
+    "fim": 2.556
+  },
+  {
+    "palavra": "na",
+    "inicio": 2.556,
+    "fim": 2.557
+  },
+  {
+    "palavra": "costa",
+    "inicio": 2.557,
+    "fim": 2.558
+  },
+  {
+    "palavra": "da",
+    "inicio": 2.558,
+    "fim": 2.559
+  },
+  {
+    "palavra": "Austrália.",
+    "inicio": 2.559,
+    "fim": 2.56
+  },
+  {
+    "palavra": "Quarenta",
+    "inicio": 2.56,
+    "fim": 2.561
+  },
+  {
+    "palavra": "pessoas",
+    "inicio": 2.561,
+    "fim": 2.562
+  },
+  {
+    "palavra": "morreram",
+    "inicio": 2.562,
+    "fim": 2.563
+  },
+  {
+    "palavra": "na",
+    "inicio": 2.563,
+    "fim": 2.564
+  },
+  {
+    "palavra": "hora,",
+    "inicio": 2.564,
+    "fim": 2.566
+  },
+  {
+    "palavra": "só",
+    "inicio": 2.566,
+    "fim": 2.567
+  },
+  {
+    "palavra": "que",
+    "inicio": 2.567,
+    "fim": 2.568
+  },
+  {
+    "palavra": "o",
+    "inicio": 2.568,
+    "fim": 2.569
+  },
+  {
+    "palavra": "horror",
+    "inicio": 2.569,
+    "fim": 2.57
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.57,
+    "fim": 3.01
+  },
+  {
+    "palavra": "verdade",
+    "inicio": 3.01,
+    "fim": 4.849
+  },
+  {
+    "palavra": "começou",
+    "inicio": 4.849,
+    "fim": 6.687
+  },
+  {
+    "palavra": "em",
+    "inicio": 6.687,
+    "fim": 8.526
+  },
+  {
+    "palavra": "terra",
+    "inicio": 8.526,
+    "fim": 10.364
+  },
+  {
+    "palavra": "firme.",
+    "inicio": 10.364,
+    "fim": 12.203
+  },
+  {
+    "palavra": "O",
+    "inicio": 12.203,
+    "fim": 14.041
+  },
+  {
+    "palavra": "capitão",
+    "inicio": 14.041,
+    "fim": 15.88
+  },
+  {
+    "palavra": "pegou",
+    "inicio": 15.88,
+    "fim": 17.719
+  },
+  {
+    "palavra": "um",
+    "inicio": 17.719,
+    "fim": 19.557
+  },
+  {
+    "palavra": "pequeno",
+    "inicio": 19.557,
+    "fim": 21.396
+  },
+  {
+    "palavra": "barco",
+    "inicio": 21.396,
+    "fim": 23.234
+  },
+  {
+    "palavra": "de",
+    "inicio": 23.234,
+    "fim": 25.073
+  },
+  {
+    "palavra": "nove",
+    "inicio": 25.073,
+    "fim": 26.911
+  },
+  {
+    "palavra": "metros",
+    "inicio": 26.911,
+    "fim": 28.75
+  },
+  {
+    "palavra": "e",
+    "inicio": 28.75,
+    "fim": 28.87
+  },
+  {
+    "palavra": "navegou",
+    "inicio": 28.87,
+    "fim": 29.25
+  },
+  {
+    "palavra": "três",
+    "inicio": 29.25,
+    "fim": 29.63
+  },
+  {
+    "palavra": "mil",
+    "inicio": 29.63,
+    "fim": 29.89
+  },
+  {
+    "palavra": "quilômetros",
+    "inicio": 29.89,
+    "fim": 30.47
+  },
+  {
+    "palavra": "pelo",
+    "inicio": 30.47,
+    "fim": 30.81
+  },
+  {
+    "palavra": "oceano",
+    "inicio": 30.81,
+    "fim": 31.21
+  },
+  {
+    "palavra": "para",
+    "inicio": 31.21,
+    "fim": 31.37
+  },
+  {
+    "palavra": "buscar",
+    "inicio": 31.37,
+    "fim": 31.63
+  },
+  {
+    "palavra": "socorro.",
+    "inicio": 31.63,
+    "fim": 32.29
+  },
+  {
+    "palavra": "O",
+    "inicio": 32.65,
+    "fim": 32.79
+  },
+  {
+    "palavra": "comando",
+    "inicio": 32.79,
+    "fim": 33.09
+  },
+  {
+    "palavra": "ficou",
+    "inicio": 33.09,
+    "fim": 33.35
+  },
+  {
+    "palavra": "com",
+    "inicio": 33.35,
+    "fim": 33.51
+  },
+  {
+    "palavra": "o",
+    "inicio": 33.51,
+    "fim": 33.61
+  },
+  {
+    "palavra": "oficial",
+    "inicio": 33.61,
+    "fim": 33.91
+  },
+  {
+    "palavra": "Jeronimus",
+    "inicio": 33.91,
+    "fim": 34.65
+  },
+  {
+    "palavra": "Cornelisz,",
+    "inicio": 34.65,
+    "fim": 35.39
+  },
+  {
+    "palavra": "que",
+    "inicio": 35.39,
+    "fim": 35.57
+  },
+  {
+    "palavra": "vinha",
+    "inicio": 35.57,
+    "fim": 35.77
+  },
+  {
+    "palavra": "secretamente",
+    "inicio": 35.77,
+    "fim": 36.61
+  },
+  {
+    "palavra": "planejando",
+    "inicio": 36.61,
+    "fim": 37.25
+  },
+  {
+    "palavra": "um",
+    "inicio": 37.25,
+    "fim": 37.43
+  },
+  {
+    "palavra": "motim.",
+    "inicio": 37.43,
+    "fim": 37.95
+  },
+  {
+    "palavra": "Assim",
+    "inicio": 38.69,
+    "fim": 38.93
+  },
+  {
+    "palavra": "que",
+    "inicio": 38.93,
+    "fim": 39.03
+  },
+  {
+    "palavra": "o",
+    "inicio": 39.03,
+    "fim": 39.15
+  },
+  {
+    "palavra": "barco",
+    "inicio": 39.15,
+    "fim": 39.31
+  },
+  {
+    "palavra": "do",
+    "inicio": 39.31,
+    "fim": 39.43
+  },
+  {
+    "palavra": "capitão",
+    "inicio": 39.43,
+    "fim": 39.75
+  },
+  {
+    "palavra": "sumiu,",
+    "inicio": 39.75,
+    "fim": 40.23
+  },
+  {
+    "palavra": "Jeronimus",
+    "inicio": 40.23,
+    "fim": 40.91
+  },
+  {
+    "palavra": "enviou",
+    "inicio": 40.91,
+    "fim": 41.27
+  },
+  {
+    "palavra": "vinte",
+    "inicio": 41.27,
+    "fim": 41.59
+  },
+  {
+    "palavra": "soldados",
+    "inicio": 41.59,
+    "fim": 42.11
+  },
+  {
+    "palavra": "para",
+    "inicio": 42.11,
+    "fim": 42.29
+  },
+  {
+    "palavra": "uma",
+    "inicio": 42.29,
+    "fim": 42.47
+  },
+  {
+    "palavra": "ilha",
+    "inicio": 42.47,
+    "fim": 42.65
+  },
+  {
+    "palavra": "sem",
+    "inicio": 42.65,
+    "fim": 42.93
+  },
+  {
+    "palavra": "água,",
+    "inicio": 42.93,
+    "fim": 43.47
+  },
+  {
+    "palavra": "esperando",
+    "inicio": 43.31,
+    "fim": 43.75
+  },
+  {
+    "palavra": "a",
+    "inicio": 43.75,
+    "fim": 43.91
+  },
+  {
+    "palavra": "morte",
+    "inicio": 43.91,
+    "fim": 44.11
+  },
+  {
+    "palavra": "deles.",
+    "inicio": 44.11,
+    "fim": 44.45
+  },
+  {
+    "palavra": "Em",
+    "inicio": 45.13,
+    "fim": 45.25
+  },
+  {
+    "palavra": "seguida,",
+    "inicio": 45.25,
+    "fim": 45.63
+  },
+  {
+    "palavra": "ele",
+    "inicio": 45.63,
+    "fim": 46.13
+  },
+  {
+    "palavra": "iniciou",
+    "inicio": 46.13,
+    "fim": 46.47
+  },
+  {
+    "palavra": "uma",
+    "inicio": 46.47,
+    "fim": 46.61
+  },
+  {
+    "palavra": "carnificina.",
+    "inicio": 46.61,
+    "fim": 48.03
+  },
+  {
+    "palavra": "Durante",
+    "inicio": 48.23,
+    "fim": 48.57
+  },
+  {
+    "palavra": "semanas,",
+    "inicio": 48.57,
+    "fim": 49.19
+  },
+  {
+    "palavra": "assassinou",
+    "inicio": 49.19,
+    "fim": 50.07
+  },
+  {
+    "palavra": "cento",
+    "inicio": 50.07,
+    "fim": 50.206
+  },
+  {
+    "palavra": "e",
+    "inicio": 50.206,
+    "fim": 50.342
+  },
+  {
+    "palavra": "vinte",
+    "inicio": 50.342,
+    "fim": 50.478
+  },
+  {
+    "palavra": "e",
+    "inicio": 50.478,
+    "fim": 50.614
+  },
+  {
+    "palavra": "cinco",
+    "inicio": 50.614,
+    "fim": 50.75
+  },
+  {
+    "palavra": "sobreviventes.",
+    "inicio": 50.75,
+    "fim": 52.31
+  },
+  {
+    "palavra": "Homens,",
+    "inicio": 52.69,
+    "fim": 53.23
+  },
+  {
+    "palavra": "mulheres",
+    "inicio": 53.23,
+    "fim": 53.61
+  },
+  {
+    "palavra": "e",
+    "inicio": 53.61,
+    "fim": 54.23
+  },
+  {
+    "palavra": "até",
+    "inicio": 54.23,
+    "fim": 54.35
+  },
+  {
+    "palavra": "bebês",
+    "inicio": 54.35,
+    "fim": 54.81
+  },
+  {
+    "palavra": "foram",
+    "inicio": 54.81,
+    "fim": 55.05
+  },
+  {
+    "palavra": "mortos.",
+    "inicio": 55.05,
+    "fim": 55.63
+  },
+  {
+    "palavra": "Só",
+    "inicio": 56.11,
+    "fim": 56.27
+  },
+  {
+    "palavra": "que",
+    "inicio": 56.27,
+    "fim": 56.41
+  },
+  {
+    "palavra": "os",
+    "inicio": 56.41,
+    "fim": 56.49
+  },
+  {
+    "palavra": "soldados",
+    "inicio": 56.49,
+    "fim": 56.85
+  },
+  {
+    "palavra": "isolados",
+    "inicio": 56.85,
+    "fim": 57.35
+  },
+  {
+    "palavra": "não",
+    "inicio": 57.35,
+    "fim": 57.55
+  },
+  {
+    "palavra": "morreram.",
+    "inicio": 57.55,
+    "fim": 58.13
+  },
+  {
+    "palavra": "Eles",
+    "inicio": 58.29,
+    "fim": 58.49
+  },
+  {
+    "palavra": "acharam",
+    "inicio": 58.49,
+    "fim": 58.87
+  },
+  {
+    "palavra": "água",
+    "inicio": 58.87,
+    "fim": 59.09
+  },
+  {
+    "palavra": "doce",
+    "inicio": 59.09,
+    "fim": 59.53
+  },
+  {
+    "palavra": "e",
+    "inicio": 59.53,
+    "fim": 59.71
+  },
+  {
+    "palavra": "combateram",
+    "inicio": 59.71,
+    "fim": 60.43
+  },
+  {
+    "palavra": "os",
+    "inicio": 60.43,
+    "fim": 60.53
+  },
+  {
+    "palavra": "amotinados.",
+    "inicio": 60.53,
+    "fim": 61.34
+  },
+  {
+    "palavra": "Jeronimus",
+    "inicio": 61.34,
+    "fim": 62.15
+  },
+  {
+    "palavra": "foi",
+    "inicio": 62.15,
+    "fim": 62.41
+  },
+  {
+    "palavra": "julgado",
+    "inicio": 62.41,
+    "fim": 62.89
+  },
+  {
+    "palavra": "e",
+    "inicio": 62.89,
+    "fim": 63.15
+  },
+  {
+    "palavra": "executado.",
+    "inicio": 63.15,
+    "fim": 63.87
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 64.29,
+    "fim": 64.47
+  },
+  {
+    "palavra": "dois",
+    "inicio": 64.47,
+    "fim": 64.63
+  },
+  {
+    "palavra": "rebeldes",
+    "inicio": 64.63,
+    "fim": 65.05
+  },
+  {
+    "palavra": "tiveram",
+    "inicio": 65.05,
+    "fim": 65.41
+  },
+  {
+    "palavra": "um",
+    "inicio": 65.41,
+    "fim": 65.49
+  },
+  {
+    "palavra": "destino",
+    "inicio": 65.49,
+    "fim": 65.79
+  },
+  {
+    "palavra": "diferente:",
+    "inicio": 65.79,
+    "fim": 66.19
+  },
+  {
+    "palavra": "foram",
+    "inicio": 66.79,
+    "fim": 67.01
+  },
+  {
+    "palavra": "abandonados",
+    "inicio": 67.01,
+    "fim": 67.53
+  },
+  {
+    "palavra": "vivos",
+    "inicio": 67.53,
+    "fim": 68.15
+  },
+  {
+    "palavra": "no",
+    "inicio": 68.15,
+    "fim": 68.29
+  },
+  {
+    "palavra": "continente",
+    "inicio": 68.29,
+    "fim": 68.73
+  },
+  {
+    "palavra": "australiano,",
+    "inicio": 68.73,
+    "fim": 69.77
+  },
+  {
+    "palavra": "tornando-se",
+    "inicio": 69.75,
+    "fim": 70.27
+  },
+  {
+    "palavra": "os",
+    "inicio": 70.27,
+    "fim": 70.39
+  },
+  {
+    "palavra": "primeiros",
+    "inicio": 70.39,
+    "fim": 70.87
+  },
+  {
+    "palavra": "europeus",
+    "inicio": 70.87,
+    "fim": 71.41
+  },
+  {
+    "palavra": "a",
+    "inicio": 71.41,
+    "fim": 71.55
+  },
+  {
+    "palavra": "morar",
+    "inicio": 71.55,
+    "fim": 71.83
+  },
+  {
+    "palavra": "lá.",
+    "inicio": 71.83,
+    "fim": 72.01
+  },
+  {
+    "palavra": "Ninguém",
+    "inicio": 72.79,
+    "fim": 73.01
+  },
+  {
+    "palavra": "nunca",
+    "inicio": 73.01,
+    "fim": 73.39
+  },
+  {
+    "palavra": "mais",
+    "inicio": 73.39,
+    "fim": 73.67
+  },
+  {
+    "palavra": "ouviu",
+    "inicio": 73.67,
+    "fim": 73.89
+  },
+  {
+    "palavra": "falar",
+    "inicio": 73.89,
+    "fim": 74.11
+  },
+  {
+    "palavra": "deles.",
+    "inicio": 74.11,
+    "fim": 74.41
+  },
+  {
+    "palavra": "Você",
+    "inicio": 75.21,
+    "fim": 75.43
+  },
+  {
+    "palavra": "acha",
+    "inicio": 75.43,
+    "fim": 75.61
+  },
+  {
+    "palavra": "que",
+    "inicio": 75.61,
+    "fim": 75.75
+  },
+  {
+    "palavra": "eles",
+    "inicio": 75.75,
+    "fim": 75.89
+  },
+  {
+    "palavra": "sobreviveram",
+    "inicio": 75.89,
+    "fim": 76.61
+  },
+  {
+    "palavra": "ou",
+    "inicio": 76.61,
+    "fim": 77.07
+  },
+  {
+    "palavra": "o",
+    "inicio": 77.07,
+    "fim": 77.21
+  },
+  {
+    "palavra": "continente",
+    "inicio": 77.21,
+    "fim": 77.69
+  },
+  {
+    "palavra": "os",
+    "inicio": 77.69,
+    "fim": 77.89
+  },
+  {
+    "palavra": "consumiu?",
+    "inicio": 77.89,
+    "fim": 78.49
+  }
+]
