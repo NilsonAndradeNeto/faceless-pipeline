@@ -6,10 +6,15 @@
     "aprovacao": "automatica",
     "posts": {
       "youtube": {
-        "estado": "vídeo ainda não ficou pronto"
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
       },
       "instagram": {
-        "estado": "vídeo ainda não ficou pronto"
+        "estado": "conta não conectada"
+      },
+      "tiktok": {
+        "estado": "conta não conectada"
       }
     }
   },

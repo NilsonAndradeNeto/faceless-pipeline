@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. Cinematic shot of 17th-century survivors huddled on a desolate sandy beach at twilight, long dark shadows of men holding swords approaching them, dramatic lighting, historical Dutch clothing, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e3806ff3678f5566.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -25,6 +32,13 @@
         "autor": "Pelsaert, F., &amp; Vliet, J."
       },
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A massive 17th-century Dutch galleon crashing against jagged coral reefs in a stormy sea, white foam spraying over the wooden hull, dark dramatic sky, cinematic wide shot, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Batavia_Pl.3_State_Library_of_New_South_Wales_M_DSM_C530.jpg/1280px-Batavia_Pl.3_State_Library_of_New_South_Wales_M_DSM_C530.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/538197da03b715ff.jpg",
+      "credito": "Batavia Pl.3 State Library of New South Wales M DSM C530.jpg — Pelsaert, F., &amp; Vliet, J. (Public domain)"
     }
   },
   {
@@ -42,6 +56,13 @@
         "autor": "Guy de la Bedoyere"
       },
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A flat, barren limestone island surrounded by turquoise ocean water, scattered debris from a shipwreck on the white sand, harsh sunlight, 17th-century survival camp atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Beacon_Island_Abrolhos.jpg/1280px-Beacon_Island_Abrolhos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/70239f9faf1c9480.jpg",
+      "credito": "Beacon Island Abrolhos.jpg — Guy de la Bedoyere (CC BY-SA 4.0)"
     }
   },
   {
@@ -53,6 +74,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. Close-up of a 17th-century Dutch captain's weathered hands firmly gripping a wooden tiller, sea spray flying, detailed VOC naval uniform sleeve, intense ocean background, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/af784f331039fb87.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -64,6 +92,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A tiny 17th-century wooden longboat with a single tattered sail struggling against massive, dark blue ocean swells, isolated under a vast sky, cinematic wide shot, historical maritime realism, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1cf6041f330e8c02.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -75,6 +110,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. Side view of a small nine-meter 17th-century wooden rowboat, realistic wood grain and rope textures, floating on a calm but endless horizon, sense of scale and isolation, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/bf85efbf09c991cd.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -86,6 +128,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A vintage 17th-century nautical chart of the Indian Ocean spread on a wooden table, a navigator's hand using a compass to trace a long route, flickering candlelight, historical atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7c3b39295a4cd627.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -97,6 +146,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A sinister man in 17th-century Dutch merchant attire standing on a beach, back to the camera, watching a group of conspirators whispering in the shadows of a tent, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c058b7ff70efb564.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -108,6 +164,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A group of 17th-century Dutch soldiers being left on a barren, rocky limestone island, a small boat rowing away in the distance, harsh midday sun, clear turquoise water, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/53ba4f447bed8c7b.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -119,6 +182,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A discarded 17th-century rapier sword partially buried in the sand, silhouettes of figures running in the far distance under a dark, moody sky, eerie and tense atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d10fd758c8780d7e.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -136,6 +206,13 @@
         "autor": "Guy de la Bedoyere"
       },
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A haunting view of a deserted 17th-century campsite on a sandy island, tattered canvas tents flapping in the wind, abandoned wooden crates, long shadows at sunset, eerie atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Batavia_victim.jpg/1280px-Batavia_victim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/740a220b8fbc9cac.jpg",
+      "credito": "Batavia victim.jpg — Guy de la Bedoyere (CC BY-SA 4.0)"
     }
   },
   {
@@ -147,6 +224,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A small wooden 17th-century cradle and a woman's lace bonnet lying abandoned on a windswept beach, footprints leading toward the shoreline, soft morning light, melancholy atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/336b10a1c472d409.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -164,6 +248,13 @@
         "autor": "Rupert Gerritsen"
       },
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. Rugged 17th-century soldiers in worn uniforms standing behind a crude stone fortification on a rocky island, holding muskets and looking out at the sea, determined expressions, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Fort_-_West_Wallabi_Island_-_Colour.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6976b57c3fe645c3.jpg",
+      "credito": "The Fort - West Wallabi Island - Colour.JPG — Rupert Gerritsen (CC BY-SA 3.0)"
     }
   },
   {
@@ -175,6 +266,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. 17th-century soldiers frantically digging for water in a rocky crevice, holding rusted metal cups, while other soldiers stand guard with muskets against the horizon, high tension, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e62c5e8657827a36.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -192,6 +290,13 @@
         "autor": "Unknown authorUnknown author"
       },
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A wooden gallows standing alone on a desolate sandy beach under a grey, overcast sky, silhouettes of 17th-century figures in the distance, somber and historical atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d319fb40fcdd2798.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -203,6 +308,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. Two men in tattered 17th-century Dutch clothing standing on a massive red sandstone cliff, looking out at the vast Australian wilderness, a ship's sail disappearing on the horizon, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2d2871e9a9d952d9.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -214,6 +326,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A small campfire flickering on a vast, dark Australian beach at night, two lonely figures sitting by the flames, strange eucalyptus trees silhouetted against a starry sky, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e24ddcf502df6ca5.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -225,6 +344,13 @@
     "visual": {
       "real": null,
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. A rusted 17th-century steel helmet half-buried in the red Australian desert sand, wind blowing dust across the visor, mysterious and lonely atmosphere, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0e82bee42c61d490.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -242,6 +368,13 @@
         "autor": "Guy de la Bedoyere"
       },
       "ia": "Houtman Abrolhos, Australia, 1629, Dutch East India Company era, period-accurate clothing and technology. Close-up of weathered 17th-century silver coins half-buried in the red Australian earth, desert roots growing around them, dramatic lighting, symbol of a lost civilization, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Batavia_treasure.jpg/1280px-Batavia_treasure.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e59442b9187a9876.jpg",
+      "credito": "Batavia treasure.jpg — Guy de la Bedoyere (CC BY-SA 4.0)"
     }
   }
 ]

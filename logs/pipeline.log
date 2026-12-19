@@ -1,77 +1,3 @@
-07:11:41 [video_builder] INFO: Cena 11/15 (imagem, 5.5s)
-07:11:46 [video_builder] INFO: Cena 12/15 (imagem, 5.4s)
-07:11:51 [video_builder] INFO: Cena 13/15 (imagem, 5.2s)
-07:11:56 [video_builder] INFO: Cena 14/15 (imagem, 6.2s)
-07:12:03 [video_builder] INFO: Cena 15/15 (imagem, 4.6s)
-07:12:08 [video_builder] INFO: Música: trilha_06.mp3
-07:13:01 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261117T033430Z_pt.mp4 (70.0s)
-07:13:01 [produzir] INFO: ✅ Pronto: O mistério dos aviões sem relógio no Atlântico
-15:45:22 [ciclo] INFO: — ciclo 18/11 15:45 —
-15:45:22 [ciclo] INFO: Aprovado automaticamente: A bizarra epidemia que fez centenas dançarem em 1518
-15:45:22 [ciclo] INFO: Vídeo PT de hoje: A bizarra epidemia que fez centenas dançarem em 1518
-15:45:22 [ciclo] WARNING: 'The 1908 Explosion That Destroyed 80 Million Trees' tem frase sem base na fonte — reescrevendo (1/2)
-15:45:22 [scriptwriter] INFO: Escrevendo roteiro: The Tunguska event: the explosion that flattened 80 million trees
-15:45:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:45:24 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-15:45:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-15:45:41 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 2934→332 tokens, US$0.0000, 17.2s
-15:45:41 [scriptwriter] INFO: Editando para retenção...
-15:45:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:45:42 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-15:45:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-15:45:49 [llm] INFO: gemini/gemini-3-flash-preview [critica] 479→296 tokens, US$0.0000, 7.2s
-15:45:49 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 7}
-15:45:49 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-15:46:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:46:08 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-15:46:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-15:46:19 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2782→997 tokens, US$0.0000, 10.9s
-15:46:19 [scriptwriter] INFO: Checagem 1: 15 frases, 1 com problema, 0 para conferir
-15:46:19 [scriptwriter] INFO: Corrigindo:
-- "Instead, they found eighty million trees flattened in the shape of giant butterfly wings." → sem_base: A fonte menciona que a explosão derrubou 'vários milhões' (several million) de árvores, mas não cita o número específico de 80 milhões.
-15:46:30 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:46:30 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-15:46:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:46:34 [llm] INFO: gemini/gemini-3-flash-preview no limite, trocando para gemini-3.8-flash
-15:46:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:46:36 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-15:46:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:46:50 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
-15:46:50 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-15:46:50 [ciclo] ERROR: Erro numa etapa do ciclo (as outras continuam)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
-    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
-    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
-RuntimeError: Todos os provedores de LLM falharam: Error code: 503
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 309, in ciclo
-    etapa()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 306, in <lambda>
-    lambda: definir_videos_do_dia(agora), avisos_telegram, produzir_aprovados, avisos_telegram,
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 135, in definir_videos_do_dia
-    if situacao == "pendente" and not aprovar_automatico(arq, meta):
-                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 110, in aprovar_automatico
-    meta = refazer(meta)
-           ^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 94, in refazer
-    return escrever(ler_json(topico))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 159, in checar_fatos
-    roteiro = chat([{"role": "user", "content": PROMPT_CORRECAO.format(
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
-    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
 agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
 15:46:50 [produzir] INFO: ▶ Produzindo: A bizarra epidemia que fez centenas dançarem em 1518
 15:46:51 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1069 caracteres, restam só 771) — usando a voz do Gemini
@@ -3998,3 +3924,77 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 18:00:23 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 18:00:23 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 18:00:23 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+21:13:23 [ciclo] INFO: — ciclo 18/12 21:13 —
+21:13:23 [produzir] INFO: ▶ Produzindo: O naufrágio do Batavia e o motim mortal na Austrália
+21:13:27 [broll] INFO: Cena  1 (2.3s): ia        Cento e vinte e cinco sobreviventes de um naufrágio não morr
+21:13:27 [broll] INFO: Cena  2 (6.2s): wikimedia Em junho de 1629, o navio Batavia afundou na costa da Austrá
+21:13:27 [broll] INFO: Cena  3 (3.7s): wikimedia terra firme.
+21:13:30 [broll] INFO: Cena  4 (5.5s): ia        O capitão pegou
+21:13:34 [broll] INFO: Cena  5 (5.5s): ia        um pequeno barco
+21:13:38 [broll] INFO: Cena  6 (5.5s): ia        de nove metros
+21:13:41 [broll] INFO: Cena  7 (3.9s): ia        e navegou três mil quilômetros pelo oceano para buscar socor
+21:13:46 [broll] INFO: Cena  8 (6.0s): ia        O comando ficou com o oficial Jeronimus Cornelisz, que vinha
+21:13:53 [broll] INFO: Cena  9 (4.6s): ia        Assim que o barco do capitão sumiu, Jeronimus enviou vinte s
+21:13:57 [broll] INFO: Cena 10 (4.9s): ia        esperando a morte deles. Em seguida, ele iniciou uma carnifi
+21:13:57 [broll] INFO: Cena 11 (4.5s): wikimedia Durante semanas, assassinou cento e vinte e cinco sobreviven
+21:13:59 [broll] INFO: Cena 12 (3.4s): ia        Homens, mulheres e até bebês foram mortos.
+21:13:59 [broll] INFO: Cena 13 (2.2s): wikimedia Só que os soldados isolados não morreram.
+21:14:03 [broll] INFO: Cena 14 (3.0s): ia        Eles acharam água doce e combateram os amotinados.
+21:14:03 [broll] INFO: Limite de download, aguardando 10s
+21:14:13 [broll] INFO: Limite de download, aguardando 10s
+21:14:23 [broll] INFO: Limite de download, aguardando 10s
+21:14:33 [broll] INFO: Limite de download, aguardando 10s
+21:14:43 [broll] WARNING: Cena 15: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/4/46/Image-bat-his), tentando a próxima
+21:14:46 [broll] INFO: Cena 15 (3.0s): ia        Jeronimus foi julgado e executado.
+21:14:49 [broll] INFO: Cena 16 (5.5s): ia        Mas dois rebeldes tiveram um destino diferente: foram abando
+21:14:53 [broll] INFO: Cena 17 (3.0s): ia        tornando-se os primeiros europeus a morar lá.
+21:14:56 [broll] INFO: Cena 18 (5.1s): ia        Ninguém nunca mais ouviu falar deles. Você acha que eles sob
+21:14:56 [broll] INFO: Cena 19 (1.2s): wikimedia consumiu?
+21:14:56 [video_builder] INFO: Cena 1/19 (imagem, 2.3s)
+21:14:56 [video_builder] INFO: Encoder: x264
+21:14:59 [video_builder] INFO: Cena 2/19 (imagem, 6.2s)
+21:15:07 [video_builder] INFO: Cena 3/19 (imagem, 3.7s)
+21:15:11 [video_builder] INFO: Cena 4/19 (imagem, 5.5s)
+21:15:16 [video_builder] INFO: Cena 5/19 (imagem, 5.5s)
+21:15:22 [video_builder] INFO: Cena 6/19 (imagem, 5.5s)
+21:15:27 [video_builder] INFO: Cena 7/19 (imagem, 3.9s)
+21:15:31 [video_builder] INFO: Cena 8/19 (imagem, 6.0s)
+21:15:37 [video_builder] INFO: Cena 9/19 (imagem, 4.6s)
+21:15:42 [video_builder] INFO: Cena 10/19 (imagem, 4.9s)
+21:15:47 [video_builder] INFO: Cena 11/19 (imagem, 4.5s)
+21:15:52 [video_builder] INFO: Cena 12/19 (imagem, 3.4s)
+21:15:56 [video_builder] INFO: Cena 13/19 (imagem, 2.2s)
+21:15:58 [video_builder] INFO: Cena 14/19 (imagem, 3.0s)
+21:16:02 [video_builder] INFO: Cena 15/19 (imagem, 3.0s)
+21:16:05 [video_builder] INFO: Cena 16/19 (imagem, 5.5s)
+21:16:11 [video_builder] INFO: Cena 17/19 (imagem, 3.0s)
+21:16:14 [video_builder] INFO: Cena 18/19 (imagem, 5.1s)
+21:16:19 [video_builder] INFO: Cena 19/19 (imagem, 1.2s)
+21:16:22 [video_builder] INFO: Música: trilha_05.mp3
+21:17:24 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261218T062323Z_pt.mp4 (79.1s)
+21:17:24 [produzir] INFO: ✅ Pronto: O naufrágio do Batavia e o motim mortal na Austrália
+21:17:24 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+21:17:24 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+21:17:24 [ciclo] INFO: Conta tiktok (PT) ainda não conectada

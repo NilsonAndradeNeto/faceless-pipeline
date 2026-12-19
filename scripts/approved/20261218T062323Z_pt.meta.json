@@ -47,11 +47,21 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-18",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2026-12-18 18:00:23"
+    "progresso": 1.0,
+    "atualizado": "2026-12-18 21:17:24"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Batavia Pl.3 State Library of New South Wales M DSM C530.jpg — Pelsaert, F., &amp; Vliet, J. (Public domain)",
+    "Batavia treasure.jpg — Guy de la Bedoyere (CC BY-SA 4.0)",
+    "Batavia victim.jpg — Guy de la Bedoyere (CC BY-SA 4.0)",
+    "Beacon Island Abrolhos.jpg — Guy de la Bedoyere (CC BY-SA 4.0)",
+    "The Fort - West Wallabi Island - Colour.JPG — Rupert Gerritsen (CC BY-SA 3.0)"
+  ],
+  "imagens_ia": 14,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261218T062323Z_pt.mp4",
+  "duracao_seg": 79.1
 }
