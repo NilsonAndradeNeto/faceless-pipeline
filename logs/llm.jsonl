@@ -550,3 +550,11 @@
 {"ts": "2026-12-18T03:28:03", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "roteiro", "tokens_entrada": 2185, "tokens_saida": 393, "custo_usd": 0.0, "segundos": 52.0}
 {"ts": "2026-12-18T03:29:43", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 501, "tokens_saida": 313, "custo_usd": 0.0, "segundos": 9.6}
 {"ts": "2026-12-18T13:10:01", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "visual", "tokens_entrada": 1616, "tokens_saida": 1432, "custo_usd": 0.0, "segundos": 27.5}
+{"ts": "2026-12-19T03:00:41", "provedor": "groq", "modelo": "openai/gpt-oss-120b", "tarefa": "termos_busca", "tokens_entrada": 163, "tokens_saida": 125, "custo_usd": 0.0, "segundos": 0.9}
+{"ts": "2026-12-19T03:02:34", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 5502, "tokens_saida": 398, "custo_usd": 0.0, "segundos": 21.1}
+{"ts": "2026-12-19T03:04:36", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 530, "tokens_saida": 332, "custo_usd": 0.0, "segundos": 32.7}
+{"ts": "2026-12-19T03:08:07", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 2185, "tokens_saida": 365, "custo_usd": 0.0, "segundos": 22.8}
+{"ts": "2026-12-19T03:08:28", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 506, "tokens_saida": 317, "custo_usd": 0.0, "segundos": 20.6}
+{"ts": "2026-12-19T03:09:39", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2057, "tokens_saida": 1237, "custo_usd": 0.0, "segundos": 70.9}
+{"ts": "2026-12-19T03:10:31", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "correcao", "tokens_entrada": 2078, "tokens_saida": 275, "custo_usd": 0.0, "segundos": 7.1}
+{"ts": "2026-12-19T03:10:40", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 2067, "tokens_saida": 1043, "custo_usd": 0.0, "segundos": 8.9}
