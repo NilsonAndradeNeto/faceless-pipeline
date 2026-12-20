@@ -1,3 +1,31 @@
 {
-  "data": "2026-12-20"
+  "data": "2026-12-20",
+  "pt": {
+    "script": "20261219T060041Z_pt",
+    "titulo": "O que está enterrado sob Göbekli Tepe?",
+    "aprovacao": "automatica",
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "tiktok": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
+  },
+  "en": {
+    "script": "20261218T062711Z_en",
+    "titulo": "The Ghost Ship that Refused to Sink",
+    "aprovacao": "automatica",
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      }
+    }
+  }
 }

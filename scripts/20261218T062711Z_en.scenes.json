@@ -1,0 +1,296 @@
+[
+  {
+    "n": 1,
+    "texto": "In 1931, a massive blizzard swallowed the horizon,",
+    "inicio": 0.0,
+    "fim": 4.01,
+    "duracao": 4.01,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Severe Arctic blizzard engulfing a vast frozen seascape in 1931, blinding whiteout snowstorm violently whipping across fractured polar pack ice, dramatic overcast gloom, desolate cinematic vertical composition., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0d09e23cbdf66d0c.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "and a thousand-ton steel ship vanished without a trace.",
+    "inicio": 4.01,
+    "fim": 8.95,
+    "duracao": 4.94,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Faint silhouette of a massive 1930s steel cargo ship disappearing into thick swirling whiteout fog and blowing snow over jagged sea ice, eerie Arctic mystery, vertical frame., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/9014d501872ff083.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "Her captain assumed she broke apart and sank. But days later,",
+    "inicio": 8.95,
+    "fim": 12.23,
+    "duracao": 3.28,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. 1930s ship captain in heavy wool pea coat and fur hat standing on pressure ridges of ice, binoculars lowered, staring across crushed sea ice into an empty frozen void., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f5238c46e3d65140.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "a hunter spotted her miles away.",
+    "inicio": 12.23,
+    "fim": 14.95,
+    "duracao": 2.72,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Lone Inuit hunter dressed in traditional caribou fur parka standing on an icy bluff, pointing across the distant Arctic pack ice toward a dark ghostly steamship on the horizon., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/95b92a908f8f4212.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "The SS Baychimo was abandoned in the pack ice near Barrow,",
+    "inicio": 14.95,
+    "fim": 18.19,
+    "duracao": 3.24,
+    "visual": {
+      "real": {
+        "nome": "Baychimo.jpg",
+        "descricao": "Cargoship Baychimo somewhere in Canada.",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Baychimo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Aldus Books London"
+      },
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Vintage steel cargo steamer SS Baychimo trapped fast in jagged Arctic sea ice near Point Barrow, heavy ice crushing its dark rusted hull under an ominous frozen gray twilight sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Baychimo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d308bc715ae8a74a.jpg",
+      "credito": "Baychimo.jpg — Aldus Books London (Public domain)"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "but she never stopped moving. Her crew had built a wooden hut on the freezing ice",
+    "inicio": 18.19,
+    "fim": 23.27,
+    "duracao": 5.08,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Small makeshift wooden survival hut built directly on the frozen ocean ice floe, 1931 Arctic expedition crew in heavy fur coats standing outside beside wooden crates and equipment., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2701d3b4bbc95df1.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "just to survive, only to watch their abandoned ship become a ghost.",
+    "inicio": 23.27,
+    "fim": 28.03,
+    "duracao": 4.76,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Group of stranded 1930s sailors in thick parkas standing near their icy shelter, helplessly watching their dark abandoned steamship slowly drift away across distant moving sea ice floes., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/842914ff7f52c6e0.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "For decades, sailors desperately tried to catch her.",
+    "inicio": 28.03,
+    "fim": 31.55,
+    "duracao": 3.52,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Mid-20th-century Arctic sailors in heavy oiled jackets on a wooden boat attempting to navigate treacherous pack ice, striving to reach an elusive rusted phantom cargo vessel drifting ahead., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/261afcdd751a8a41.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "Botanist Isobel Hutchison even managed to salvage furniture from her drifting deck.",
+    "inicio": 31.55,
+    "fim": 36.99,
+    "duracao": 5.44,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. 1930s female explorer in Arctic expedition gear hauling vintage wooden ship chairs and cabin furniture across snow-covered ice away from a derelict steamship deck, cinematic historic scene., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1902e73889a2f555.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "In 1933, a group of Iñupiat boarded her for shelter,",
+    "inicio": 36.99,
+    "fim": 40.69,
+    "duracao": 3.7,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Group of Iñupiat people wearing traditional thick fur anoraks climbing aboard the snow-caked iron ladder of a massive abandoned steamship surrounded by frozen sea ice in 1933., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/83455d1d94550e83.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "but a sudden storm trapped them in the dark for ten terrifying days.",
+    "inicio": 40.69,
+    "fim": 45.09,
+    "duracao": 4.4,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Dark claustrophobic wooden cabin inside an icebound ship, faint lantern light illuminating anxious figures huddled beneath blankets while frost glazes the portholes during a roaring Arctic gale outside., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6b28771979d6359d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "They were living inside a dead ship that refused to die.",
+    "inicio": 45.09,
+    "fim": 49.71,
+    "duracao": 4.62,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Eerie interior corridor of an abandoned 1930s cargo ship encrusted in thick frost and icicles, a single distant oil lamp casting long shadows along the rusted steel bulkheads., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f460ddca3c2fc152.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "The last sighting was in 1969, thirty-eight years after she vanished.",
+    "inicio": 49.71,
+    "fim": 54.39,
+    "duracao": 4.68,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. A weathered, heavily rusted 1930s cargo ship locked deep inside drifting pack ice in 1969, pale Arctic sun low on the misty horizon, silent and haunting ghost ship., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1d8ac70261a514b9.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Then in 2006, the Alaskan government launched a search to find her,",
+    "inicio": 54.39,
+    "fim": 58.07,
+    "duracao": 3.68,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Modern high-tech oceanographic research vessel sailing through icy Arctic waters in 2006, crew monitoring sonar screens and scanning the cold grey horizon with binoculars for a lost shipwreck., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/44ced60e69a3c172.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "but she’s still missing. Do you think she finally went down,",
+    "inicio": 58.07,
+    "fim": 61.83,
+    "duracao": 3.76,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Dramatic underwater perspective beneath thick Arctic pack ice, darkness swallowing a ghostly vintage ship hull resting on the ocean floor, shafts of pale light piercing deep water., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/909e47d12e7042b7.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "or is she still drifting out there in the fog?",
+    "inicio": 61.83,
+    "fim": 64.78999999999999,
+    "duracao": 2.96,
+    "visual": {
+      "real": null,
+      "ia": "Beaufort Sea, Arctic Alaska and Canada, 1931-1969, period-accurate clothing and technology. Ominous vertical view of a spectral frost-covered ghost ship slowly gliding through dense Arctic ocean fog, ethereal atmosphere, empty decks, endless frozen wasteland., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f0349ffd265777af.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

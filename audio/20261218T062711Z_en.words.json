@@ -1,0 +1,857 @@
+[
+  {
+    "palavra": "In",
+    "inicio": 0.15,
+    "fim": 0.29
+  },
+  {
+    "palavra": "1931,",
+    "inicio": 0.29,
+    "fim": 1.39
+  },
+  {
+    "palavra": "a",
+    "inicio": 1.39,
+    "fim": 1.65
+  },
+  {
+    "palavra": "massive",
+    "inicio": 1.65,
+    "fim": 2.11
+  },
+  {
+    "palavra": "blizzard",
+    "inicio": 2.11,
+    "fim": 2.63
+  },
+  {
+    "palavra": "swallowed",
+    "inicio": 2.63,
+    "fim": 3.25
+  },
+  {
+    "palavra": "the",
+    "inicio": 3.25,
+    "fim": 3.49
+  },
+  {
+    "palavra": "horizon,",
+    "inicio": 3.49,
+    "fim": 4.01
+  },
+  {
+    "palavra": "and",
+    "inicio": 4.01,
+    "fim": 4.55
+  },
+  {
+    "palavra": "a",
+    "inicio": 4.55,
+    "fim": 4.67
+  },
+  {
+    "palavra": "thousand-ton",
+    "inicio": 4.67,
+    "fim": 5.29
+  },
+  {
+    "palavra": "steel",
+    "inicio": 5.29,
+    "fim": 5.65
+  },
+  {
+    "palavra": "ship",
+    "inicio": 5.65,
+    "fim": 6.01
+  },
+  {
+    "palavra": "vanished",
+    "inicio": 6.01,
+    "fim": 6.75
+  },
+  {
+    "palavra": "without",
+    "inicio": 6.75,
+    "fim": 7.25
+  },
+  {
+    "palavra": "a",
+    "inicio": 7.25,
+    "fim": 7.45
+  },
+  {
+    "palavra": "trace.",
+    "inicio": 7.45,
+    "fim": 7.73
+  },
+  {
+    "palavra": "Her",
+    "inicio": 8.95,
+    "fim": 9.09
+  },
+  {
+    "palavra": "captain",
+    "inicio": 9.09,
+    "fim": 9.37
+  },
+  {
+    "palavra": "assumed",
+    "inicio": 9.37,
+    "fim": 9.71
+  },
+  {
+    "palavra": "she",
+    "inicio": 9.71,
+    "fim": 9.93
+  },
+  {
+    "palavra": "broke",
+    "inicio": 9.93,
+    "fim": 10.15
+  },
+  {
+    "palavra": "apart",
+    "inicio": 10.15,
+    "fim": 10.39
+  },
+  {
+    "palavra": "and",
+    "inicio": 10.39,
+    "fim": 10.55
+  },
+  {
+    "palavra": "sank.",
+    "inicio": 10.55,
+    "fim": 10.93
+  },
+  {
+    "palavra": "But",
+    "inicio": 10.93,
+    "fim": 11.61
+  },
+  {
+    "palavra": "days",
+    "inicio": 11.61,
+    "fim": 11.83
+  },
+  {
+    "palavra": "later,",
+    "inicio": 11.83,
+    "fim": 12.23
+  },
+  {
+    "palavra": "a",
+    "inicio": 12.23,
+    "fim": 12.61
+  },
+  {
+    "palavra": "hunter",
+    "inicio": 12.61,
+    "fim": 12.85
+  },
+  {
+    "palavra": "spotted",
+    "inicio": 12.85,
+    "fim": 13.27
+  },
+  {
+    "palavra": "her",
+    "inicio": 13.27,
+    "fim": 13.47
+  },
+  {
+    "palavra": "miles",
+    "inicio": 13.47,
+    "fim": 13.87
+  },
+  {
+    "palavra": "away.",
+    "inicio": 13.87,
+    "fim": 14.23
+  },
+  {
+    "palavra": "The",
+    "inicio": 14.95,
+    "fim": 15.11
+  },
+  {
+    "palavra": "SS",
+    "inicio": 15.11,
+    "fim": 15.47
+  },
+  {
+    "palavra": "Baychimo",
+    "inicio": 15.47,
+    "fim": 15.99
+  },
+  {
+    "palavra": "was",
+    "inicio": 15.99,
+    "fim": 16.37
+  },
+  {
+    "palavra": "abandoned",
+    "inicio": 16.37,
+    "fim": 16.79
+  },
+  {
+    "palavra": "in",
+    "inicio": 16.79,
+    "fim": 16.99
+  },
+  {
+    "palavra": "the",
+    "inicio": 16.99,
+    "fim": 17.09
+  },
+  {
+    "palavra": "pack",
+    "inicio": 17.09,
+    "fim": 17.33
+  },
+  {
+    "palavra": "ice",
+    "inicio": 17.33,
+    "fim": 17.53
+  },
+  {
+    "palavra": "near",
+    "inicio": 17.53,
+    "fim": 17.75
+  },
+  {
+    "palavra": "Barrow,",
+    "inicio": 17.75,
+    "fim": 18.19
+  },
+  {
+    "palavra": "but",
+    "inicio": 18.19,
+    "fim": 18.87
+  },
+  {
+    "palavra": "she",
+    "inicio": 18.87,
+    "fim": 19.03
+  },
+  {
+    "palavra": "never",
+    "inicio": 19.03,
+    "fim": 19.29
+  },
+  {
+    "palavra": "stopped",
+    "inicio": 19.29,
+    "fim": 19.75
+  },
+  {
+    "palavra": "moving.",
+    "inicio": 19.75,
+    "fim": 20.09
+  },
+  {
+    "palavra": "Her",
+    "inicio": 21.09,
+    "fim": 21.23
+  },
+  {
+    "palavra": "crew",
+    "inicio": 21.23,
+    "fim": 21.43
+  },
+  {
+    "palavra": "had",
+    "inicio": 21.43,
+    "fim": 21.61
+  },
+  {
+    "palavra": "built",
+    "inicio": 21.61,
+    "fim": 21.81
+  },
+  {
+    "palavra": "a",
+    "inicio": 21.81,
+    "fim": 21.95
+  },
+  {
+    "palavra": "wooden",
+    "inicio": 21.95,
+    "fim": 22.11
+  },
+  {
+    "palavra": "hut",
+    "inicio": 22.11,
+    "fim": 22.39
+  },
+  {
+    "palavra": "on",
+    "inicio": 22.39,
+    "fim": 22.57
+  },
+  {
+    "palavra": "the",
+    "inicio": 22.57,
+    "fim": 22.69
+  },
+  {
+    "palavra": "freezing",
+    "inicio": 22.69,
+    "fim": 22.95
+  },
+  {
+    "palavra": "ice",
+    "inicio": 22.95,
+    "fim": 23.27
+  },
+  {
+    "palavra": "just",
+    "inicio": 23.27,
+    "fim": 23.53
+  },
+  {
+    "palavra": "to",
+    "inicio": 23.53,
+    "fim": 23.71
+  },
+  {
+    "palavra": "survive,",
+    "inicio": 23.71,
+    "fim": 24.41
+  },
+  {
+    "palavra": "only",
+    "inicio": 24.67,
+    "fim": 24.85
+  },
+  {
+    "palavra": "to",
+    "inicio": 24.85,
+    "fim": 25.05
+  },
+  {
+    "palavra": "watch",
+    "inicio": 25.05,
+    "fim": 25.23
+  },
+  {
+    "palavra": "their",
+    "inicio": 25.23,
+    "fim": 25.41
+  },
+  {
+    "palavra": "abandoned",
+    "inicio": 25.41,
+    "fim": 25.81
+  },
+  {
+    "palavra": "ship",
+    "inicio": 25.81,
+    "fim": 26.11
+  },
+  {
+    "palavra": "become",
+    "inicio": 26.11,
+    "fim": 26.39
+  },
+  {
+    "palavra": "a",
+    "inicio": 26.39,
+    "fim": 26.57
+  },
+  {
+    "palavra": "ghost.",
+    "inicio": 26.57,
+    "fim": 26.95
+  },
+  {
+    "palavra": "For",
+    "inicio": 28.03,
+    "fim": 28.15
+  },
+  {
+    "palavra": "decades,",
+    "inicio": 28.15,
+    "fim": 28.57
+  },
+  {
+    "palavra": "sailors",
+    "inicio": 28.57,
+    "fim": 29.29
+  },
+  {
+    "palavra": "desperately",
+    "inicio": 29.29,
+    "fim": 29.79
+  },
+  {
+    "palavra": "tried",
+    "inicio": 29.79,
+    "fim": 30.13
+  },
+  {
+    "palavra": "to",
+    "inicio": 30.13,
+    "fim": 30.33
+  },
+  {
+    "palavra": "catch",
+    "inicio": 30.33,
+    "fim": 30.57
+  },
+  {
+    "palavra": "her.",
+    "inicio": 30.57,
+    "fim": 31.01
+  },
+  {
+    "palavra": "Botanist",
+    "inicio": 31.55,
+    "fim": 31.99
+  },
+  {
+    "palavra": "Isobel",
+    "inicio": 31.99,
+    "fim": 32.41
+  },
+  {
+    "palavra": "Hutchison",
+    "inicio": 32.41,
+    "fim": 32.89
+  },
+  {
+    "palavra": "even",
+    "inicio": 32.89,
+    "fim": 33.47
+  },
+  {
+    "palavra": "managed",
+    "inicio": 33.47,
+    "fim": 33.79
+  },
+  {
+    "palavra": "to",
+    "inicio": 33.79,
+    "fim": 33.95
+  },
+  {
+    "palavra": "salvage",
+    "inicio": 33.95,
+    "fim": 34.35
+  },
+  {
+    "palavra": "furniture",
+    "inicio": 34.35,
+    "fim": 34.73
+  },
+  {
+    "palavra": "from",
+    "inicio": 34.73,
+    "fim": 35.05
+  },
+  {
+    "palavra": "her",
+    "inicio": 35.05,
+    "fim": 35.17
+  },
+  {
+    "palavra": "drifting",
+    "inicio": 35.17,
+    "fim": 35.41
+  },
+  {
+    "palavra": "deck.",
+    "inicio": 35.41,
+    "fim": 35.87
+  },
+  {
+    "palavra": "In",
+    "inicio": 36.99,
+    "fim": 37.11
+  },
+  {
+    "palavra": "1933,",
+    "inicio": 37.11,
+    "fim": 37.57
+  },
+  {
+    "palavra": "a",
+    "inicio": 37.57,
+    "fim": 38.37
+  },
+  {
+    "palavra": "group",
+    "inicio": 38.37,
+    "fim": 38.55
+  },
+  {
+    "palavra": "of",
+    "inicio": 38.55,
+    "fim": 38.73
+  },
+  {
+    "palavra": "Iñupiat",
+    "inicio": 38.73,
+    "fim": 39.21
+  },
+  {
+    "palavra": "boarded",
+    "inicio": 39.21,
+    "fim": 39.67
+  },
+  {
+    "palavra": "her",
+    "inicio": 39.67,
+    "fim": 39.75
+  },
+  {
+    "palavra": "for",
+    "inicio": 39.75,
+    "fim": 39.89
+  },
+  {
+    "palavra": "shelter,",
+    "inicio": 39.89,
+    "fim": 40.23
+  },
+  {
+    "palavra": "but",
+    "inicio": 40.69,
+    "fim": 40.81
+  },
+  {
+    "palavra": "a",
+    "inicio": 40.81,
+    "fim": 40.93
+  },
+  {
+    "palavra": "sudden",
+    "inicio": 40.93,
+    "fim": 41.13
+  },
+  {
+    "palavra": "storm",
+    "inicio": 41.13,
+    "fim": 41.51
+  },
+  {
+    "palavra": "trapped",
+    "inicio": 41.51,
+    "fim": 41.85
+  },
+  {
+    "palavra": "them",
+    "inicio": 41.85,
+    "fim": 42.05
+  },
+  {
+    "palavra": "in",
+    "inicio": 42.05,
+    "fim": 42.17
+  },
+  {
+    "palavra": "the",
+    "inicio": 42.17,
+    "fim": 42.23
+  },
+  {
+    "palavra": "dark",
+    "inicio": 42.23,
+    "fim": 42.43
+  },
+  {
+    "palavra": "for",
+    "inicio": 42.43,
+    "fim": 42.67
+  },
+  {
+    "palavra": "ten",
+    "inicio": 42.67,
+    "fim": 42.99
+  },
+  {
+    "palavra": "terrifying",
+    "inicio": 42.99,
+    "fim": 43.67
+  },
+  {
+    "palavra": "days.",
+    "inicio": 43.67,
+    "fim": 44.11
+  },
+  {
+    "palavra": "They",
+    "inicio": 45.09,
+    "fim": 45.25
+  },
+  {
+    "palavra": "were",
+    "inicio": 45.25,
+    "fim": 45.45
+  },
+  {
+    "palavra": "living",
+    "inicio": 45.45,
+    "fim": 45.65
+  },
+  {
+    "palavra": "inside",
+    "inicio": 45.65,
+    "fim": 46.07
+  },
+  {
+    "palavra": "a",
+    "inicio": 46.07,
+    "fim": 46.29
+  },
+  {
+    "palavra": "dead",
+    "inicio": 46.29,
+    "fim": 46.47
+  },
+  {
+    "palavra": "ship",
+    "inicio": 46.47,
+    "fim": 46.77
+  },
+  {
+    "palavra": "that",
+    "inicio": 46.77,
+    "fim": 47.29
+  },
+  {
+    "palavra": "refused",
+    "inicio": 47.29,
+    "fim": 47.61
+  },
+  {
+    "palavra": "to",
+    "inicio": 47.61,
+    "fim": 47.97
+  },
+  {
+    "palavra": "die.",
+    "inicio": 47.97,
+    "fim": 48.25
+  },
+  {
+    "palavra": "The",
+    "inicio": 49.71,
+    "fim": 49.73
+  },
+  {
+    "palavra": "last",
+    "inicio": 49.73,
+    "fim": 49.91
+  },
+  {
+    "palavra": "sighting",
+    "inicio": 49.91,
+    "fim": 50.25
+  },
+  {
+    "palavra": "was",
+    "inicio": 50.25,
+    "fim": 50.39
+  },
+  {
+    "palavra": "in",
+    "inicio": 50.39,
+    "fim": 50.47
+  },
+  {
+    "palavra": "1969,",
+    "inicio": 50.47,
+    "fim": 51.61
+  },
+  {
+    "palavra": "thirty-eight",
+    "inicio": 51.61,
+    "fim": 52.19
+  },
+  {
+    "palavra": "years",
+    "inicio": 52.19,
+    "fim": 52.59
+  },
+  {
+    "palavra": "after",
+    "inicio": 52.59,
+    "fim": 52.89
+  },
+  {
+    "palavra": "she",
+    "inicio": 52.89,
+    "fim": 53.07
+  },
+  {
+    "palavra": "vanished.",
+    "inicio": 53.07,
+    "fim": 53.77
+  },
+  {
+    "palavra": "Then",
+    "inicio": 54.39,
+    "fim": 54.55
+  },
+  {
+    "palavra": "in",
+    "inicio": 54.55,
+    "fim": 54.65
+  },
+  {
+    "palavra": "2006,",
+    "inicio": 54.65,
+    "fim": 55.75
+  },
+  {
+    "palavra": "the",
+    "inicio": 55.75,
+    "fim": 55.81
+  },
+  {
+    "palavra": "Alaskan",
+    "inicio": 55.81,
+    "fim": 56.27
+  },
+  {
+    "palavra": "government",
+    "inicio": 56.27,
+    "fim": 56.57
+  },
+  {
+    "palavra": "launched",
+    "inicio": 56.57,
+    "fim": 56.97
+  },
+  {
+    "palavra": "a",
+    "inicio": 56.97,
+    "fim": 57.15
+  },
+  {
+    "palavra": "search",
+    "inicio": 57.15,
+    "fim": 57.33
+  },
+  {
+    "palavra": "to",
+    "inicio": 57.33,
+    "fim": 57.57
+  },
+  {
+    "palavra": "find",
+    "inicio": 57.57,
+    "fim": 57.77
+  },
+  {
+    "palavra": "her,",
+    "inicio": 57.77,
+    "fim": 58.07
+  },
+  {
+    "palavra": "but",
+    "inicio": 58.07,
+    "fim": 58.51
+  },
+  {
+    "palavra": "she’s",
+    "inicio": 58.51,
+    "fim": 58.75
+  },
+  {
+    "palavra": "still",
+    "inicio": 58.75,
+    "fim": 58.87
+  },
+  {
+    "palavra": "missing.",
+    "inicio": 58.87,
+    "fim": 59.27
+  },
+  {
+    "palavra": "Do",
+    "inicio": 60.29,
+    "fim": 60.39
+  },
+  {
+    "palavra": "you",
+    "inicio": 60.39,
+    "fim": 60.49
+  },
+  {
+    "palavra": "think",
+    "inicio": 60.49,
+    "fim": 60.59
+  },
+  {
+    "palavra": "she",
+    "inicio": 60.59,
+    "fim": 60.71
+  },
+  {
+    "palavra": "finally",
+    "inicio": 60.71,
+    "fim": 61.09
+  },
+  {
+    "palavra": "went",
+    "inicio": 61.09,
+    "fim": 61.33
+  },
+  {
+    "palavra": "down,",
+    "inicio": 61.33,
+    "fim": 61.83
+  },
+  {
+    "palavra": "or",
+    "inicio": 61.83,
+    "fim": 62.19
+  },
+  {
+    "palavra": "is",
+    "inicio": 62.19,
+    "fim": 62.49
+  },
+  {
+    "palavra": "she",
+    "inicio": 62.49,
+    "fim": 62.59
+  },
+  {
+    "palavra": "still",
+    "inicio": 62.59,
+    "fim": 62.79
+  },
+  {
+    "palavra": "drifting",
+    "inicio": 62.79,
+    "fim": 63.15
+  },
+  {
+    "palavra": "out",
+    "inicio": 63.15,
+    "fim": 63.41
+  },
+  {
+    "palavra": "there",
+    "inicio": 63.41,
+    "fim": 63.59
+  },
+  {
+    "palavra": "in",
+    "inicio": 63.59,
+    "fim": 63.73
+  },
+  {
+    "palavra": "the",
+    "inicio": 63.73,
+    "fim": 63.79
+  },
+  {
+    "palavra": "fog?",
+    "inicio": 63.79,
+    "fim": 64.19
+  }
+]

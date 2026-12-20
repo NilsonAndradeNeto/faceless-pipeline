@@ -1,0 +1,53 @@
+{
+  "id": "20261219T060041Z_pt",
+  "lang": "pt",
+  "tema": "Göbekli Tepe, o templo mais antigo do mundo",
+  "titulo": "O que está enterrado sob Göbekli Tepe?",
+  "hook": "Imagine descobrir que tudo o que você aprendeu sobre a história da humanidade está errado.",
+  "descricao": "Erguido milênios antes da agricultura, Göbekli Tepe desafia tudo o que sabemos sobre a evolução humana. O que você acha que ainda está escondido sob aquela colina?",
+  "hashtags": [
+    "gobeklitepe",
+    "arqueologia",
+    "historiaantiga",
+    "misteriosreais",
+    "curiosidadeshistoricas",
+    "neolitico"
+  ],
+  "palavras": 187,
+  "caracteres": 1168,
+  "notas_editor_antes": {
+    "gancho": 6,
+    "ritmo": 7,
+    "viradas": 8,
+    "climax": 7,
+    "final": 7
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [],
+    "confianca": "alta"
+  },
+  "versoes": {
+    "rascunho": "Onze mil anos atrás, caçadores ergueram santuários colossais na rocha. E o que a poeira escondia desafia toda a história da humanidade. O arqueólogo Klaus Schmidt subiu uma colina árida na Turquia em 1994. Lá no alto, encontrou pilares em forma de T, cobertos por feras esculpidas. Não existiam ferramentas de metal, cerâmica ou plantações organizadas. Aquelas pessoas apenas caçavam gazelas e queimavam lenha de amendoeiras no frio. Mesmo assim, cortaram blocos de calcário usando apenas pedras de sílex. Abriram canais no chão rochoso. Criaram cisternas para cento e cinquenta metros cúbicos de água. Sempre nos disseram que o homem primeiro plantou para depois construir. Só que Göbekli Tepe provou exatamente o contrário. O desejo pelo sagrado veio antes da própria agricultura. Mas o que as pesquisas revelaram depois é ainda mais perturbador. Noventa por cento de todo o sítio continua intocado sob a terra. Pelo menos vinte recintos circulares ainda dormem no escuro. O complexo mais antigo do planeta mal começou a ser revelado. Se simples caçadores ergueram tudo isso, o que nós realmente somos?",
+    "editado": "Imagine descobrir que tudo o que você aprendeu sobre a história da humanidade está errado. Em 1994, no topo de uma colina árida na Turquia, o arqueólogo Klaus Schmidt encontrou o impossível: pilares colossais de pedra erguidos há onze mil anos. O choque? Quem construiu isso não tinha ferramentas de metal, cerâmica ou sequer plantações organizadas. Eram simples caçadores de gazelas que usavam apenas pedras de sílex para cortar blocos gigantes de calcário. Eles abriram canais na rocha e criaram cisternas para cento e cinquenta metros cúbicos de água, desafiando qualquer lógica da época. Sempre nos ensinaram que o homem primeiro plantou para depois construir cidades. Göbekli Tepe provou exatamente o contrário: o desejo pelo sagrado veio antes da própria agricultura. Mas o que as pesquisas revelaram depois é ainda mais perturbador. Noventa por cento de todo o sítio continua intocado sob a terra. Pelo menos vinte recintos circulares ainda dormem no escuro absoluto. O complexo mais antigo do planeta mal começou a ser revelado. Se simples caçadores ergueram o impossível, o que realmente somos? Você acredita na história oficial?"
+  },
+  "fontes": [
+    {
+      "titulo": "Göbekli Tepe",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    },
+    {
+      "titulo": "Göbekli Tepe",
+      "url": "https://pt.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-20",
+  "producao": {
+    "etapa": "erro",
+    "erro": "narração: 'content'",
+    "detalhe": "",
+    "progresso": 0.0,
+    "atualizado": "2026-12-20 20:29:42"
+  }
+}

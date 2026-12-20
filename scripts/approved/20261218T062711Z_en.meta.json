@@ -37,5 +37,21 @@
       "titulo": "SS Baychimo",
       "url": "https://en.wikipedia.org/wiki/SS_Baychimo"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-20",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-20 20:29:15"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Baychimo.jpg — Aldus Books London (Public domain)"
+  ],
+  "imagens_ia": 15,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261218T062711Z_en.mp4",
+  "duracao_seg": 64.8
 }
