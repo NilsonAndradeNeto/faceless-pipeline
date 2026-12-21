@@ -1,0 +1,937 @@
+[
+  {
+    "palavra": "Imagine",
+    "inicio": 0.15,
+    "fim": 0.49
+  },
+  {
+    "palavra": "descobrir",
+    "inicio": 0.49,
+    "fim": 1.21
+  },
+  {
+    "palavra": "que",
+    "inicio": 1.21,
+    "fim": 1.71
+  },
+  {
+    "palavra": "tudo",
+    "inicio": 1.71,
+    "fim": 2.17
+  },
+  {
+    "palavra": "o",
+    "inicio": 2.17,
+    "fim": 2.31
+  },
+  {
+    "palavra": "que",
+    "inicio": 2.31,
+    "fim": 2.39
+  },
+  {
+    "palavra": "você",
+    "inicio": 2.39,
+    "fim": 2.67
+  },
+  {
+    "palavra": "aprendeu",
+    "inicio": 2.67,
+    "fim": 3.23
+  },
+  {
+    "palavra": "sobre",
+    "inicio": 3.23,
+    "fim": 3.51
+  },
+  {
+    "palavra": "a",
+    "inicio": 3.51,
+    "fim": 3.65
+  },
+  {
+    "palavra": "história",
+    "inicio": 3.65,
+    "fim": 3.99
+  },
+  {
+    "palavra": "da",
+    "inicio": 3.99,
+    "fim": 4.29
+  },
+  {
+    "palavra": "humanidade",
+    "inicio": 4.29,
+    "fim": 4.89
+  },
+  {
+    "palavra": "está",
+    "inicio": 4.89,
+    "fim": 5.41
+  },
+  {
+    "palavra": "errado.",
+    "inicio": 5.41,
+    "fim": 5.77
+  },
+  {
+    "palavra": "Em",
+    "inicio": 7.23,
+    "fim": 7.37
+  },
+  {
+    "palavra": "1994,",
+    "inicio": 7.37,
+    "fim": 9.13
+  },
+  {
+    "palavra": "no",
+    "inicio": 9.13,
+    "fim": 9.25
+  },
+  {
+    "palavra": "topo",
+    "inicio": 9.25,
+    "fim": 9.61
+  },
+  {
+    "palavra": "de",
+    "inicio": 9.61,
+    "fim": 9.73
+  },
+  {
+    "palavra": "uma",
+    "inicio": 9.73,
+    "fim": 9.85
+  },
+  {
+    "palavra": "colina",
+    "inicio": 9.85,
+    "fim": 10.33
+  },
+  {
+    "palavra": "árida",
+    "inicio": 10.33,
+    "fim": 10.79
+  },
+  {
+    "palavra": "na",
+    "inicio": 10.79,
+    "fim": 10.99
+  },
+  {
+    "palavra": "Turquia,",
+    "inicio": 10.99,
+    "fim": 11.89
+  },
+  {
+    "palavra": "o",
+    "inicio": 11.89,
+    "fim": 12.33
+  },
+  {
+    "palavra": "arqueólogo",
+    "inicio": 12.33,
+    "fim": 12.85
+  },
+  {
+    "palavra": "Klaus",
+    "inicio": 12.85,
+    "fim": 13.31
+  },
+  {
+    "palavra": "Schmidt",
+    "inicio": 13.31,
+    "fim": 13.61
+  },
+  {
+    "palavra": "encontrou",
+    "inicio": 13.61,
+    "fim": 14.35
+  },
+  {
+    "palavra": "o",
+    "inicio": 14.35,
+    "fim": 14.49
+  },
+  {
+    "palavra": "impossível:",
+    "inicio": 14.49,
+    "fim": 15.25
+  },
+  {
+    "palavra": "pilares",
+    "inicio": 16.11,
+    "fim": 16.61
+  },
+  {
+    "palavra": "colossais",
+    "inicio": 16.61,
+    "fim": 17.25
+  },
+  {
+    "palavra": "de",
+    "inicio": 17.25,
+    "fim": 17.43
+  },
+  {
+    "palavra": "pedra",
+    "inicio": 17.43,
+    "fim": 17.87
+  },
+  {
+    "palavra": "erguidos",
+    "inicio": 17.87,
+    "fim": 18.51
+  },
+  {
+    "palavra": "há",
+    "inicio": 18.51,
+    "fim": 18.69
+  },
+  {
+    "palavra": "onze",
+    "inicio": 18.69,
+    "fim": 19.15
+  },
+  {
+    "palavra": "mil",
+    "inicio": 19.15,
+    "fim": 19.43
+  },
+  {
+    "palavra": "anos.",
+    "inicio": 19.43,
+    "fim": 19.83
+  },
+  {
+    "palavra": "O",
+    "inicio": 20.73,
+    "fim": 20.93
+  },
+  {
+    "palavra": "choque?",
+    "inicio": 20.93,
+    "fim": 21.31
+  },
+  {
+    "palavra": "Quem",
+    "inicio": 22.05,
+    "fim": 22.15
+  },
+  {
+    "palavra": "construiu",
+    "inicio": 22.15,
+    "fim": 22.73
+  },
+  {
+    "palavra": "isso",
+    "inicio": 22.73,
+    "fim": 23.01
+  },
+  {
+    "palavra": "não",
+    "inicio": 23.01,
+    "fim": 23.43
+  },
+  {
+    "palavra": "tinha",
+    "inicio": 23.43,
+    "fim": 23.75
+  },
+  {
+    "palavra": "ferramentas",
+    "inicio": 23.75,
+    "fim": 24.27
+  },
+  {
+    "palavra": "de",
+    "inicio": 24.27,
+    "fim": 24.37
+  },
+  {
+    "palavra": "metal,",
+    "inicio": 24.37,
+    "fim": 25.15
+  },
+  {
+    "palavra": "cerâmica",
+    "inicio": 25.15,
+    "fim": 25.71
+  },
+  {
+    "palavra": "ou",
+    "inicio": 25.71,
+    "fim": 26.03
+  },
+  {
+    "palavra": "sequer",
+    "inicio": 26.03,
+    "fim": 26.33
+  },
+  {
+    "palavra": "plantações",
+    "inicio": 26.33,
+    "fim": 26.95
+  },
+  {
+    "palavra": "organizadas.",
+    "inicio": 26.95,
+    "fim": 28.27
+  },
+  {
+    "palavra": "Eram",
+    "inicio": 28.59,
+    "fim": 28.77
+  },
+  {
+    "palavra": "simples",
+    "inicio": 28.77,
+    "fim": 29.15
+  },
+  {
+    "palavra": "caçadores",
+    "inicio": 29.15,
+    "fim": 29.75
+  },
+  {
+    "palavra": "de",
+    "inicio": 29.75,
+    "fim": 29.99
+  },
+  {
+    "palavra": "gazelas",
+    "inicio": 29.99,
+    "fim": 30.51
+  },
+  {
+    "palavra": "que",
+    "inicio": 30.51,
+    "fim": 30.97
+  },
+  {
+    "palavra": "usavam",
+    "inicio": 30.97,
+    "fim": 31.33
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 31.33,
+    "fim": 31.71
+  },
+  {
+    "palavra": "pedras",
+    "inicio": 31.71,
+    "fim": 32.25
+  },
+  {
+    "palavra": "de",
+    "inicio": 32.25,
+    "fim": 32.41
+  },
+  {
+    "palavra": "sílex",
+    "inicio": 32.41,
+    "fim": 32.83
+  },
+  {
+    "palavra": "para",
+    "inicio": 32.83,
+    "fim": 33.25
+  },
+  {
+    "palavra": "cortar",
+    "inicio": 33.25,
+    "fim": 33.49
+  },
+  {
+    "palavra": "blocos",
+    "inicio": 33.49,
+    "fim": 33.99
+  },
+  {
+    "palavra": "gigantes",
+    "inicio": 33.99,
+    "fim": 34.65
+  },
+  {
+    "palavra": "de",
+    "inicio": 34.65,
+    "fim": 34.83
+  },
+  {
+    "palavra": "calcário.",
+    "inicio": 34.83,
+    "fim": 35.45
+  },
+  {
+    "palavra": "Eles",
+    "inicio": 36.59,
+    "fim": 36.77
+  },
+  {
+    "palavra": "abriram",
+    "inicio": 36.77,
+    "fim": 37.21
+  },
+  {
+    "palavra": "canais",
+    "inicio": 37.21,
+    "fim": 37.59
+  },
+  {
+    "palavra": "na",
+    "inicio": 37.59,
+    "fim": 37.73
+  },
+  {
+    "palavra": "rocha",
+    "inicio": 37.73,
+    "fim": 38.13
+  },
+  {
+    "palavra": "e",
+    "inicio": 38.13,
+    "fim": 38.33
+  },
+  {
+    "palavra": "criaram",
+    "inicio": 38.33,
+    "fim": 38.67
+  },
+  {
+    "palavra": "cisternas",
+    "inicio": 38.67,
+    "fim": 39.31
+  },
+  {
+    "palavra": "para",
+    "inicio": 39.31,
+    "fim": 39.59
+  },
+  {
+    "palavra": "cento",
+    "inicio": 39.59,
+    "fim": 39.777
+  },
+  {
+    "palavra": "e",
+    "inicio": 39.777,
+    "fim": 39.963
+  },
+  {
+    "palavra": "cinquenta",
+    "inicio": 39.963,
+    "fim": 40.15
+  },
+  {
+    "palavra": "metros",
+    "inicio": 40.15,
+    "fim": 41.03
+  },
+  {
+    "palavra": "cúbicos",
+    "inicio": 41.03,
+    "fim": 41.69
+  },
+  {
+    "palavra": "de",
+    "inicio": 41.69,
+    "fim": 41.93
+  },
+  {
+    "palavra": "água,",
+    "inicio": 41.93,
+    "fim": 42.69
+  },
+  {
+    "palavra": "desafiando",
+    "inicio": 42.69,
+    "fim": 43.17
+  },
+  {
+    "palavra": "qualquer",
+    "inicio": 43.17,
+    "fim": 43.45
+  },
+  {
+    "palavra": "lógica",
+    "inicio": 43.45,
+    "fim": 43.99
+  },
+  {
+    "palavra": "da",
+    "inicio": 43.99,
+    "fim": 44.11
+  },
+  {
+    "palavra": "época.",
+    "inicio": 44.11,
+    "fim": 44.35
+  },
+  {
+    "palavra": "Sempre",
+    "inicio": 45.59,
+    "fim": 45.83
+  },
+  {
+    "palavra": "nos",
+    "inicio": 45.83,
+    "fim": 45.99
+  },
+  {
+    "palavra": "ensinaram",
+    "inicio": 45.99,
+    "fim": 46.57
+  },
+  {
+    "palavra": "que",
+    "inicio": 46.57,
+    "fim": 46.81
+  },
+  {
+    "palavra": "o",
+    "inicio": 46.81,
+    "fim": 47.23
+  },
+  {
+    "palavra": "homem",
+    "inicio": 47.23,
+    "fim": 47.41
+  },
+  {
+    "palavra": "primeiro",
+    "inicio": 47.41,
+    "fim": 47.71
+  },
+  {
+    "palavra": "plantou",
+    "inicio": 47.71,
+    "fim": 48.19
+  },
+  {
+    "palavra": "para",
+    "inicio": 48.19,
+    "fim": 48.37
+  },
+  {
+    "palavra": "depois",
+    "inicio": 48.37,
+    "fim": 48.63
+  },
+  {
+    "palavra": "construir",
+    "inicio": 48.63,
+    "fim": 49.11
+  },
+  {
+    "palavra": "cidades.",
+    "inicio": 49.11,
+    "fim": 49.61
+  },
+  {
+    "palavra": "Novas",
+    "inicio": 50.69,
+    "fim": 50.95
+  },
+  {
+    "palavra": "descobertas",
+    "inicio": 50.95,
+    "fim": 51.53
+  },
+  {
+    "palavra": "sugerem",
+    "inicio": 51.53,
+    "fim": 51.97
+  },
+  {
+    "palavra": "que",
+    "inicio": 51.97,
+    "fim": 52.19
+  },
+  {
+    "palavra": "o",
+    "inicio": 52.19,
+    "fim": 52.29
+  },
+  {
+    "palavra": "local",
+    "inicio": 52.29,
+    "fim": 52.51
+  },
+  {
+    "palavra": "era",
+    "inicio": 52.51,
+    "fim": 52.73
+  },
+  {
+    "palavra": "um",
+    "inicio": 52.73,
+    "fim": 52.85
+  },
+  {
+    "palavra": "povoado",
+    "inicio": 52.85,
+    "fim": 53.39
+  },
+  {
+    "palavra": "com",
+    "inicio": 53.39,
+    "fim": 53.61
+  },
+  {
+    "palavra": "processamento",
+    "inicio": 53.61,
+    "fim": 54.23
+  },
+  {
+    "palavra": "de",
+    "inicio": 54.23,
+    "fim": 54.39
+  },
+  {
+    "palavra": "cereais,",
+    "inicio": 54.39,
+    "fim": 54.81
+  },
+  {
+    "palavra": "desafiando",
+    "inicio": 55.25,
+    "fim": 55.79
+  },
+  {
+    "palavra": "a",
+    "inicio": 55.79,
+    "fim": 55.93
+  },
+  {
+    "palavra": "ideia",
+    "inicio": 55.93,
+    "fim": 56.15
+  },
+  {
+    "palavra": "de",
+    "inicio": 56.15,
+    "fim": 56.43
+  },
+  {
+    "palavra": "que",
+    "inicio": 56.43,
+    "fim": 56.53
+  },
+  {
+    "palavra": "era",
+    "inicio": 56.53,
+    "fim": 56.75
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 56.75,
+    "fim": 57.25
+  },
+  {
+    "palavra": "um",
+    "inicio": 57.25,
+    "fim": 57.49
+  },
+  {
+    "palavra": "templo.",
+    "inicio": 57.49,
+    "fim": 57.97
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 58.07,
+    "fim": 58.79
+  },
+  {
+    "palavra": "o",
+    "inicio": 58.79,
+    "fim": 58.89
+  },
+  {
+    "palavra": "que",
+    "inicio": 58.89,
+    "fim": 58.93
+  },
+  {
+    "palavra": "as",
+    "inicio": 58.93,
+    "fim": 59.01
+  },
+  {
+    "palavra": "pesquisas",
+    "inicio": 59.01,
+    "fim": 59.41
+  },
+  {
+    "palavra": "revelaram",
+    "inicio": 59.41,
+    "fim": 59.89
+  },
+  {
+    "palavra": "depois",
+    "inicio": 59.89,
+    "fim": 60.29
+  },
+  {
+    "palavra": "é",
+    "inicio": 60.29,
+    "fim": 60.61
+  },
+  {
+    "palavra": "ainda",
+    "inicio": 60.61,
+    "fim": 60.85
+  },
+  {
+    "palavra": "mais",
+    "inicio": 60.85,
+    "fim": 61.27
+  },
+  {
+    "palavra": "perturbador.",
+    "inicio": 61.27,
+    "fim": 61.93
+  },
+  {
+    "palavra": "Noventa",
+    "inicio": 61.93,
+    "fim": 62.51
+  },
+  {
+    "palavra": "por",
+    "inicio": 62.51,
+    "fim": 63.09
+  },
+  {
+    "palavra": "cento",
+    "inicio": 63.09,
+    "fim": 63.67
+  },
+  {
+    "palavra": "de",
+    "inicio": 63.67,
+    "fim": 63.95
+  },
+  {
+    "palavra": "todo",
+    "inicio": 63.95,
+    "fim": 64.37
+  },
+  {
+    "palavra": "o",
+    "inicio": 64.37,
+    "fim": 64.55
+  },
+  {
+    "palavra": "sítio",
+    "inicio": 64.55,
+    "fim": 64.85
+  },
+  {
+    "palavra": "continua",
+    "inicio": 64.85,
+    "fim": 65.37
+  },
+  {
+    "palavra": "intocado",
+    "inicio": 65.37,
+    "fim": 66.11
+  },
+  {
+    "palavra": "sob",
+    "inicio": 66.11,
+    "fim": 66.53
+  },
+  {
+    "palavra": "a",
+    "inicio": 66.53,
+    "fim": 66.69
+  },
+  {
+    "palavra": "terra.",
+    "inicio": 66.69,
+    "fim": 66.95
+  },
+  {
+    "palavra": "Pelo",
+    "inicio": 67.85,
+    "fim": 68.05
+  },
+  {
+    "palavra": "menos",
+    "inicio": 68.05,
+    "fim": 68.23
+  },
+  {
+    "palavra": "vinte",
+    "inicio": 68.23,
+    "fim": 68.59
+  },
+  {
+    "palavra": "recintos",
+    "inicio": 68.59,
+    "fim": 69.15
+  },
+  {
+    "palavra": "circulares",
+    "inicio": 69.15,
+    "fim": 69.67
+  },
+  {
+    "palavra": "ainda",
+    "inicio": 69.67,
+    "fim": 69.97
+  },
+  {
+    "palavra": "dormem",
+    "inicio": 69.97,
+    "fim": 70.49
+  },
+  {
+    "palavra": "no",
+    "inicio": 70.49,
+    "fim": 70.65
+  },
+  {
+    "palavra": "escuro",
+    "inicio": 70.65,
+    "fim": 70.95
+  },
+  {
+    "palavra": "absoluto.",
+    "inicio": 70.95,
+    "fim": 71.55
+  },
+  {
+    "palavra": "O",
+    "inicio": 72.61,
+    "fim": 72.79
+  },
+  {
+    "palavra": "complexo",
+    "inicio": 72.79,
+    "fim": 73.19
+  },
+  {
+    "palavra": "mais",
+    "inicio": 73.19,
+    "fim": 73.35
+  },
+  {
+    "palavra": "antigo",
+    "inicio": 73.35,
+    "fim": 73.79
+  },
+  {
+    "palavra": "do",
+    "inicio": 73.79,
+    "fim": 73.91
+  },
+  {
+    "palavra": "planeta",
+    "inicio": 73.91,
+    "fim": 74.23
+  },
+  {
+    "palavra": "mal",
+    "inicio": 74.23,
+    "fim": 74.61
+  },
+  {
+    "palavra": "começou",
+    "inicio": 74.61,
+    "fim": 75.01
+  },
+  {
+    "palavra": "a",
+    "inicio": 75.01,
+    "fim": 75.17
+  },
+  {
+    "palavra": "ser",
+    "inicio": 75.17,
+    "fim": 75.29
+  },
+  {
+    "palavra": "revelado.",
+    "inicio": 75.29,
+    "fim": 75.71
+  },
+  {
+    "palavra": "Se",
+    "inicio": 76.63,
+    "fim": 76.83
+  },
+  {
+    "palavra": "simples",
+    "inicio": 76.83,
+    "fim": 77.15
+  },
+  {
+    "palavra": "caçadores",
+    "inicio": 77.15,
+    "fim": 77.79
+  },
+  {
+    "palavra": "ergueram",
+    "inicio": 77.79,
+    "fim": 78.41
+  },
+  {
+    "palavra": "o",
+    "inicio": 78.41,
+    "fim": 78.55
+  },
+  {
+    "palavra": "impossível,",
+    "inicio": 78.55,
+    "fim": 79.05
+  },
+  {
+    "palavra": "o",
+    "inicio": 79.71,
+    "fim": 79.85
+  },
+  {
+    "palavra": "que",
+    "inicio": 79.85,
+    "fim": 79.97
+  },
+  {
+    "palavra": "realmente",
+    "inicio": 79.97,
+    "fim": 80.29
+  },
+  {
+    "palavra": "somos?",
+    "inicio": 80.29,
+    "fim": 81.03
+  },
+  {
+    "palavra": "Você",
+    "inicio": 81.73,
+    "fim": 81.93
+  },
+  {
+    "palavra": "acredita",
+    "inicio": 81.93,
+    "fim": 82.39
+  },
+  {
+    "palavra": "na",
+    "inicio": 82.39,
+    "fim": 82.53
+  },
+  {
+    "palavra": "história",
+    "inicio": 82.53,
+    "fim": 82.77
+  },
+  {
+    "palavra": "oficial?",
+    "inicio": 82.77,
+    "fim": 83.31
+  }
+]
