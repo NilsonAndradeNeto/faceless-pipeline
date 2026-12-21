@@ -1,0 +1,892 @@
+[
+  {
+    "palavra": "Como",
+    "inicio": 0.15,
+    "fim": 0.5
+  },
+  {
+    "palavra": "um",
+    "inicio": 0.5,
+    "fim": 0.85
+  },
+  {
+    "palavra": "navio",
+    "inicio": 0.85,
+    "fim": 1.2
+  },
+  {
+    "palavra": "de",
+    "inicio": 1.2,
+    "fim": 1.36
+  },
+  {
+    "palavra": "aço",
+    "inicio": 1.36,
+    "fim": 3.012
+  },
+  {
+    "palavra": "gigantesco",
+    "inicio": 3.012,
+    "fim": 4.664
+  },
+  {
+    "palavra": "consegue",
+    "inicio": 4.664,
+    "fim": 6.315
+  },
+  {
+    "palavra": "navegar",
+    "inicio": 6.315,
+    "fim": 7.967
+  },
+  {
+    "palavra": "totalmente",
+    "inicio": 7.967,
+    "fim": 9.619
+  },
+  {
+    "palavra": "sozinho",
+    "inicio": 9.619,
+    "fim": 11.271
+  },
+  {
+    "palavra": "no",
+    "inicio": 11.271,
+    "fim": 12.922
+  },
+  {
+    "palavra": "gelo",
+    "inicio": 12.922,
+    "fim": 14.574
+  },
+  {
+    "palavra": "durante",
+    "inicio": 14.574,
+    "fim": 16.226
+  },
+  {
+    "palavra": "trinta",
+    "inicio": 16.226,
+    "fim": 17.878
+  },
+  {
+    "palavra": "e",
+    "inicio": 17.878,
+    "fim": 19.529
+  },
+  {
+    "palavra": "oito",
+    "inicio": 19.529,
+    "fim": 21.181
+  },
+  {
+    "palavra": "anos?",
+    "inicio": 21.181,
+    "fim": 22.833
+  },
+  {
+    "palavra": "Em",
+    "inicio": 22.833,
+    "fim": 24.485
+  },
+  {
+    "palavra": "outubro",
+    "inicio": 24.485,
+    "fim": 26.136
+  },
+  {
+    "palavra": "de",
+    "inicio": 26.136,
+    "fim": 27.788
+  },
+  {
+    "palavra": "1931,",
+    "inicio": 27.788,
+    "fim": 29.44
+  },
+  {
+    "palavra": "o",
+    "inicio": 29.44,
+    "fim": 29.46
+  },
+  {
+    "palavra": "vapor",
+    "inicio": 29.46,
+    "fim": 29.463
+  },
+  {
+    "palavra": "Baychimo",
+    "inicio": 29.463,
+    "fim": 29.466
+  },
+  {
+    "palavra": "encalhou",
+    "inicio": 29.466,
+    "fim": 29.469
+  },
+  {
+    "palavra": "no",
+    "inicio": 29.469,
+    "fim": 29.471
+  },
+  {
+    "palavra": "Alasca.",
+    "inicio": 29.471,
+    "fim": 29.474
+  },
+  {
+    "palavra": "Quinze",
+    "inicio": 29.474,
+    "fim": 29.477
+  },
+  {
+    "palavra": "marinheiros",
+    "inicio": 29.477,
+    "fim": 29.48
+  },
+  {
+    "palavra": "construíram",
+    "inicio": 29.48,
+    "fim": 29.483
+  },
+  {
+    "palavra": "um",
+    "inicio": 29.483,
+    "fim": 29.486
+  },
+  {
+    "palavra": "abrigo",
+    "inicio": 29.486,
+    "fim": 29.489
+  },
+  {
+    "palavra": "de",
+    "inicio": 29.489,
+    "fim": 29.491
+  },
+  {
+    "palavra": "madeira",
+    "inicio": 29.491,
+    "fim": 29.494
+  },
+  {
+    "palavra": "para",
+    "inicio": 29.494,
+    "fim": 29.497
+  },
+  {
+    "palavra": "esperar",
+    "inicio": 29.497,
+    "fim": 29.5
+  },
+  {
+    "palavra": "o",
+    "inicio": 29.5,
+    "fim": 29.52
+  },
+  {
+    "palavra": "inverno",
+    "inicio": 29.52,
+    "fim": 29.525
+  },
+  {
+    "palavra": "passar.",
+    "inicio": 29.525,
+    "fim": 29.53
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 29.53,
+    "fim": 29.535
+  },
+  {
+    "palavra": "uma",
+    "inicio": 29.535,
+    "fim": 29.54
+  },
+  {
+    "palavra": "tempestade",
+    "inicio": 29.54,
+    "fim": 29.545
+  },
+  {
+    "palavra": "brutal",
+    "inicio": 29.545,
+    "fim": 29.55
+  },
+  {
+    "palavra": "atingiu",
+    "inicio": 29.55,
+    "fim": 29.555
+  },
+  {
+    "palavra": "a",
+    "inicio": 29.555,
+    "fim": 29.56
+  },
+  {
+    "palavra": "região",
+    "inicio": 29.56,
+    "fim": 29.565
+  },
+  {
+    "palavra": "e,",
+    "inicio": 29.565,
+    "fim": 29.57
+  },
+  {
+    "palavra": "quando",
+    "inicio": 29.57,
+    "fim": 29.575
+  },
+  {
+    "palavra": "o",
+    "inicio": 29.575,
+    "fim": 29.58
+  },
+  {
+    "palavra": "vento",
+    "inicio": 29.58,
+    "fim": 29.585
+  },
+  {
+    "palavra": "parou,",
+    "inicio": 29.585,
+    "fim": 29.59
+  },
+  {
+    "palavra": "o",
+    "inicio": 29.59,
+    "fim": 29.595
+  },
+  {
+    "palavra": "navio",
+    "inicio": 29.595,
+    "fim": 29.6
+  },
+  {
+    "palavra": "tinha",
+    "inicio": 29.6,
+    "fim": 30.22
+  },
+  {
+    "palavra": "desaparecido.",
+    "inicio": 30.22,
+    "fim": 31.92
+  },
+  {
+    "palavra": "O",
+    "inicio": 31.82,
+    "fim": 32.0
+  },
+  {
+    "palavra": "capitão",
+    "inicio": 32.0,
+    "fim": 32.32
+  },
+  {
+    "palavra": "concluiu",
+    "inicio": 32.32,
+    "fim": 32.84
+  },
+  {
+    "palavra": "que",
+    "inicio": 32.84,
+    "fim": 33.02
+  },
+  {
+    "palavra": "ele",
+    "inicio": 33.02,
+    "fim": 33.16
+  },
+  {
+    "palavra": "havia",
+    "inicio": 33.16,
+    "fim": 33.34
+  },
+  {
+    "palavra": "afundado.",
+    "inicio": 33.34,
+    "fim": 34.26
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 34.76,
+    "fim": 35.0
+  },
+  {
+    "palavra": "só",
+    "inicio": 35.0,
+    "fim": 35.14
+  },
+  {
+    "palavra": "não",
+    "inicio": 35.14,
+    "fim": 35.24
+  },
+  {
+    "palavra": "esperava",
+    "inicio": 35.24,
+    "fim": 35.7
+  },
+  {
+    "palavra": "que,",
+    "inicio": 35.7,
+    "fim": 36.28
+  },
+  {
+    "palavra": "dias",
+    "inicio": 36.28,
+    "fim": 36.36
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 36.36,
+    "fim": 37.44
+  },
+  {
+    "palavra": "um",
+    "inicio": 37.44,
+    "fim": 37.56
+  },
+  {
+    "palavra": "caçador",
+    "inicio": 37.56,
+    "fim": 37.98
+  },
+  {
+    "palavra": "inuit",
+    "inicio": 37.98,
+    "fim": 38.36
+  },
+  {
+    "palavra": "avistaria",
+    "inicio": 38.36,
+    "fim": 39.12
+  },
+  {
+    "palavra": "a",
+    "inicio": 39.12,
+    "fim": 39.22
+  },
+  {
+    "palavra": "embarcação",
+    "inicio": 39.22,
+    "fim": 39.78
+  },
+  {
+    "palavra": "flutuando",
+    "inicio": 39.78,
+    "fim": 40.36
+  },
+  {
+    "palavra": "a",
+    "inicio": 39.94,
+    "fim": 40.54
+  },
+  {
+    "palavra": "quilômetros",
+    "inicio": 40.54,
+    "fim": 41.2
+  },
+  {
+    "palavra": "dali.",
+    "inicio": 41.2,
+    "fim": 41.88
+  },
+  {
+    "palavra": "Sem",
+    "inicio": 41.88,
+    "fim": 42.56
+  },
+  {
+    "palavra": "motor",
+    "inicio": 42.56,
+    "fim": 42.92
+  },
+  {
+    "palavra": "e",
+    "inicio": 42.92,
+    "fim": 43.56
+  },
+  {
+    "palavra": "sem",
+    "inicio": 43.56,
+    "fim": 43.78
+  },
+  {
+    "palavra": "tripulação.",
+    "inicio": 43.78,
+    "fim": 44.48
+  },
+  {
+    "palavra": "O",
+    "inicio": 45.26,
+    "fim": 45.38
+  },
+  {
+    "palavra": "viajante",
+    "inicio": 45.38,
+    "fim": 45.88
+  },
+  {
+    "palavra": "Leslie",
+    "inicio": 45.88,
+    "fim": 46.26
+  },
+  {
+    "palavra": "Melvin",
+    "inicio": 46.26,
+    "fim": 46.76
+  },
+  {
+    "palavra": "também",
+    "inicio": 46.76,
+    "fim": 47.16
+  },
+  {
+    "palavra": "viu",
+    "inicio": 47.16,
+    "fim": 47.48
+  },
+  {
+    "palavra": "esse",
+    "inicio": 47.48,
+    "fim": 47.7
+  },
+  {
+    "palavra": "casco",
+    "inicio": 47.7,
+    "fim": 48.06
+  },
+  {
+    "palavra": "flutuando",
+    "inicio": 48.06,
+    "fim": 48.54
+  },
+  {
+    "palavra": "perto",
+    "inicio": 48.54,
+    "fim": 48.84
+  },
+  {
+    "palavra": "da",
+    "inicio": 48.84,
+    "fim": 49.04
+  },
+  {
+    "palavra": "costa.",
+    "inicio": 49.04,
+    "fim": 49.48
+  },
+  {
+    "palavra": "O",
+    "inicio": 49.38,
+    "fim": 50.3
+  },
+  {
+    "palavra": "mistério",
+    "inicio": 50.3,
+    "fim": 50.62
+  },
+  {
+    "palavra": "piorou",
+    "inicio": 50.62,
+    "fim": 51.06
+  },
+  {
+    "palavra": "quando",
+    "inicio": 51.06,
+    "fim": 51.44
+  },
+  {
+    "palavra": "caçadores",
+    "inicio": 51.56,
+    "fim": 51.88
+  },
+  {
+    "palavra": "subiram",
+    "inicio": 51.88,
+    "fim": 52.44
+  },
+  {
+    "palavra": "no",
+    "inicio": 52.44,
+    "fim": 52.58
+  },
+  {
+    "palavra": "convés",
+    "inicio": 52.58,
+    "fim": 52.86
+  },
+  {
+    "palavra": "abandonado",
+    "inicio": 52.86,
+    "fim": 53.5
+  },
+  {
+    "palavra": "e",
+    "inicio": 53.5,
+    "fim": 53.84
+  },
+  {
+    "palavra": "uma",
+    "inicio": 53.84,
+    "fim": 53.94
+  },
+  {
+    "palavra": "tempestade",
+    "inicio": 53.94,
+    "fim": 54.46
+  },
+  {
+    "palavra": "repentina",
+    "inicio": 54.46,
+    "fim": 55.16
+  },
+  {
+    "palavra": "os",
+    "inicio": 54.94,
+    "fim": 55.34
+  },
+  {
+    "palavra": "prendeu",
+    "inicio": 55.34,
+    "fim": 55.66
+  },
+  {
+    "palavra": "lá",
+    "inicio": 55.66,
+    "fim": 55.82
+  },
+  {
+    "palavra": "dentro",
+    "inicio": 55.82,
+    "fim": 56.04
+  },
+  {
+    "palavra": "por",
+    "inicio": 56.04,
+    "fim": 56.28
+  },
+  {
+    "palavra": "dez",
+    "inicio": 56.28,
+    "fim": 56.46
+  },
+  {
+    "palavra": "dias.",
+    "inicio": 56.46,
+    "fim": 57.02
+  },
+  {
+    "palavra": "Meses",
+    "inicio": 57.56,
+    "fim": 57.92
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 57.92,
+    "fim": 58.56
+  },
+  {
+    "palavra": "a",
+    "inicio": 58.56,
+    "fim": 58.86
+  },
+  {
+    "palavra": "botânica",
+    "inicio": 58.86,
+    "fim": 59.32
+  },
+  {
+    "palavra": "Isobel",
+    "inicio": 59.32,
+    "fim": 59.76
+  },
+  {
+    "palavra": "Hutchison",
+    "inicio": 59.76,
+    "fim": 60.34
+  },
+  {
+    "palavra": "conseguiu",
+    "inicio": 60.34,
+    "fim": 60.9
+  },
+  {
+    "palavra": "retirar",
+    "inicio": 60.9,
+    "fim": 61.34
+  },
+  {
+    "palavra": "móveis",
+    "inicio": 61.34,
+    "fim": 61.7
+  },
+  {
+    "palavra": "do",
+    "inicio": 61.7,
+    "fim": 61.88
+  },
+  {
+    "palavra": "navio.",
+    "inicio": 61.88,
+    "fim": 62.4
+  },
+  {
+    "palavra": "O",
+    "inicio": 62.96,
+    "fim": 63.1
+  },
+  {
+    "palavra": "Baychimo",
+    "inicio": 63.1,
+    "fim": 63.48
+  },
+  {
+    "palavra": "vagou",
+    "inicio": 63.48,
+    "fim": 63.92
+  },
+  {
+    "palavra": "sem",
+    "inicio": 63.92,
+    "fim": 64.1
+  },
+  {
+    "palavra": "rumo",
+    "inicio": 64.1,
+    "fim": 64.38
+  },
+  {
+    "palavra": "pelo",
+    "inicio": 64.38,
+    "fim": 64.64
+  },
+  {
+    "palavra": "Ártico",
+    "inicio": 64.64,
+    "fim": 65.06
+  },
+  {
+    "palavra": "por",
+    "inicio": 65.06,
+    "fim": 65.26
+  },
+  {
+    "palavra": "trinta",
+    "inicio": 65.26,
+    "fim": 65.393
+  },
+  {
+    "palavra": "e",
+    "inicio": 65.393,
+    "fim": 65.527
+  },
+  {
+    "palavra": "oito",
+    "inicio": 65.527,
+    "fim": 65.66
+  },
+  {
+    "palavra": "anos,",
+    "inicio": 65.66,
+    "fim": 66.58
+  },
+  {
+    "palavra": "até",
+    "inicio": 66.58,
+    "fim": 67.08
+  },
+  {
+    "palavra": "o",
+    "inicio": 67.08,
+    "fim": 67.26
+  },
+  {
+    "palavra": "último",
+    "inicio": 67.26,
+    "fim": 67.56
+  },
+  {
+    "palavra": "relato",
+    "inicio": 67.56,
+    "fim": 68.2
+  },
+  {
+    "palavra": "em",
+    "inicio": 68.2,
+    "fim": 68.32
+  },
+  {
+    "palavra": "1969,",
+    "inicio": 68.32,
+    "fim": 70.32
+  },
+  {
+    "palavra": "preso",
+    "inicio": 70.32,
+    "fim": 70.6
+  },
+  {
+    "palavra": "no",
+    "inicio": 70.6,
+    "fim": 70.76
+  },
+  {
+    "palavra": "mar.",
+    "inicio": 70.76,
+    "fim": 71.08
+  },
+  {
+    "palavra": "Em",
+    "inicio": 71.72,
+    "fim": 71.9
+  },
+  {
+    "palavra": "2006,",
+    "inicio": 71.9,
+    "fim": 72.92
+  },
+  {
+    "palavra": "o",
+    "inicio": 72.92,
+    "fim": 73.34
+  },
+  {
+    "palavra": "governo",
+    "inicio": 73.34,
+    "fim": 73.68
+  },
+  {
+    "palavra": "do",
+    "inicio": 73.68,
+    "fim": 73.92
+  },
+  {
+    "palavra": "Alasca",
+    "inicio": 73.92,
+    "fim": 74.26
+  },
+  {
+    "palavra": "iniciou",
+    "inicio": 74.26,
+    "fim": 74.7
+  },
+  {
+    "palavra": "uma",
+    "inicio": 74.7,
+    "fim": 74.82
+  },
+  {
+    "palavra": "busca",
+    "inicio": 74.82,
+    "fim": 75.14
+  },
+  {
+    "palavra": "oficial",
+    "inicio": 75.14,
+    "fim": 75.58
+  },
+  {
+    "palavra": "para",
+    "inicio": 75.58,
+    "fim": 75.88
+  },
+  {
+    "palavra": "encontrar",
+    "inicio": 75.88,
+    "fim": 76.24
+  },
+  {
+    "palavra": "o",
+    "inicio": 76.24,
+    "fim": 76.42
+  },
+  {
+    "palavra": "casco",
+    "inicio": 76.42,
+    "fim": 76.88
+  },
+  {
+    "palavra": "e",
+    "inicio": 76.88,
+    "fim": 77.16
+  },
+  {
+    "palavra": "não",
+    "inicio": 77.16,
+    "fim": 77.26
+  },
+  {
+    "palavra": "achou",
+    "inicio": 77.26,
+    "fim": 77.5
+  },
+  {
+    "palavra": "nada.",
+    "inicio": 77.5,
+    "fim": 78.06
+  },
+  {
+    "palavra": "Na",
+    "inicio": 78.7,
+    "fim": 78.86
+  },
+  {
+    "palavra": "sua",
+    "inicio": 78.86,
+    "fim": 79.02
+  },
+  {
+    "palavra": "opinião,",
+    "inicio": 79.02,
+    "fim": 79.6
+  },
+  {
+    "palavra": "o",
+    "inicio": 79.6,
+    "fim": 80.28
+  },
+  {
+    "palavra": "Baychimo",
+    "inicio": 80.28,
+    "fim": 80.72
+  },
+  {
+    "palavra": "afundou",
+    "inicio": 80.72,
+    "fim": 81.3
+  },
+  {
+    "palavra": "ou",
+    "inicio": 81.3,
+    "fim": 81.98
+  },
+  {
+    "palavra": "continua",
+    "inicio": 81.98,
+    "fim": 82.54
+  },
+  {
+    "palavra": "vagando",
+    "inicio": 82.54,
+    "fim": 83.14
+  },
+  {
+    "palavra": "silencioso",
+    "inicio": 83.14,
+    "fim": 84.02
+  },
+  {
+    "palavra": "na",
+    "inicio": 84.02,
+    "fim": 84.18
+  },
+  {
+    "palavra": "escuridão?",
+    "inicio": 84.18,
+    "fim": 84.74
+  }
+]

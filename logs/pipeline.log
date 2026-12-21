@@ -1,67 +1,3 @@
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-14:53:16 [produzir] ERROR: Falha ao produzir 20261122T025535Z_pt (segue para o próximo)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1168 caracteres, restam só 771
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
-    produzir(sid, ate="plano visual" if sem_imagens else None)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-20:27:33 [ciclo] INFO: — ciclo 22/11 20:27 —
-20:27:33 [produzir] INFO: ▶ Produzindo: Como a Biblioteca de Alexandria foi perdida de verdade
-20:27:33 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1168 caracteres, restam só 771) — usando a voz do Gemini
-20:27:56 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 93.0s
-20:28:01 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-20:28:01 [tts] INFO: Legenda alinhada: 182 de 189 palavras batem com o Whisper
-20:28:01 [tts] WARNING: Cortando 6.3s de fala extra no início do áudio do Gemini
-20:28:02 [tts] INFO: Narração pronta (gemini): 86.1s, 189 palavras
-20:28:03 [visual_planner] INFO: 13 imagens reais disponíveis nos artigos-fonte
-20:28:25 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-20:28:25 [llm] INFO: gemini/gemini-3.5-flash [visual] 1217→1087 tokens, US$0.0000, 22.4s
-20:28:25 [visual_planner] INFO: 18 cenas (média 4.8s): 8 com imagem real, 10 com IA
-20:28:25 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-20:28:26 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-20:28:26 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-20:28:26 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-20:28:26 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-20:28:26 [ciclo] ERROR: Falha ao publicar en youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
     yt = youtube_cliente(meta["lang"])
@@ -3998,3 +3934,67 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 02:00:26 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 02:00:26 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 02:00:26 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+16:44:06 [ciclo] INFO: — ciclo 21/12 16:44 —
+16:44:06 [ciclo] INFO: Aprovado automaticamente: O navio fantasma que vagou 38 anos no gelo
+16:44:06 [ciclo] INFO: Vídeo PT de hoje: O navio fantasma que vagou 38 anos no gelo
+16:44:06 [ciclo] WARNING: 'The Colonel who Vanished into the Lost City of Z' tem frase sem base na fonte — reescrevendo (1/2)
+16:44:06 [scriptwriter] INFO: Escrevendo roteiro: Percy Fawcett and the Lost City of Z
+16:44:22 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:44:22 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:44:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:44:33 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 3031→357 tokens, US$0.0000, 11.2s
+16:44:33 [scriptwriter] INFO: Editando para retenção...
+16:44:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:44:45 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:45:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:45:00 [llm] INFO: gemini/gemini-3-flash-preview [critica] 507→299 tokens, US$0.0000, 14.3s
+16:45:00 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 7, 'ritmo': 6, 'viradas': 7, 'climax': 8, 'final': 7}
+16:45:00 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+16:45:04 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:45:04 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:45:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:45:14 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2888→923 tokens, US$0.0000, 9.8s
+16:45:14 [ciclo] ERROR: Erro numa etapa do ciclo (as outras continuam)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 309, in ciclo
+    etapa()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 306, in <lambda>
+    lambda: definir_videos_do_dia(agora), avisos_telegram, produzir_aprovados, avisos_telegram,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 135, in definir_videos_do_dia
+    if situacao == "pendente" and not aprovar_automatico(arq, meta):
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 110, in aprovar_automatico
+    meta = refazer(meta)
+           ^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 94, in refazer
+    return escrever(ler_json(topico))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
+    frases = p.get("frases", [])
+             ^^^^^
+AttributeError: 'list' object has no attribute 'get'
+16:45:14 [produzir] INFO: ▶ Produzindo: O navio fantasma que vagou 38 anos no gelo
+16:45:15 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1075 caracteres, restam só 712) — usando a voz do Gemini
+16:45:35 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 85.5s
+16:45:40 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+16:45:40 [tts] INFO: Legenda alinhada: 122 de 178 palavras batem com o Whisper
+16:45:40 [tts] WARNING: Cortando 0.6s de fala extra no início do áudio do Gemini
+16:45:41 [tts] INFO: Narração pronta (gemini): 84.7s, 178 palavras
+16:45:41 [visual_planner] INFO: 1 imagens reais disponíveis nos artigos-fonte
+16:45:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+16:45:41 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+16:46:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+16:46:01 [llm] INFO: gemini/gemini-3-flash-preview [visual] 886→1292 tokens, US$0.0000, 19.6s
+16:46:01 [visual_planner] INFO: 20 cenas (média 4.3s): 1 com imagem real, 19 com IA
+16:46:01 [broll] INFO: Cena  1 (6.3s): wikimedia Como um navio de aço gigantesco consegue
+16:46:01 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+16:46:02 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+16:46:02 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+16:46:02 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+16:46:02 [produzir] INFO: ▶ Produzindo: O que está enterrado sob Göbekli Tepe?
+16:46:02 [produzir] INFO: Adiantado até 'plano visual': O que está enterrado sob Göbekli Tepe?
+16:46:02 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
