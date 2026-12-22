@@ -1,0 +1,56 @@
+{
+  "id": "20261222T020125Z_pt",
+  "lang": "pt",
+  "tema": "A língua etrusca, que ainda ninguém entende direito",
+  "titulo": "A língua antiga que você sabe ler, mas não entende",
+  "hook": "Você consegue ler essa língua perfeitamente em voz alta, mas ninguém no planeta sabe o que você está dizendo.",
+  "descricao": "Mais de treze mil inscrições etruscas sobreviveram, mas o significado delas quase ninguém compreende. Que segredos essa civilização levou para o túmulo?",
+  "hashtags": [
+    "historiaantiga",
+    "arqueologia",
+    "etruscos",
+    "misteriosdarealidade",
+    "linguasperdidas",
+    "curiosidadeshistoricas"
+  ],
+  "palavras": 165,
+  "caracteres": 1006,
+  "notas_editor_antes": {
+    "gancho": 6,
+    "ritmo": 7,
+    "viradas": 7,
+    "climax": 8,
+    "final": 6
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [
+      "É um idioma isolado no tempo."
+    ],
+    "confianca": "media"
+  },
+  "versoes": {
+    "rascunho": "Você consegue pronunciar perfeitamente essa língua antiga. Mas ninguém entende o significado. E o único livro que sobreviveu teve o destino mais estranho da história. Antes de Roma dominar tudo, os etruscos governavam o centro da Itália. Eles deixaram cerca de treze mil inscrições em pedras e túmulos. Como usavam o alfabeto grego, nós sabemos o som exato das letras. Você lê em voz alta. Só que a tradução ainda não existe. O etrusco não pertence ao tronco comum das línguas europeias. É um idioma pré-indo-europeu, isolado no tempo. Conforme o latim avançou, os últimos falantes sumiram no primeiro século. Rituais sagrados de adivinhação e profecias sobre raios viraram pó. Mas um único texto longo conseguiu atravessar dois milênios. Ele foi escrito em tecido de linho. E só resistiu por um motivo bizarro. O livro foi rasgado em faixas para enrolar uma múmia no Egito. Foi nas ataduras de um cadáver que suas palavras chegaram até nós. Nós conseguimos falar o que eles escreveram. Mas a mensagem real continua sepultada na escuridão. Que segredos você acha que eles levaram para o túmulo?",
+    "editado": "Você consegue ler essa língua perfeitamente em voz alta, mas ninguém no planeta sabe o que você está dizendo. Antes de Roma dominar tudo, os etruscos governavam a Itália. Eles deixaram milhares de inscrições e, como usavam o alfabeto grego, nós conhecemos o som exato de cada letra. O problema? O etrusco não pertence ao tronco das línguas europeias. É um idioma isolado no tempo. Conforme o latim avançava, rituais sagrados de adivinhação e profecias sobre raios simplesmente viraram pó. Mas um único texto longo conseguiu atravessar dois milênios de um jeito bizarro. Ele não foi guardado em uma biblioteca. O livro foi rasgado em faixas de linho para enrolar o cadáver de uma múmia no Egito. Foram as ataduras de um morto que preservaram as palavras dessa civilização perdida. Hoje, nós conseguimos falar o que eles escreveram, mas a mensagem real continua sepultada na escuridão. Se você pudesse traduzir apenas uma frase desse livro sagrado, o que esperaria encontrar escrito nas faixas daquela múmia?"
+  },
+  "fontes": [
+    {
+      "titulo": "Etruscan language",
+      "url": "https://en.wikipedia.org/wiki/Etruscan_language"
+    },
+    {
+      "titulo": "Etruscos",
+      "url": "https://pt.wikipedia.org/wiki/Etruscos"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-21",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.304,
+    "atualizado": "2026-12-21 23:17:16"
+  },
+  "voz": "gemini"
+}

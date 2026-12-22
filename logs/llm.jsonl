@@ -613,3 +613,11 @@
 {"ts": "2026-12-21T16:45:00", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 507, "tokens_saida": 299, "custo_usd": 0.0, "segundos": 14.3}
 {"ts": "2026-12-21T16:45:14", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 2888, "tokens_saida": 923, "custo_usd": 0.0, "segundos": 9.8}
 {"ts": "2026-12-21T16:46:01", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "visual", "tokens_entrada": 886, "tokens_saida": 1292, "custo_usd": 0.0, "segundos": 19.6}
+{"ts": "2026-12-21T23:01:24", "provedor": "groq", "modelo": "openai/gpt-oss-120b", "tarefa": "termos_busca", "tokens_entrada": 162, "tokens_saida": 102, "custo_usd": 0.0, "segundos": 0.8}
+{"ts": "2026-12-21T23:04:01", "provedor": "gemini", "modelo": "gemini-3.7-flash", "tarefa": "roteiro", "tokens_entrada": 5420, "tokens_saida": 406, "custo_usd": 0.0, "segundos": 52.8}
+{"ts": "2026-12-21T23:04:16", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 522, "tokens_saida": 313, "custo_usd": 0.0, "segundos": 15.4}
+{"ts": "2026-12-21T23:04:37", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 5294, "tokens_saida": 957, "custo_usd": 0.0, "segundos": 8.8}
+{"ts": "2026-12-21T23:05:08", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 3031, "tokens_saida": 352, "custo_usd": 0.0, "segundos": 28.1}
+{"ts": "2026-12-21T23:05:16", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 477, "tokens_saida": 301, "custo_usd": 0.0, "segundos": 7.1}
+{"ts": "2026-12-21T23:05:31", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 2890, "tokens_saida": 1069, "custo_usd": 0.0, "segundos": 11.0}
+{"ts": "2026-12-21T23:11:41", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "visual", "tokens_entrada": 2010, "tokens_saida": 1146, "custo_usd": 0.0, "segundos": 15.8}

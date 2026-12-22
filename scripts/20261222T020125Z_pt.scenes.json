@@ -1,0 +1,320 @@
+[
+  {
+    "n": 1,
+    "texto": "Você consegue ler essa língua perfeitamente em voz alta, mas ninguém no planeta sabe o que você está dizendo. Antes de Roma dominar tudo, os etruscos governavam a Itália.",
+    "inicio": 0.0,
+    "fim": 2.315,
+    "duracao": 2.315,
+    "visual": {
+      "real": {
+        "nome": "Etruscan civilization map.png",
+        "descricao": "A map showing the extent of Etruria and the Etruscan civilization. The map includes the 12 cities of the Etruscan League and notable cities founded by the Etrus",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Etruscan_civilization_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "NormanEinstein"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. An ancient weathered map of the Italian peninsula on parchment, highlighting the Etruscan League territories in gold, surrounded by flickering candles and historical navigation tools, 9:16 aspect ratio, cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f42290c9930a9748.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "Eles deixaram milhares de inscrições e,",
+    "inicio": 2.315,
+    "fim": 5.774,
+    "duracao": 3.459,
+    "visual": {
+      "real": {
+        "nome": "Perugia, Museo archeologico Nazionale dell'Umbria, cippo di Perugia.jpg",
+        "descricao": "Perugia, Museo archeologico Nazionale dell'Umbria, cippo di Perugia, III sec. a.C.",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Perugia%2C_Museo_archeologico_Nazionale_dell%27Umbria%2C_cippo_di_Perugia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "SBAUmbria"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. Macro shot of a tall stone cippus with hundreds of mysterious Etruscan characters deeply engraved into the rock, moss growing in the carvings, soft morning mist in a sacred grove., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Perugia%2C_Museo_archeologico_Nazionale_dell%27Umbria%2C_cippo_di_Perugia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4124259e0ca6c2f0.jpg",
+      "credito": "Perugia, Museo archeologico Nazionale dell'Umbria, cippo di Perugia.jpg — SBAUmbria (CC BY-SA 3.0)"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "como usavam o alfabeto grego,",
+    "inicio": 5.774,
+    "fim": 10.11,
+    "duracao": 4.336,
+    "visual": {
+      "real": {
+        "nome": "Dedication Dioskouroi Met L.2008.1.1.jpg",
+        "descricao": "Etruscan inscription to the Dioskouroi as \"sons of Zeus\" at the bottom of an Attic red-figure kylix (c. 515–510 BC)",
+        "licenca": "CC BY 2.5",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dedication_Dioskouroi_Met_L.2008.1.1.jpg/1280px-Dedication_Dioskouroi_Met_L.2008.1.1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Marie-Lan Nguyen"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. Close-up of an ancient Greek ceramic kylix held by a scholar's hands, showing black painted letters on the terracotta base, warm Mediterranean sunlight illuminating the texture of the clay., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dedication_Dioskouroi_Met_L.2008.1.1.jpg/1280px-Dedication_Dioskouroi_Met_L.2008.1.1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3c39ab25586a60e1.jpg",
+      "credito": "Dedication Dioskouroi Met L.2008.1.1.jpg — Marie-Lan Nguyen (CC BY 2.5)"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "nós conhecemos o som exato de",
+    "inicio": 10.11,
+    "fim": 15.312,
+    "duracao": 5.202,
+    "visual": {
+      "real": {
+        "nome": "British Museum Etruscan bronze dedication to Culsans.jpg",
+        "descricao": "Bronze plaque with dedication to Culsans engraved in Etruscan script. 300–100 BC. Inscribed right-to-left (with mirrored glyphs): 𐌂𐌖𐌋𐌑𐌀𐌍𐌑⁚𐌄⁚𐌐𐌓𐌄𐌈𐌍𐌔𐌀 (culśanś:e:p",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/British_Museum_Etruscan_bronze_dedication_to_Culsans.jpg/1280px-British_Museum_Etruscan_bronze_dedication_to_Culsans.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "BabelStone"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A bronze plaque with sharp, mirrored Etruscan inscriptions reflecting torchlight, the metal showing a rich green patina, dramatic shadows emphasizing the strange shapes of the ancient alphabet., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/British_Museum_Etruscan_bronze_dedication_to_Culsans.jpg/1280px-British_Museum_Etruscan_bronze_dedication_to_Culsans.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/669a7fecec34ebf5.jpg",
+      "credito": "British Museum Etruscan bronze dedication to Culsans.jpg — BabelStone (CC BY-SA 3.0)"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "cada letra. O problema?",
+    "inicio": 15.312,
+    "fim": 18.781,
+    "duracao": 3.469,
+    "visual": {
+      "real": {
+        "nome": "L'Arringatore2.jpg",
+        "descricao": "Inscription étrusque sur le bord inférieur de la toge.",
+        "licenca": "CC BY 2.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/L%27Arringatore2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "corneliagraco"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. Extreme close-up of the bronze hem of a statue's garment, where a single line of text is delicately inscribed, the cold metal texture contrasting with the mystery of the unreadable words., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/383c9c3cc6254239.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "O etrusco não pertence ao tronco",
+    "inicio": 18.781,
+    "fim": 23.983,
+    "duracao": 5.202,
+    "visual": {
+      "real": {
+        "nome": "Etruscan - Hydria with Lid - Walters 48436, 48437, 48438 - Profile Group.jpg",
+        "descricao": "A distinctive type of Etruscan pottery known as \"bucchero,\" made from the mid-7th century through the 6th century BC, is one of the few types of fine ancient po",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Etruscan_-_Hydria_with_Lid_-_Walters_48436%2C_48437%2C_48438_-_Profile_Group.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Anónimo (Categoria:Etruscos)Unknown author"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A collection of jet-black, polished Bucchero pottery with unique silhouettes, arranged on a stone altar inside a dimly lit Etruscan temple, incense smoke curling around the strange ceramic shapes., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "das línguas europeias.",
+    "inicio": 23.983,
+    "fim": 26.585,
+    "duracao": 2.602,
+    "visual": {
+      "real": {
+        "nome": "Carrello di bronzo con animali uomini, armati e contadini, 720-700 ac ca. 03.jpg",
+        "descricao": "Museo nazionale etrusco di Villa Giulia",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Carrello_di_bronzo_con_animali_uomini%2C_armati_e_contadini%2C_720-700_ac_ca._03.jpg/1280px-Carrello_di_bronzo_con_animali_uomini%2C_armati_e_contadini%2C_720-700_ac_ca._03.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Sailko"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. Small, stylized bronze figures of ancient warriors and animals on a primitive cart, dusty atmosphere of an archaeological site, golden hour light hitting the rough metallic surfaces., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "É um idioma isolado no tempo.",
+    "inicio": 26.585,
+    "fim": 30.94,
+    "duracao": 4.355,
+    "visual": {
+      "real": {
+        "nome": "Canopo da chiusi, 600-550 ac. ca. 04.JPG",
+        "descricao": "Museo Claudio Faina",
+        "licenca": "CC BY 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Canopo_da_chiusi%2C_600-550_ac._ca._04.JPG/1280px-Canopo_da_chiusi%2C_600-550_ac._ca._04.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Sailko"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A terracotta canopic jar with a hauntingly stylized human head as a lid, sitting alone in a dark, silent burial chamber, a single shaft of light revealing its enigmatic expression., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "Conforme o latim avançava, rituais sagrados de adivinhação e profecias sobre raios simplesmente",
+    "inicio": 30.94,
+    "fim": 36.58,
+    "duracao": 5.64,
+    "visual": {
+      "real": {
+        "nome": "Akhilleus Charun Cdm Paris 2783 full.jpg",
+        "descricao": "Ajax (etruscan Aivas) killing a Trojan prisonner in front of Charun (the Etruscan demon of death, related to the Greek Charon) armed with a hammer. Side A from ",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Akhilleus_Charun_Cdm_Paris_2783_full.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "?"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A faded wall fresco showing a blue-skinned Etruscan demon holding a heavy hammer, the paint peeling away to reveal dark shadows, suggesting a lost world of complex rituals and prophecies., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "viraram pó. Mas um único texto longo conseguiu atravessar dois milênios",
+    "inicio": 36.58,
+    "fim": 41.96,
+    "duracao": 5.38,
+    "visual": {
+      "real": {
+        "nome": "Lamine d'oro in lingua etrusca e fenicia con dedica di un luogo sacro a pyrgi.jpg",
+        "descricao": "Villa Giulia (Rome)",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lamine_d%27oro_in_lingua_etrusca_e_fenicia_con_dedica_di_un_luogo_sacro_a_pyrgi.jpg/1280px-Lamine_d%27oro_in_lingua_etrusca_e_fenicia_con_dedica_di_un_luogo_sacro_a_pyrgi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Sailko"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. Three thin sheets of beaten gold inscribed with dense text, glowing intensely under a warm spotlight, resting on a dark velvet cushion in a museum vault, representing a rare long text., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "de um jeito bizarro. Ele não foi guardado em uma biblioteca.",
+    "inicio": 41.96,
+    "fim": 45.8,
+    "duracao": 3.84,
+    "visual": {
+      "real": {
+        "nome": "Cerveteri, necropoli della banditaccia, via sepolcrale principale, 01.jpg",
+        "descricao": "Banditaccia (Cerveteri)",
+        "licenca": "CC BY 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cerveteri%2C_necropoli_della_banditaccia%2C_via_sepolcrale_principale%2C_01.jpg/1280px-Cerveteri%2C_necropoli_della_banditaccia%2C_via_sepolcrale_principale%2C_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Sailko"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A wide, cinematic shot of the Banditaccia necropolis at twilight, circular stone tombs emerging from the earth like ancient mounds, a heavy fog rolling between the silent monuments., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "O livro foi rasgado em faixas de linho para enrolar o cadáver de uma múmia no Egito.",
+    "inicio": 45.8,
+    "fim": 51.1,
+    "duracao": 5.3,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. Close-up of ancient, yellowed linen strips being carefully wrapped around a mummy, faint black ink characters visible on the fabric, dusty atmosphere of a Ptolemaic Egyptian embalming chamber., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "Foram as ataduras de um morto que preservaram as palavras dessa civilização perdida.",
+    "inicio": 51.1,
+    "fim": 56.66,
+    "duracao": 5.56,
+    "visual": {
+      "real": {
+        "nome": "0 Couronne et bijoux étrusque de Vulci - Museo Gregoriano Etrusco.JPG",
+        "descricao": "Crown and Etruscan gold jewelry discovered in the necropolis of Vulci Camposcola - Gregorian Etruscan Museum (Vatican Museums).",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/0_Couronne_et_bijoux_%C3%A9trusque_de_Vulci_-_Museo_Gregoriano_Etrusco.JPG/1280px-0_Couronne_et_bijoux_%C3%A9trusque_de_Vulci_-_Museo_Gregoriano_Etrusco.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Jean-Pol GRANDMONT"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A magnificent Etruscan gold crown and intricate jewelry resting on a pile of decaying linen bandages, sparkling inside a dark tomb, symbolizing the wealth of a lost civilization., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Hoje, nós conseguimos falar o que eles escreveram,",
+    "inicio": 56.66,
+    "fim": 60.08,
+    "duracao": 3.42,
+    "visual": {
+      "real": {
+        "nome": "Aulus-metellus-142BB03F76F7CD37B2E.jpg",
+        "descricao": "Bronze sculpture of The Orator",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Aulus-metellus-142BB03F76F7CD37B2E.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Stockstad"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A life-sized bronze statue of an orator with his arm raised in a gesture of speech, standing against a backdrop of ruins and a dramatic sunset, the metal reflecting the orange sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "mas a mensagem real continua sepultada na escuridão.",
+    "inicio": 60.08,
+    "fim": 63.46,
+    "duracao": 3.38,
+    "visual": {
+      "real": {
+        "nome": "Sarcofago di arnth churcles, da norcia, tomba lattanzi, 300-270 ac ca., nenfro.JPG",
+        "descricao": "Etruscan antiquities in the Altes Museum Berlin",
+        "licenca": "CC BY 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sarcofago_di_arnth_churcles%2C_da_norcia%2C_tomba_lattanzi%2C_300-270_ac_ca.%2C_nenfro.JPG/1280px-Sarcofago_di_arnth_churcles%2C_da_norcia%2C_tomba_lattanzi%2C_300-270_ac_ca.%2C_nenfro.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Sailko"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A heavy stone sarcophagus with a carved figure reclining on the lid, half-shrouded in the deep shadows of an underground vault, cold moonlight filtering through a crack in the ceiling., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "Se você pudesse traduzir apenas uma frase desse livro sagrado,",
+    "inicio": 63.46,
+    "fim": 67.74,
+    "duracao": 4.28,
+    "visual": {
+      "real": {
+        "nome": "Antefissa con testa di gorgone, tipo a nimbo campano, 525-500 ac ca., da cerveteri (MAN firenze).JPG",
+        "descricao": "Monsters Exhibition (Palazzo Massimo, Rome, 2014)",
+        "licenca": "CC BY 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Antefissa_con_testa_di_gorgone%2C_tipo_a_nimbo_campano%2C_525-500_ac_ca.%2C_da_cerveteri_%28MAN_firenze%29.JPG/1280px-Antefissa_con_testa_di_gorgone%2C_tipo_a_nimbo_campano%2C_525-500_ac_ca.%2C_da_cerveteri_%28MAN_firenze%29.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Sailko"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A terrifying terracotta Gorgon head with a wide grin and snakes for hair, used as an architectural ornament, looking down from a high temple roof against a stormy sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "o que esperaria encontrar escrito nas faixas daquela múmia?",
+    "inicio": 67.74,
+    "fim": 71.74,
+    "duracao": 4.0,
+    "visual": {
+      "real": {
+        "nome": "Etruscan Painting 1.jpg",
+        "descricao": "Etruscan Painting - Tomba dei Leopardi -  Tarquinia - Italia",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Etruscan_Painting_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "DesconhecidoUnknown author"
+      },
+      "ia": "Ancient Etruria and Ptolemaic Egypt, 8th Century BC to 1st Century BC, period-accurate clothing and technology. A vibrant ancient fresco of leopards and banqueters on a tomb wall, the colors still vivid after millennia, flickering torchlight creating the illusion that the figures are moving in the dark., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  }
+]

@@ -41,11 +41,17 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-21",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.201,
-    "atualizado": "2026-12-21 16:46:02"
+    "progresso": 1.0,
+    "atualizado": "2026-12-21 23:09:30"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Baychimo.jpg — Aldus Books London (Public domain)"
+  ],
+  "imagens_ia": 19,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261221T045415Z_pt.mp4",
+  "duracao_seg": 85.3
 }

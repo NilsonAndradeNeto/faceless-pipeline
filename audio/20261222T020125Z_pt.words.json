@@ -1,0 +1,827 @@
+[
+  {
+    "palavra": "Você",
+    "inicio": 0.0,
+    "fim": 0.35
+  },
+  {
+    "palavra": "consegue",
+    "inicio": 0.0,
+    "fim": 0.35
+  },
+  {
+    "palavra": "ler",
+    "inicio": 0.0,
+    "fim": 0.35
+  },
+  {
+    "palavra": "essa",
+    "inicio": 0.0,
+    "fim": 0.35
+  },
+  {
+    "palavra": "língua",
+    "inicio": 0.0,
+    "fim": 0.35
+  },
+  {
+    "palavra": "perfeitamente",
+    "inicio": 0.0,
+    "fim": 0.35
+  },
+  {
+    "palavra": "em",
+    "inicio": 0.14,
+    "fim": 0.36
+  },
+  {
+    "palavra": "voz",
+    "inicio": 0.5,
+    "fim": 0.96
+  },
+  {
+    "palavra": "alta,",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "mas",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "ninguém",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "no",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "planeta",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "sabe",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "o",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "que",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "você",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "está",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "dizendo.",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "Antes",
+    "inicio": 0.96,
+    "fim": 0.96
+  },
+  {
+    "palavra": "de",
+    "inicio": 0.96,
+    "fim": 1.02
+  },
+  {
+    "palavra": "Roma",
+    "inicio": 1.02,
+    "fim": 1.182
+  },
+  {
+    "palavra": "dominar",
+    "inicio": 1.182,
+    "fim": 1.344
+  },
+  {
+    "palavra": "tudo,",
+    "inicio": 1.344,
+    "fim": 1.505
+  },
+  {
+    "palavra": "os",
+    "inicio": 1.505,
+    "fim": 1.667
+  },
+  {
+    "palavra": "etruscos",
+    "inicio": 1.667,
+    "fim": 1.829
+  },
+  {
+    "palavra": "governavam",
+    "inicio": 1.829,
+    "fim": 1.991
+  },
+  {
+    "palavra": "a",
+    "inicio": 1.991,
+    "fim": 2.153
+  },
+  {
+    "palavra": "Itália.",
+    "inicio": 2.153,
+    "fim": 2.315
+  },
+  {
+    "palavra": "Eles",
+    "inicio": 2.315,
+    "fim": 2.476
+  },
+  {
+    "palavra": "deixaram",
+    "inicio": 2.476,
+    "fim": 2.638
+  },
+  {
+    "palavra": "milhares",
+    "inicio": 2.638,
+    "fim": 2.8
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.8,
+    "fim": 4.04
+  },
+  {
+    "palavra": "inscrições",
+    "inicio": 4.04,
+    "fim": 4.907
+  },
+  {
+    "palavra": "e,",
+    "inicio": 4.907,
+    "fim": 5.774
+  },
+  {
+    "palavra": "como",
+    "inicio": 5.774,
+    "fim": 6.641
+  },
+  {
+    "palavra": "usavam",
+    "inicio": 6.641,
+    "fim": 7.508
+  },
+  {
+    "palavra": "o",
+    "inicio": 7.508,
+    "fim": 8.375
+  },
+  {
+    "palavra": "alfabeto",
+    "inicio": 8.375,
+    "fim": 9.243
+  },
+  {
+    "palavra": "grego,",
+    "inicio": 9.243,
+    "fim": 10.11
+  },
+  {
+    "palavra": "nós",
+    "inicio": 10.11,
+    "fim": 10.977
+  },
+  {
+    "palavra": "conhecemos",
+    "inicio": 10.977,
+    "fim": 11.844
+  },
+  {
+    "palavra": "o",
+    "inicio": 11.844,
+    "fim": 12.711
+  },
+  {
+    "palavra": "som",
+    "inicio": 12.711,
+    "fim": 13.578
+  },
+  {
+    "palavra": "exato",
+    "inicio": 13.578,
+    "fim": 14.445
+  },
+  {
+    "palavra": "de",
+    "inicio": 14.445,
+    "fim": 15.312
+  },
+  {
+    "palavra": "cada",
+    "inicio": 15.312,
+    "fim": 16.179
+  },
+  {
+    "palavra": "letra.",
+    "inicio": 16.179,
+    "fim": 17.046
+  },
+  {
+    "palavra": "O",
+    "inicio": 17.046,
+    "fim": 17.914
+  },
+  {
+    "palavra": "problema?",
+    "inicio": 17.914,
+    "fim": 18.781
+  },
+  {
+    "palavra": "O",
+    "inicio": 18.781,
+    "fim": 19.648
+  },
+  {
+    "palavra": "etrusco",
+    "inicio": 19.648,
+    "fim": 20.515
+  },
+  {
+    "palavra": "não",
+    "inicio": 20.515,
+    "fim": 21.382
+  },
+  {
+    "palavra": "pertence",
+    "inicio": 21.382,
+    "fim": 22.249
+  },
+  {
+    "palavra": "ao",
+    "inicio": 22.249,
+    "fim": 23.116
+  },
+  {
+    "palavra": "tronco",
+    "inicio": 23.116,
+    "fim": 23.983
+  },
+  {
+    "palavra": "das",
+    "inicio": 23.983,
+    "fim": 24.85
+  },
+  {
+    "palavra": "línguas",
+    "inicio": 24.85,
+    "fim": 25.717
+  },
+  {
+    "palavra": "europeias.",
+    "inicio": 25.717,
+    "fim": 26.585
+  },
+  {
+    "palavra": "É",
+    "inicio": 26.585,
+    "fim": 27.452
+  },
+  {
+    "palavra": "um",
+    "inicio": 27.452,
+    "fim": 28.319
+  },
+  {
+    "palavra": "idioma",
+    "inicio": 28.319,
+    "fim": 29.186
+  },
+  {
+    "palavra": "isolado",
+    "inicio": 29.186,
+    "fim": 30.053
+  },
+  {
+    "palavra": "no",
+    "inicio": 30.053,
+    "fim": 30.92
+  },
+  {
+    "palavra": "tempo.",
+    "inicio": 30.92,
+    "fim": 30.94
+  },
+  {
+    "palavra": "Conforme",
+    "inicio": 30.94,
+    "fim": 31.34
+  },
+  {
+    "palavra": "o",
+    "inicio": 31.34,
+    "fim": 31.44
+  },
+  {
+    "palavra": "latim",
+    "inicio": 31.44,
+    "fim": 31.72
+  },
+  {
+    "palavra": "avançava,",
+    "inicio": 31.72,
+    "fim": 32.3
+  },
+  {
+    "palavra": "rituais",
+    "inicio": 32.3,
+    "fim": 32.94
+  },
+  {
+    "palavra": "sagrados",
+    "inicio": 32.94,
+    "fim": 33.4
+  },
+  {
+    "palavra": "de",
+    "inicio": 33.4,
+    "fim": 33.6
+  },
+  {
+    "palavra": "adivinhação",
+    "inicio": 33.6,
+    "fim": 34.34
+  },
+  {
+    "palavra": "e",
+    "inicio": 34.34,
+    "fim": 34.54
+  },
+  {
+    "palavra": "profecias",
+    "inicio": 34.54,
+    "fim": 35.04
+  },
+  {
+    "palavra": "sobre",
+    "inicio": 35.04,
+    "fim": 35.3
+  },
+  {
+    "palavra": "raios",
+    "inicio": 35.3,
+    "fim": 35.82
+  },
+  {
+    "palavra": "simplesmente",
+    "inicio": 35.82,
+    "fim": 36.42
+  },
+  {
+    "palavra": "viraram",
+    "inicio": 36.58,
+    "fim": 37
+  },
+  {
+    "palavra": "pó.",
+    "inicio": 37,
+    "fim": 37.26
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 37.26,
+    "fim": 38.58
+  },
+  {
+    "palavra": "um",
+    "inicio": 38.58,
+    "fim": 38.94
+  },
+  {
+    "palavra": "único",
+    "inicio": 38.94,
+    "fim": 39.32
+  },
+  {
+    "palavra": "texto",
+    "inicio": 39.32,
+    "fim": 39.7
+  },
+  {
+    "palavra": "longo",
+    "inicio": 39.7,
+    "fim": 40.06
+  },
+  {
+    "palavra": "conseguiu",
+    "inicio": 40.06,
+    "fim": 40.54
+  },
+  {
+    "palavra": "atravessar",
+    "inicio": 40.54,
+    "fim": 41.08
+  },
+  {
+    "palavra": "dois",
+    "inicio": 41.08,
+    "fim": 41.48
+  },
+  {
+    "palavra": "milênios",
+    "inicio": 41.48,
+    "fim": 41.96
+  },
+  {
+    "palavra": "de",
+    "inicio": 41.96,
+    "fim": 42.14
+  },
+  {
+    "palavra": "um",
+    "inicio": 42.14,
+    "fim": 42.26
+  },
+  {
+    "palavra": "jeito",
+    "inicio": 42.26,
+    "fim": 42.48
+  },
+  {
+    "palavra": "bizarro.",
+    "inicio": 42.48,
+    "fim": 43.18
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 43.18,
+    "fim": 44.06
+  },
+  {
+    "palavra": "não",
+    "inicio": 44.06,
+    "fim": 44.2
+  },
+  {
+    "palavra": "foi",
+    "inicio": 44.2,
+    "fim": 44.44
+  },
+  {
+    "palavra": "guardado",
+    "inicio": 44.44,
+    "fim": 44.88
+  },
+  {
+    "palavra": "em",
+    "inicio": 44.88,
+    "fim": 45.02
+  },
+  {
+    "palavra": "uma",
+    "inicio": 45.02,
+    "fim": 45.16
+  },
+  {
+    "palavra": "biblioteca.",
+    "inicio": 45.16,
+    "fim": 45.8
+  },
+  {
+    "palavra": "O",
+    "inicio": 45.8,
+    "fim": 46.52
+  },
+  {
+    "palavra": "livro",
+    "inicio": 46.52,
+    "fim": 46.74
+  },
+  {
+    "palavra": "foi",
+    "inicio": 46.74,
+    "fim": 47.06
+  },
+  {
+    "palavra": "rasgado",
+    "inicio": 47.06,
+    "fim": 47.42
+  },
+  {
+    "palavra": "em",
+    "inicio": 47.42,
+    "fim": 47.62
+  },
+  {
+    "palavra": "faixas",
+    "inicio": 47.62,
+    "fim": 48.04
+  },
+  {
+    "palavra": "de",
+    "inicio": 48.04,
+    "fim": 48.2
+  },
+  {
+    "palavra": "linho",
+    "inicio": 48.2,
+    "fim": 48.46
+  },
+  {
+    "palavra": "para",
+    "inicio": 48.46,
+    "fim": 48.76
+  },
+  {
+    "palavra": "enrolar",
+    "inicio": 48.76,
+    "fim": 49.12
+  },
+  {
+    "palavra": "o",
+    "inicio": 49.12,
+    "fim": 49.28
+  },
+  {
+    "palavra": "cadáver",
+    "inicio": 49.26,
+    "fim": 49.74
+  },
+  {
+    "palavra": "de",
+    "inicio": 49.74,
+    "fim": 49.92
+  },
+  {
+    "palavra": "uma",
+    "inicio": 49.92,
+    "fim": 50.1
+  },
+  {
+    "palavra": "múmia",
+    "inicio": 50.1,
+    "fim": 50.52
+  },
+  {
+    "palavra": "no",
+    "inicio": 50.52,
+    "fim": 50.72
+  },
+  {
+    "palavra": "Egito.",
+    "inicio": 50.72,
+    "fim": 51.1
+  },
+  {
+    "palavra": "Foram",
+    "inicio": 51.1,
+    "fim": 52.08
+  },
+  {
+    "palavra": "as",
+    "inicio": 52.08,
+    "fim": 52.26
+  },
+  {
+    "palavra": "ataduras",
+    "inicio": 52.26,
+    "fim": 52.86
+  },
+  {
+    "palavra": "de",
+    "inicio": 52.86,
+    "fim": 53.04
+  },
+  {
+    "palavra": "um",
+    "inicio": 53.04,
+    "fim": 53.2
+  },
+  {
+    "palavra": "morto",
+    "inicio": 53.2,
+    "fim": 53.54
+  },
+  {
+    "palavra": "que",
+    "inicio": 53.54,
+    "fim": 53.8
+  },
+  {
+    "palavra": "preservaram",
+    "inicio": 53.8,
+    "fim": 54.32
+  },
+  {
+    "palavra": "as",
+    "inicio": 54.32,
+    "fim": 54.46
+  },
+  {
+    "palavra": "palavras",
+    "inicio": 54.46,
+    "fim": 54.94
+  },
+  {
+    "palavra": "dessa",
+    "inicio": 54.94,
+    "fim": 55.24
+  },
+  {
+    "palavra": "civilização",
+    "inicio": 55.24,
+    "fim": 55.84
+  },
+  {
+    "palavra": "perdida.",
+    "inicio": 55.84,
+    "fim": 56.66
+  },
+  {
+    "palavra": "Hoje,",
+    "inicio": 56.66,
+    "fim": 57.56
+  },
+  {
+    "palavra": "nós",
+    "inicio": 57.56,
+    "fim": 57.88
+  },
+  {
+    "palavra": "conseguimos",
+    "inicio": 57.88,
+    "fim": 58.34
+  },
+  {
+    "palavra": "falar",
+    "inicio": 58.34,
+    "fim": 58.62
+  },
+  {
+    "palavra": "o",
+    "inicio": 58.62,
+    "fim": 58.82
+  },
+  {
+    "palavra": "que",
+    "inicio": 58.82,
+    "fim": 58.9
+  },
+  {
+    "palavra": "eles",
+    "inicio": 58.9,
+    "fim": 59.02
+  },
+  {
+    "palavra": "escreveram,",
+    "inicio": 59.02,
+    "fim": 60.08
+  },
+  {
+    "palavra": "mas",
+    "inicio": 60.08,
+    "fim": 60.16
+  },
+  {
+    "palavra": "a",
+    "inicio": 60.16,
+    "fim": 60.28
+  },
+  {
+    "palavra": "mensagem",
+    "inicio": 60.28,
+    "fim": 60.72
+  },
+  {
+    "palavra": "real",
+    "inicio": 60.72,
+    "fim": 61.06
+  },
+  {
+    "palavra": "continua",
+    "inicio": 61.06,
+    "fim": 61.58
+  },
+  {
+    "palavra": "sepultada",
+    "inicio": 61.22,
+    "fim": 62.42
+  },
+  {
+    "palavra": "na",
+    "inicio": 62.42,
+    "fim": 62.56
+  },
+  {
+    "palavra": "escuridão.",
+    "inicio": 62.56,
+    "fim": 63.46
+  },
+  {
+    "palavra": "Se",
+    "inicio": 63.46,
+    "fim": 64.12
+  },
+  {
+    "palavra": "você",
+    "inicio": 64.12,
+    "fim": 64.3
+  },
+  {
+    "palavra": "pudesse",
+    "inicio": 64.3,
+    "fim": 64.66
+  },
+  {
+    "palavra": "traduzir",
+    "inicio": 64.66,
+    "fim": 65.22
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 65.22,
+    "fim": 65.56
+  },
+  {
+    "palavra": "uma",
+    "inicio": 65.56,
+    "fim": 66.02
+  },
+  {
+    "palavra": "frase",
+    "inicio": 66.02,
+    "fim": 66.42
+  },
+  {
+    "palavra": "desse",
+    "inicio": 66.42,
+    "fim": 66.76
+  },
+  {
+    "palavra": "livro",
+    "inicio": 66.76,
+    "fim": 66.98
+  },
+  {
+    "palavra": "sagrado,",
+    "inicio": 66.98,
+    "fim": 67.74
+  },
+  {
+    "palavra": "o",
+    "inicio": 67.74,
+    "fim": 68.22
+  },
+  {
+    "palavra": "que",
+    "inicio": 68.22,
+    "fim": 68.36
+  },
+  {
+    "palavra": "esperaria",
+    "inicio": 68.36,
+    "fim": 68.8
+  },
+  {
+    "palavra": "encontrar",
+    "inicio": 68.42,
+    "fim": 69.26
+  },
+  {
+    "palavra": "escrito",
+    "inicio": 69.26,
+    "fim": 69.7
+  },
+  {
+    "palavra": "nas",
+    "inicio": 69.7,
+    "fim": 70.04
+  },
+  {
+    "palavra": "faixas",
+    "inicio": 70.04,
+    "fim": 70.44
+  },
+  {
+    "palavra": "daquela",
+    "inicio": 70.44,
+    "fim": 70.72
+  },
+  {
+    "palavra": "múmia?",
+    "inicio": 70.72,
+    "fim": 71.14
+  }
+]
