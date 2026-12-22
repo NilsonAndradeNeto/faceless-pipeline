@@ -1,0 +1,52 @@
+{
+  "id": "20261221T045613Z_en",
+  "lang": "en",
+  "tema": "Percy Fawcett and the Lost City of Z",
+  "titulo": "The Explorer Who Sent a Compass From Beyond",
+  "hook": "A woman walked into London holding a brass compass—a compass her husband swore would only return if he reached a lost golden city.",
+  "descricao": "Percy Fawcett walked into the Amazon searching for the Lost City of Z and was never seen again. Do you believe he actually found the city before he disappeared?",
+  "hashtags": [
+    "percyfawcett",
+    "lostcityofz",
+    "amazonmysteries",
+    "historymysteries",
+    "truehistory",
+    "unsolvedmysteries"
+  ],
+  "palavras": 176,
+  "caracteres": 1031,
+  "notas_editor_antes": {
+    "gancho": 5,
+    "ritmo": 6,
+    "viradas": 6,
+    "climax": 5,
+    "final": 6
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [
+      "Deep in the river basin, a tribe surrounded them."
+    ],
+    "confianca": "media"
+  },
+  "versoes": {
+    "rascunho": "In 1923, a father and son walked into the Amazon and vanished. They searched for a golden city, but what found them was darker. Major Percy Fawcett was obsessed with a lost civilization he called Z. He survived chlorine gas in World War One trenches. Yet the green canopy kept pulling him back. He took his eldest son Jack and left everything behind. Fawcett showed a brass compass to the geographical society trustees. He promised to send it back only when he reached Z. They marched light into the jungle for a three-year trek. Deep in the river basin, a tribe surrounded them. The natives claimed the Englishmen's spirits belonged somewhere else. They drugged both men during a ritual and carried them into darkness. Neither man ever returned. Over a hundred people vanished over the years searching for Fawcett. Then, his wife walked into London holding that promised compass. She insisted her husband was still alive among the trees. Did Percy Fawcett actually find Z, or did the jungle claim him?",
+    "editado": "A woman walked into London holding a brass compass—a compass her husband swore would only return if he reached a lost golden city. In 1923, Major Percy Fawcett survived chlorine gas in World War One trenches, yet he was obsessed with a lost civilization he called Z. He took his eldest son Jack and left everything behind, marching light into the green canopy for a three-year trek. Fawcett had shown that brass compass to geographical society trustees, promising to send it back only when he reached Z. Deep in the river basin, a tribe surrounded them. The natives claimed the Englishmen's spirits belonged somewhere else. They drugged both men during a ritual and carried them into darkness. Neither man ever returned. Over a hundred people vanished over the years searching for Fawcett. Then, his wife walked into London holding that promised compass, insisting her husband was still alive among the trees. If he promised to send it back only upon reaching Z... did Percy Fawcett actually find it, or did the jungle claim them?"
+  },
+  "fontes": [
+    {
+      "titulo": "The Lost City of Z (film)",
+      "url": "https://en.wikipedia.org/wiki/The_Lost_City_of_Z_(film)"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-22",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.18,
+    "atualizado": "2026-12-22 14:35:39"
+  },
+  "voz": "gemini"
+}

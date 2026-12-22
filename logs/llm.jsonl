@@ -625,3 +625,9 @@
 {"ts": "2026-12-22T05:42:22", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 5332, "tokens_saida": 427, "custo_usd": 0.0, "segundos": 9.4}
 {"ts": "2026-12-22T05:43:00", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 549, "tokens_saida": 330, "custo_usd": 0.0, "segundos": 37.4}
 {"ts": "2026-12-22T05:43:24", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 5221, "tokens_saida": 949, "custo_usd": 0.0, "segundos": 9.0}
+{"ts": "2026-12-22T14:28:47", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "roteiro", "tokens_entrada": 3031, "tokens_saida": 319, "custo_usd": 0.0, "segundos": 35.7}
+{"ts": "2026-12-22T14:29:31", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "critica", "tokens_entrada": 454, "tokens_saida": 271, "custo_usd": 0.0, "segundos": 44.6}
+{"ts": "2026-12-22T14:31:10", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "provas", "tokens_entrada": 2860, "tokens_saida": 826, "custo_usd": 0.0, "segundos": 8.1}
+{"ts": "2026-12-22T14:32:48", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "correcao", "tokens_entrada": 2721, "tokens_saida": 221, "custo_usd": 0.0, "segundos": 8.8}
+{"ts": "2026-12-22T14:33:37", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2862, "tokens_saida": 795, "custo_usd": 0.0, "segundos": 49.0}
+{"ts": "2026-12-22T14:35:38", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "visual", "tokens_entrada": 818, "tokens_saida": 1064, "custo_usd": 0.0, "segundos": 11.5}

@@ -1,3 +1,14 @@
 {
-  "data": "2026-12-22"
+  "data": "2026-12-22",
+  "pt": {
+    "script": null,
+    "motivo": "nenhum roteiro válido na fila",
+    "posts": {}
+  },
+  "en": {
+    "script": "20261221T045613Z_en",
+    "titulo": "The Explorer Who Sent a Compass From Beyond",
+    "aprovacao": "automatica",
+    "posts": {}
+  }
 }

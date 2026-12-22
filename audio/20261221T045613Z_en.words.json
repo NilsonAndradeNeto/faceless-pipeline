@@ -1,0 +1,882 @@
+[
+  {
+    "palavra": "A",
+    "inicio": 0.15,
+    "fim": 0.27
+  },
+  {
+    "palavra": "woman",
+    "inicio": 0.27,
+    "fim": 0.49
+  },
+  {
+    "palavra": "walked",
+    "inicio": 0.49,
+    "fim": 0.91
+  },
+  {
+    "palavra": "into",
+    "inicio": 0.91,
+    "fim": 1.17
+  },
+  {
+    "palavra": "London",
+    "inicio": 1.17,
+    "fim": 1.45
+  },
+  {
+    "palavra": "holding",
+    "inicio": 1.45,
+    "fim": 1.83
+  },
+  {
+    "palavra": "a",
+    "inicio": 1.83,
+    "fim": 2.05
+  },
+  {
+    "palavra": "brass",
+    "inicio": 2.05,
+    "fim": 2.31
+  },
+  {
+    "palavra": "compass—a",
+    "inicio": 2.31,
+    "fim": 3.59
+  },
+  {
+    "palavra": "compass",
+    "inicio": 3.59,
+    "fim": 3.85
+  },
+  {
+    "palavra": "her",
+    "inicio": 3.85,
+    "fim": 4.05
+  },
+  {
+    "palavra": "husband",
+    "inicio": 4.05,
+    "fim": 4.39
+  },
+  {
+    "palavra": "swore",
+    "inicio": 4.39,
+    "fim": 4.89
+  },
+  {
+    "palavra": "would",
+    "inicio": 4.89,
+    "fim": 5.11
+  },
+  {
+    "palavra": "only",
+    "inicio": 5.11,
+    "fim": 5.39
+  },
+  {
+    "palavra": "return",
+    "inicio": 5.39,
+    "fim": 5.73
+  },
+  {
+    "palavra": "if",
+    "inicio": 5.73,
+    "fim": 6.03
+  },
+  {
+    "palavra": "he",
+    "inicio": 6.03,
+    "fim": 6.13
+  },
+  {
+    "palavra": "reached",
+    "inicio": 6.13,
+    "fim": 6.43
+  },
+  {
+    "palavra": "a",
+    "inicio": 6.43,
+    "fim": 6.65
+  },
+  {
+    "palavra": "lost",
+    "inicio": 6.65,
+    "fim": 6.99
+  },
+  {
+    "palavra": "golden",
+    "inicio": 6.99,
+    "fim": 7.31
+  },
+  {
+    "palavra": "city.",
+    "inicio": 7.31,
+    "fim": 7.75
+  },
+  {
+    "palavra": "In",
+    "inicio": 8.83,
+    "fim": 9.01
+  },
+  {
+    "palavra": "1923,",
+    "inicio": 9.01,
+    "fim": 9.87
+  },
+  {
+    "palavra": "Major",
+    "inicio": 9.87,
+    "fim": 10.61
+  },
+  {
+    "palavra": "Percy",
+    "inicio": 10.61,
+    "fim": 11.03
+  },
+  {
+    "palavra": "Fawcett",
+    "inicio": 11.03,
+    "fim": 11.47
+  },
+  {
+    "palavra": "survived",
+    "inicio": 11.47,
+    "fim": 11.83
+  },
+  {
+    "palavra": "chlorine",
+    "inicio": 11.83,
+    "fim": 12.19
+  },
+  {
+    "palavra": "gas",
+    "inicio": 12.19,
+    "fim": 12.57
+  },
+  {
+    "palavra": "in",
+    "inicio": 12.57,
+    "fim": 12.75
+  },
+  {
+    "palavra": "World",
+    "inicio": 12.75,
+    "fim": 12.95
+  },
+  {
+    "palavra": "War",
+    "inicio": 12.95,
+    "fim": 13.09
+  },
+  {
+    "palavra": "One",
+    "inicio": 13.09,
+    "fim": 13.27
+  },
+  {
+    "palavra": "trenches,",
+    "inicio": 13.27,
+    "fim": 13.91
+  },
+  {
+    "palavra": "yet",
+    "inicio": 14.27,
+    "fim": 14.51
+  },
+  {
+    "palavra": "he",
+    "inicio": 14.51,
+    "fim": 14.69
+  },
+  {
+    "palavra": "was",
+    "inicio": 14.69,
+    "fim": 14.85
+  },
+  {
+    "palavra": "obsessed",
+    "inicio": 14.85,
+    "fim": 15.29
+  },
+  {
+    "palavra": "with",
+    "inicio": 15.29,
+    "fim": 15.63
+  },
+  {
+    "palavra": "a",
+    "inicio": 15.63,
+    "fim": 15.79
+  },
+  {
+    "palavra": "lost",
+    "inicio": 15.79,
+    "fim": 16.09
+  },
+  {
+    "palavra": "civilization",
+    "inicio": 16.09,
+    "fim": 16.55
+  },
+  {
+    "palavra": "he",
+    "inicio": 16.55,
+    "fim": 17.01
+  },
+  {
+    "palavra": "called",
+    "inicio": 17.01,
+    "fim": 17.33
+  },
+  {
+    "palavra": "Z.",
+    "inicio": 17.33,
+    "fim": 17.59
+  },
+  {
+    "palavra": "He",
+    "inicio": 17.13,
+    "fim": 18.57
+  },
+  {
+    "palavra": "took",
+    "inicio": 18.57,
+    "fim": 18.77
+  },
+  {
+    "palavra": "his",
+    "inicio": 18.77,
+    "fim": 18.91
+  },
+  {
+    "palavra": "eldest",
+    "inicio": 18.91,
+    "fim": 19.19
+  },
+  {
+    "palavra": "son",
+    "inicio": 19.19,
+    "fim": 19.47
+  },
+  {
+    "palavra": "Jack",
+    "inicio": 19.47,
+    "fim": 19.71
+  },
+  {
+    "palavra": "and",
+    "inicio": 19.71,
+    "fim": 20.13
+  },
+  {
+    "palavra": "left",
+    "inicio": 20.13,
+    "fim": 20.29
+  },
+  {
+    "palavra": "everything",
+    "inicio": 20.29,
+    "fim": 20.75
+  },
+  {
+    "palavra": "behind,",
+    "inicio": 20.75,
+    "fim": 21.49
+  },
+  {
+    "palavra": "marching",
+    "inicio": 21.67,
+    "fim": 21.97
+  },
+  {
+    "palavra": "light",
+    "inicio": 21.97,
+    "fim": 22.29
+  },
+  {
+    "palavra": "into",
+    "inicio": 22.29,
+    "fim": 22.53
+  },
+  {
+    "palavra": "the",
+    "inicio": 22.53,
+    "fim": 22.67
+  },
+  {
+    "palavra": "green",
+    "inicio": 22.67,
+    "fim": 22.89
+  },
+  {
+    "palavra": "canopy",
+    "inicio": 22.89,
+    "fim": 23.25
+  },
+  {
+    "palavra": "for",
+    "inicio": 23.25,
+    "fim": 23.53
+  },
+  {
+    "palavra": "a",
+    "inicio": 23.53,
+    "fim": 23.67
+  },
+  {
+    "palavra": "three-year",
+    "inicio": 23.67,
+    "fim": 24.21
+  },
+  {
+    "palavra": "trek.",
+    "inicio": 24.21,
+    "fim": 24.85
+  },
+  {
+    "palavra": "Fawcett",
+    "inicio": 25.83,
+    "fim": 26.13
+  },
+  {
+    "palavra": "had",
+    "inicio": 26.13,
+    "fim": 26.31
+  },
+  {
+    "palavra": "shown",
+    "inicio": 26.31,
+    "fim": 26.55
+  },
+  {
+    "palavra": "that",
+    "inicio": 26.55,
+    "fim": 26.81
+  },
+  {
+    "palavra": "brass",
+    "inicio": 26.81,
+    "fim": 27.05
+  },
+  {
+    "palavra": "compass",
+    "inicio": 27.05,
+    "fim": 27.35
+  },
+  {
+    "palavra": "to",
+    "inicio": 27.35,
+    "fim": 27.59
+  },
+  {
+    "palavra": "geographical",
+    "inicio": 27.59,
+    "fim": 27.87
+  },
+  {
+    "palavra": "society",
+    "inicio": 27.87,
+    "fim": 28.55
+  },
+  {
+    "palavra": "trustees,",
+    "inicio": 28.55,
+    "fim": 29.39
+  },
+  {
+    "palavra": "promising",
+    "inicio": 29.73,
+    "fim": 29.97
+  },
+  {
+    "palavra": "to",
+    "inicio": 29.97,
+    "fim": 30.27
+  },
+  {
+    "palavra": "send",
+    "inicio": 30.27,
+    "fim": 30.47
+  },
+  {
+    "palavra": "it",
+    "inicio": 30.47,
+    "fim": 30.61
+  },
+  {
+    "palavra": "back",
+    "inicio": 30.61,
+    "fim": 30.83
+  },
+  {
+    "palavra": "only",
+    "inicio": 30.83,
+    "fim": 31.21
+  },
+  {
+    "palavra": "when",
+    "inicio": 31.21,
+    "fim": 31.47
+  },
+  {
+    "palavra": "he",
+    "inicio": 31.47,
+    "fim": 31.57
+  },
+  {
+    "palavra": "reached",
+    "inicio": 31.57,
+    "fim": 31.93
+  },
+  {
+    "palavra": "Z.",
+    "inicio": 31.93,
+    "fim": 32.41
+  },
+  {
+    "palavra": "Deep",
+    "inicio": 33.11,
+    "fim": 33.29
+  },
+  {
+    "palavra": "in",
+    "inicio": 33.29,
+    "fim": 33.49
+  },
+  {
+    "palavra": "the",
+    "inicio": 33.49,
+    "fim": 33.55
+  },
+  {
+    "palavra": "river",
+    "inicio": 33.55,
+    "fim": 33.75
+  },
+  {
+    "palavra": "basin,",
+    "inicio": 33.75,
+    "fim": 34.03
+  },
+  {
+    "palavra": "a",
+    "inicio": 34.03,
+    "fim": 34.59
+  },
+  {
+    "palavra": "tribe",
+    "inicio": 34.59,
+    "fim": 34.87
+  },
+  {
+    "palavra": "surrounded",
+    "inicio": 34.87,
+    "fim": 35.29
+  },
+  {
+    "palavra": "them.",
+    "inicio": 35.29,
+    "fim": 35.59
+  },
+  {
+    "palavra": "The",
+    "inicio": 36.13,
+    "fim": 36.29
+  },
+  {
+    "palavra": "natives",
+    "inicio": 36.29,
+    "fim": 36.51
+  },
+  {
+    "palavra": "claimed",
+    "inicio": 36.51,
+    "fim": 36.93
+  },
+  {
+    "palavra": "the",
+    "inicio": 36.93,
+    "fim": 37.13
+  },
+  {
+    "palavra": "Englishmen's",
+    "inicio": 37.13,
+    "fim": 37.61
+  },
+  {
+    "palavra": "spirits",
+    "inicio": 37.61,
+    "fim": 37.85
+  },
+  {
+    "palavra": "belonged",
+    "inicio": 37.85,
+    "fim": 38.27
+  },
+  {
+    "palavra": "somewhere",
+    "inicio": 38.27,
+    "fim": 38.63
+  },
+  {
+    "palavra": "else.",
+    "inicio": 38.63,
+    "fim": 39.01
+  },
+  {
+    "palavra": "They",
+    "inicio": 39.71,
+    "fim": 39.87
+  },
+  {
+    "palavra": "drugged",
+    "inicio": 39.87,
+    "fim": 40.21
+  },
+  {
+    "palavra": "both",
+    "inicio": 40.21,
+    "fim": 40.43
+  },
+  {
+    "palavra": "men",
+    "inicio": 40.43,
+    "fim": 40.63
+  },
+  {
+    "palavra": "during",
+    "inicio": 40.63,
+    "fim": 40.83
+  },
+  {
+    "palavra": "a",
+    "inicio": 40.83,
+    "fim": 40.99
+  },
+  {
+    "palavra": "ritual",
+    "inicio": 40.99,
+    "fim": 41.21
+  },
+  {
+    "palavra": "and",
+    "inicio": 41.21,
+    "fim": 41.55
+  },
+  {
+    "palavra": "carried",
+    "inicio": 41.55,
+    "fim": 41.87
+  },
+  {
+    "palavra": "them",
+    "inicio": 41.87,
+    "fim": 41.99
+  },
+  {
+    "palavra": "into",
+    "inicio": 41.99,
+    "fim": 42.15
+  },
+  {
+    "palavra": "darkness.",
+    "inicio": 42.15,
+    "fim": 42.45
+  },
+  {
+    "palavra": "Neither",
+    "inicio": 43.31,
+    "fim": 43.57
+  },
+  {
+    "palavra": "man",
+    "inicio": 43.57,
+    "fim": 43.91
+  },
+  {
+    "palavra": "ever",
+    "inicio": 43.91,
+    "fim": 44.29
+  },
+  {
+    "palavra": "returned.",
+    "inicio": 44.29,
+    "fim": 44.69
+  },
+  {
+    "palavra": "Over",
+    "inicio": 45.47,
+    "fim": 45.67
+  },
+  {
+    "palavra": "a",
+    "inicio": 45.67,
+    "fim": 45.79
+  },
+  {
+    "palavra": "hundred",
+    "inicio": 45.79,
+    "fim": 46.03
+  },
+  {
+    "palavra": "people",
+    "inicio": 46.03,
+    "fim": 46.37
+  },
+  {
+    "palavra": "were",
+    "inicio": 46.37,
+    "fim": 46.55
+  },
+  {
+    "palavra": "sent",
+    "inicio": 46.55,
+    "fim": 46.71
+  },
+  {
+    "palavra": "to",
+    "inicio": 46.71,
+    "fim": 46.85
+  },
+  {
+    "palavra": "search",
+    "inicio": 46.85,
+    "fim": 47.07
+  },
+  {
+    "palavra": "for",
+    "inicio": 47.07,
+    "fim": 47.29
+  },
+  {
+    "palavra": "Fawcett",
+    "inicio": 47.29,
+    "fim": 47.57
+  },
+  {
+    "palavra": "over",
+    "inicio": 47.57,
+    "fim": 47.79
+  },
+  {
+    "palavra": "the",
+    "inicio": 47.79,
+    "fim": 47.93
+  },
+  {
+    "palavra": "years.",
+    "inicio": 47.93,
+    "fim": 48.19
+  },
+  {
+    "palavra": "Then,",
+    "inicio": 49.43,
+    "fim": 49.73
+  },
+  {
+    "palavra": "his",
+    "inicio": 49.73,
+    "fim": 50.21
+  },
+  {
+    "palavra": "wife",
+    "inicio": 50.21,
+    "fim": 50.43
+  },
+  {
+    "palavra": "walked",
+    "inicio": 50.43,
+    "fim": 50.77
+  },
+  {
+    "palavra": "into",
+    "inicio": 50.77,
+    "fim": 50.97
+  },
+  {
+    "palavra": "London",
+    "inicio": 50.97,
+    "fim": 51.25
+  },
+  {
+    "palavra": "holding",
+    "inicio": 51.25,
+    "fim": 51.73
+  },
+  {
+    "palavra": "that",
+    "inicio": 51.73,
+    "fim": 51.99
+  },
+  {
+    "palavra": "promised",
+    "inicio": 51.99,
+    "fim": 52.31
+  },
+  {
+    "palavra": "compass,",
+    "inicio": 52.31,
+    "fim": 53.11
+  },
+  {
+    "palavra": "insisting",
+    "inicio": 53.37,
+    "fim": 53.71
+  },
+  {
+    "palavra": "her",
+    "inicio": 53.71,
+    "fim": 53.81
+  },
+  {
+    "palavra": "husband",
+    "inicio": 53.81,
+    "fim": 54.09
+  },
+  {
+    "palavra": "was",
+    "inicio": 54.09,
+    "fim": 54.31
+  },
+  {
+    "palavra": "still",
+    "inicio": 54.31,
+    "fim": 54.49
+  },
+  {
+    "palavra": "alive",
+    "inicio": 54.49,
+    "fim": 54.85
+  },
+  {
+    "palavra": "among",
+    "inicio": 54.85,
+    "fim": 55.07
+  },
+  {
+    "palavra": "the",
+    "inicio": 55.07,
+    "fim": 55.25
+  },
+  {
+    "palavra": "trees.",
+    "inicio": 55.25,
+    "fim": 55.97
+  },
+  {
+    "palavra": "If",
+    "inicio": 56.31,
+    "fim": 56.63
+  },
+  {
+    "palavra": "he",
+    "inicio": 56.63,
+    "fim": 56.71
+  },
+  {
+    "palavra": "promised",
+    "inicio": 56.71,
+    "fim": 57.03
+  },
+  {
+    "palavra": "to",
+    "inicio": 57.03,
+    "fim": 57.19
+  },
+  {
+    "palavra": "send",
+    "inicio": 57.19,
+    "fim": 57.33
+  },
+  {
+    "palavra": "it",
+    "inicio": 57.33,
+    "fim": 57.45
+  },
+  {
+    "palavra": "back",
+    "inicio": 57.45,
+    "fim": 57.61
+  },
+  {
+    "palavra": "only",
+    "inicio": 57.61,
+    "fim": 57.99
+  },
+  {
+    "palavra": "upon",
+    "inicio": 57.99,
+    "fim": 58.27
+  },
+  {
+    "palavra": "reaching",
+    "inicio": 58.27,
+    "fim": 58.63
+  },
+  {
+    "palavra": "Z...",
+    "inicio": 58.63,
+    "fim": 59.19
+  },
+  {
+    "palavra": "did",
+    "inicio": 59.75,
+    "fim": 60.01
+  },
+  {
+    "palavra": "Percy",
+    "inicio": 60.01,
+    "fim": 60.33
+  },
+  {
+    "palavra": "Fawcett",
+    "inicio": 60.33,
+    "fim": 60.71
+  },
+  {
+    "palavra": "actually",
+    "inicio": 60.71,
+    "fim": 61.13
+  },
+  {
+    "palavra": "find",
+    "inicio": 61.13,
+    "fim": 61.41
+  },
+  {
+    "palavra": "it,",
+    "inicio": 61.41,
+    "fim": 61.73
+  },
+  {
+    "palavra": "or",
+    "inicio": 61.79,
+    "fim": 62.43
+  },
+  {
+    "palavra": "did",
+    "inicio": 62.43,
+    "fim": 62.59
+  },
+  {
+    "palavra": "the",
+    "inicio": 62.59,
+    "fim": 62.71
+  },
+  {
+    "palavra": "jungle",
+    "inicio": 62.71,
+    "fim": 62.99
+  },
+  {
+    "palavra": "claim",
+    "inicio": 62.99,
+    "fim": 63.45
+  },
+  {
+    "palavra": "them?",
+    "inicio": 63.45,
+    "fim": 63.73
+  }
+]
