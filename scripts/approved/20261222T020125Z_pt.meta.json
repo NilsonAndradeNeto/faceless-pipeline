@@ -46,11 +46,27 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-21",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.1,
-    "atualizado": "2026-12-22 19:52:41"
+    "progresso": 1.0,
+    "atualizado": "2026-12-23 00:34:26"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "0 Couronne et bijoux étrusque de Vulci - Museo Gregoriano Etrusco.JPG — Jean-Pol GRANDMONT (CC BY-SA 3.0)",
+    "Antefissa con testa di gorgone, tipo a nimbo campano, 525-500 ac ca., da cerveteri (MAN firenze).JPG — Sailko (CC BY 3.0)",
+    "British Museum Etruscan bronze dedication to Culsans.jpg — BabelStone (CC BY-SA 3.0)",
+    "Canopo da chiusi, 600-550 ac. ca. 04.JPG — Sailko (CC BY 3.0)",
+    "Carrello di bronzo con animali uomini, armati e contadini, 720-700 ac ca. 03.jpg — Sailko (CC BY-SA 4.0)",
+    "Cerveteri, necropoli della banditaccia, via sepolcrale principale, 01.jpg — Sailko (CC BY 3.0)",
+    "Dedication Dioskouroi Met L.2008.1.1.jpg — Marie-Lan Nguyen (CC BY 2.5)",
+    "Etruscan - Hydria with Lid - Walters 48436, 48437, 48438 - Profile Group.jpg — Anónimo (Categoria:Etruscos)Unknown author (Public domain)",
+    "Lamine d'oro in lingua etrusca e fenicia con dedica di un luogo sacro a pyrgi.jpg — Sailko (CC BY-SA 4.0)",
+    "Perugia, Museo archeologico Nazionale dell'Umbria, cippo di Perugia.jpg — SBAUmbria (CC BY-SA 3.0)",
+    "Sarcofago di arnth churcles, da norcia, tomba lattanzi, 300-270 ac ca., nenfro.JPG — Sailko (CC BY 3.0)"
+  ],
+  "imagens_ia": 6,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261222T020125Z_pt.mp4",
+  "duracao_seg": 71.7
 }

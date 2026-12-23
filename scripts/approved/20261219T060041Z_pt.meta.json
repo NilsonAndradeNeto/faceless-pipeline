@@ -44,11 +44,20 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-20",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.1,
-    "atualizado": "2026-12-22 19:52:41"
+    "progresso": 1.0,
+    "atualizado": "2026-12-23 00:22:30"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Göbekli Tepe Pillar.JPG — Zhengan (CC BY-SA 4.0)",
+    "Göbekli Tepe, Urfa.jpg — Teomancimit (CC BY-SA 3.0)",
+    "Göbeklitepe Building C 5372 (cropped).jpg — Dosseman (CC BY-SA 4.0)",
+    "Klaus Schmidt Monumento 2014 5.jpg — Ordercrazy (CC0)"
+  ],
+  "imagens_ia": 14,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261219T060041Z_pt.mp4",
+  "duracao_seg": 83.9
 }

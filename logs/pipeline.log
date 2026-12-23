@@ -1,188 +1,3 @@
-17:45:36 [broll] INFO: Cena 10 (3.9s): ia        Ferramentas de pedra foram abandonadas no chão de uma hora p
-17:45:37 [broll] INFO: Cena 11 (5.5s): wikimedia e trezentos e noventa e quatro moais continuam por lá em dif
-17:45:46 [broll] INFO: Cena 12 (6.3s): ia        Sem instrumentos de metal ou animais, como você acha que ped
-17:45:46 [video_builder] INFO: Cena 1/12 (imagem, 5.3s)
-17:45:47 [video_builder] INFO: Encoder: x264
-17:45:55 [video_builder] INFO: Cena 2/12 (imagem, 5.6s)
-17:46:03 [video_builder] INFO: Cena 3/12 (imagem, 5.2s)
-17:46:11 [video_builder] INFO: Cena 4/12 (imagem, 5.5s)
-17:46:18 [video_builder] INFO: Cena 5/12 (imagem, 5.0s)
-17:46:25 [video_builder] INFO: Cena 6/12 (imagem, 5.7s)
-17:46:34 [video_builder] INFO: Cena 7/12 (imagem, 4.4s)
-17:46:40 [video_builder] INFO: Cena 8/12 (imagem, 3.8s)
-17:46:46 [video_builder] INFO: Cena 9/12 (imagem, 2.9s)
-17:46:51 [video_builder] INFO: Cena 10/12 (imagem, 3.9s)
-17:46:56 [video_builder] INFO: Cena 11/12 (imagem, 5.5s)
-17:47:04 [video_builder] INFO: Cena 12/12 (imagem, 6.3s)
-17:47:13 [video_builder] INFO: Música: trilha_07.mp3
-17:48:15 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261123T065249Z_pt.mp4 (59.2s)
-17:48:15 [produzir] INFO: ✅ Pronto: O mistério das estátuas que andavam na Ilha de Páscoa
-17:48:15 [produzir] INFO: ▶ Produzindo: The 72-Second Deep Space Signal That Mystified Science
-17:48:16 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1160 caracteres, restam só 771) — usando a voz do Gemini
-17:48:36 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 85.0s
-17:48:41 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-17:48:41 [tts] INFO: Legenda alinhada: 173 de 183 palavras batem com o Whisper
-17:48:41 [tts] WARNING: Cortando 5.8s de fala extra no início do áudio do Gemini
-17:48:42 [tts] INFO: Narração pronta (gemini): 78.8s, 183 palavras
-17:48:42 [visual_planner] INFO: 4 imagens reais disponíveis nos artigos-fonte
-17:49:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-17:49:12 [llm] INFO: gemini/gemini-3.5-flash [visual] 946→1086 tokens, US$0.0000, 30.4s
-17:49:12 [visual_planner] INFO: 17 cenas (média 4.7s): 1 com imagem real, 16 com IA
-17:49:12 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-17:49:13 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-17:49:13 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-17:49:13 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-17:49:13 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-17:49:13 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-01:02:18 [ciclo] INFO: — ciclo 25/11 01:02 —
-01:02:18 [ciclo] INFO: Fila PT vazia — gerando roteiro
-01:02:18 [researcher] INFO: Tema escolhido (pt): O poço do dinheiro de Oak Island
-01:02:19 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-01:02:19 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 159→294 tokens, US$0.0000, 1.3s
-01:02:20 [researcher] INFO: Fontes: Oak Island (en), Ilha Oak (pt)
-01:02:20 [scriptwriter] INFO: Escrevendo roteiro: O poço do dinheiro de Oak Island
-01:02:48 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:02:48 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5362→384 tokens, US$0.0000, 28.1s
-01:02:48 [scriptwriter] INFO: Editando para retenção...
-01:03:22 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:03:22 [llm] INFO: gemini/gemini-3.5-flash [critica] 513→311 tokens, US$0.0000, 33.8s
-01:03:22 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 6}
-01:03:22 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-01:03:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:03:51 [llm] INFO: gemini/gemini-3.5-flash [provas] 5238→1004 tokens, US$0.0000, 29.1s
-01:03:51 [scriptwriter] INFO: Checagem 1: 12 frases, 2 com problema, 0 para conferir
-01:03:51 [scriptwriter] INFO: Corrigindo:
-- "Uma armadilha mortal de água do oceano foi criada no passado apenas para proteger um documento secreto." → sem_base: As fontes não afirmam que a armadilha era mortal nem que foi feita exclusivamente para proteger um documento secreto, apresentando diversas hipóteses sobre o conteúdo (tesouro dos Templários, piratas, joias de Maria Antonieta, etc.).
-- "Alguém projetou uma engenharia genial só para esconder aquele documento sob o concreto." → sem_base: As fontes citam a teoria de manuscritos como apenas uma entre várias hipóteses, sem confirmar que a estrutura foi construída exclusivamente para guardar um documento.
-01:04:10 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:04:10 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5188→258 tokens, US$0.0000, 19.3s
-01:04:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:04:39 [llm] INFO: gemini/gemini-3.5-flash [provas] 5237→796 tokens, US$0.0000, 28.8s
-01:04:39 [scriptwriter] INFO: Checagem 2: 12 frases, 1 com problema, 1 para conferir
-01:04:39 [scriptwriter] INFO: Corrigindo:
-- "E aos trinta e oito metros, atravessaram uma cúpula secreta de concreto." → contradiz: A fonte relata que a 38 m foi encontrada madeira e ferro, enquanto o domo de concreto foi descoberto entre a camada de piche (15 m) e a superfície.
-01:04:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
-01:04:39 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-01:06:09 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-01:06:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-01:06:20 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-01:06:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-01:06:32 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
-01:06:32 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-01:06:32 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261125T040220Z_pt.json (tópico fica pendente)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
-    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
-    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
-RuntimeError: Todos os provedores de LLM falharam: Error code: 503
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 159, in checar_fatos
-    roteiro = chat([{"role": "user", "content": PROMPT_CORRECAO.format(
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
-    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
-agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
-01:06:32 [ciclo] INFO: Fila EN vazia — gerando roteiro
-01:06:32 [researcher] INFO: Tema escolhido (en): The Oak Island money pit
-01:06:33 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-01:06:33 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 156→345 tokens, US$0.0000, 0.9s
-01:06:33 [researcher] INFO: Fontes: Oak Island (en)
-01:06:33 [scriptwriter] INFO: Escrevendo roteiro: The Oak Island money pit
-01:06:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:06:59 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2685→360 tokens, US$0.0000, 25.5s
-01:06:59 [scriptwriter] INFO: Editando para retenção...
-01:07:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:07:24 [llm] INFO: gemini/gemini-3.5-flash [critica] 468→285 tokens, US$0.0000, 25.2s
-01:07:24 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 7, 'climax': 7, 'final': 6}
-01:07:24 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-01:07:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:07:52 [llm] INFO: gemini/gemini-3.5-flash [provas] 2531→1090 tokens, US$0.0000, 28.4s
-01:07:52 [scriptwriter] INFO: Checagem 1: 14 frases, 6 com problema, 0 para conferir
-01:07:52 [scriptwriter] INFO: Corrigindo:
-- "Ninety feet under a foggy island sits a deadly, booby-trapped flood tunnel engineered a century before official history even began." → sem_base: As fontes não mencionam que o túnel de inundação era mortal (deadly) nem que foi projetado um século antes da história oficial.
-- "Freezing seawater violently surged into the narrow shaft, drowning the pit." → sem_base: As fontes mencionam apenas que o trabalho foi interrompido por inundação (halted by flooding), sem detalhar água marinha congelante ou jorro violento.
-- "Someone had engineered a violent flood tunnel connected directly to the ocean beach." → sem_base: As fontes relatam achados em Smith's Cove, mas não confirmam a construção comprovada de um túnel de inundação projetado conectado à praia.
-- "Test results confirmed major human saltwater manipulation dating back to the late thirteen hundreds." → contradiz: O roteiro diz que os testes confirmaram a manipulação humana, enquanto a fonte indica que a manipulação humana era provável, mas não descartava uma grande tempestade.
-- "A full century before official history records European settlement, someone carved out an entire island bay." → sem_base: As fontes citam que o pântano já foi uma enseada, mas não afirmam que alguém escavou uma baía inteira na ilha.
-- "They built an unbreachable tomb to hide something they never wanted found." → sem_base: Não há menção nas fontes sobre a construção de uma tumba inexpugnável.
-01:08:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-01:08:19 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2687→191 tokens, US$0.0000, 27.0s
-01:08:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
-01:08:19 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-01:09:50 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-01:09:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-01:09:59 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-01:10:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-01:10:01 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
-01:10:01 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-01:10:01 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261125T040633Z_en.json (tópico fica pendente)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 127, in chat
-    return _chat(messages, json_mode, temperature, tarefa, melhores, 1, 0)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 178, in _chat
-    raise RuntimeError(f"Todos os provedores de LLM falharam: {ultimo_erro}")
-RuntimeError: Todos os provedores de LLM falharam: Error code: 503
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 147, in checar_fatos
-    p = chat([{"role": "user", "content": PROMPT_PROVAS.format(fontes=fontes_txt, roteiro=roteiro)}],
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/llm_client.py", line 130, in chat
-    raise CotaEsgotada("Cota do Gemini no limite — retoma quando liberar")
-agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liberar
-01:10:01 [produzir] INFO: ▶ Produzindo: The 72-Second Deep Space Signal That Mystified Science
-01:10:01 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-01:10:01 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-01:10:01 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-01:10:01 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-01:10:01 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-16:51:18 [ciclo] INFO: — ciclo 25/11 16:51 —
-16:51:18 [ciclo] WARNING: Sem vídeo PT hoje
-16:51:18 [ciclo] WARNING: Sem vídeo EN hoje
-16:51:18 [produzir] INFO: ▶ Produzindo: The 72-Second Deep Space Signal That Mystified Science
-16:51:18 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-16:51:18 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-16:51:18 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 16:51:18 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 16:51:18 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
 23:43:41 [ciclo] INFO: — ciclo 25/11 23:43 —
@@ -3998,3 +3813,188 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 19:52:41 [produzir] INFO: ▶ Produzindo: A língua antiga que você sabe ler, mas não entende
 19:52:41 [produzir] INFO: Adiantado até 'plano visual': A língua antiga que você sabe ler, mas não entende
 19:52:41 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+00:13:03 [ciclo] INFO: — ciclo 23/12 00:13 —
+00:13:03 [ciclo] INFO: Fila PT vazia — gerando roteiro
+00:13:03 [scriptwriter] INFO: Escrevendo roteiro: Jack, o Estripador: o que a investigação realmente descobriu
+00:13:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:13:45 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5332→415 tokens, US$0.0000, 42.2s
+00:13:45 [scriptwriter] INFO: Editando para retenção...
+00:14:18 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:14:18 [llm] INFO: gemini/gemini-3.5-flash [critica] 523→346 tokens, US$0.0000, 32.4s
+00:14:18 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5.5, 'ritmo': 6.5, 'viradas': 7.0, 'climax': 6.0, 'final': 7.5}
+00:14:18 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+00:14:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:14:52 [llm] INFO: gemini/gemini-3.5-flash [provas] 5227→1008 tokens, US$0.0000, 34.7s
+00:14:52 [scriptwriter] INFO: Checagem 1: 12 frases, 3 com problema, 1 para conferir
+00:14:52 [scriptwriter] INFO: Corrigindo:
+- "Poucos minutos depois, seu útero tinha sido arrancado com precisão cirúrgica." → sem_base: As fontes mencionam apenas especulação ou possibilidade de conhecimento cirúrgico/anatômico devido à remoção de órgãos, mas não afirmam como fato confirmado que o órgão foi removido com precisão cirúrgica.
+- "Cinco mulheres vulneráveis tiveram o mesmo fim trágico em um curto intervalo de meses, todas degoladas até a espinha." → contradiz: As fontes indicam que apenas algumas das vítimas tiveram a garganta cortada até a espinha/vértebras (como Kelly e Nichols), enquanto outras tiveram cortes de orelha a orelha (Eddowes) ou um corte na artéria carótida que terminava abaixo da mandíbula (Stride).
+- "E o bilhete revelou o detalhe inacreditável: a outra metade, ele tinha assado e comido." → sem_base: As fontes fornecidas não contêm a informação de que o bilhete afirmava que a outra metade do rim havia sido assada e comida.
+00:15:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:15:41 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5274→247 tokens, US$0.0000, 48.6s
+00:15:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+00:15:45 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+00:15:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:15:52 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5195→873 tokens, US$0.0000, 7.5s
+00:15:52 [scriptwriter] INFO: Checagem 2: 12 frases, 0 com problema, 1 para conferir
+00:15:52 [scriptwriter] INFO: Roteiro salvo: 161 palavras, 1003 caracteres, confiança media
+00:15:52 [ciclo] INFO: Fila EN vazia — gerando roteiro
+00:15:52 [researcher] INFO: Tema escolhido (en): Göbekli Tepe, the temple older than Stonehenge
+00:15:53 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+00:15:53 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 164→357 tokens, US$0.0000, 0.9s
+00:15:54 [researcher] INFO: Fontes: Göbekli Tepe (en)
+00:15:54 [scriptwriter] INFO: Escrevendo roteiro: Göbekli Tepe, the temple older than Stonehenge
+00:16:25 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:16:25 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2915→357 tokens, US$0.0000, 31.7s
+00:16:25 [scriptwriter] INFO: Editando para retenção...
+00:16:55 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:16:55 [llm] INFO: gemini/gemini-3.5-flash [critica] 482→282 tokens, US$0.0000, 29.4s
+00:16:55 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+00:16:55 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+00:17:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:17:31 [llm] INFO: gemini/gemini-3.5-flash [provas] 2752→891 tokens, US$0.0000, 36.4s
+00:17:31 [scriptwriter] INFO: Checagem 1: 12 frases, 1 com problema, 0 para conferir
+00:17:31 [scriptwriter] INFO: Corrigindo:
+- "They repaired the walls, or buried them completely to build brand-new stone circles right on top." → contradiz: A fonte afirma que a hipótese de que o aterro das estruturas foi trazido de outro lugar (enterrado intencionalmente) foi abandonada pela pesquisa recente, atribuindo o soturramento a desmoronamentos e deslizamentos de terra.
+00:17:53 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:17:53 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2651→213 tokens, US$0.0000, 21.9s
+00:17:53 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+00:17:53 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+00:18:05 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:18:05 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2739→913 tokens, US$0.0000, 11.8s
+00:18:05 [scriptwriter] INFO: Checagem 2: 12 frases, 1 com problema, 1 para conferir
+00:18:05 [scriptwriter] INFO: Corrigindo:
+- "Why would hunter-gatherers sacrifice everything to build monumental temples, only to bury them?" → contradiz: A fonte afirma que a hipótese de que o local foi enterrado propositalmente (fill brought from elsewhere) foi abandonada por pesquisas subsequentes, que reconheceram que o preenchimento não foi artificial.
+00:18:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+00:18:47 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2627→213 tokens, US$0.0000, 41.5s
+00:18:47 [scriptwriter] INFO: Roteiro salvo: 161 palavras, 1090 caracteres, confiança baixa
+00:18:47 [produzir] INFO: ▶ Produzindo: O que está enterrado sob Göbekli Tepe?
+00:18:51 [broll] INFO: Cena  1 (5.4s): ia        Imagine descobrir que tudo o que você aprendeu sobre a histó
+00:18:55 [broll] INFO: Cena  2 (3.7s): ia        errado. Em 1994,
+00:18:57 [broll] INFO: Cena  3 (5.2s): wikimedia no topo de uma colina árida na Turquia, o arqueólogo Klaus S
+00:18:59 [broll] INFO: Cena  4 (5.1s): wikimedia o impossível: pilares colossais de pedra erguidos há onze mi
+00:19:02 [broll] INFO: Cena  5 (5.7s): ia        anos. O choque? Quem construiu isso não tinha ferramentas de
+00:19:05 [broll] INFO: Cena  6 (3.4s): ia        cerâmica ou sequer plantações organizadas.
+00:19:08 [broll] INFO: Cena  7 (5.4s): ia        Eram simples caçadores de gazelas que usavam apenas pedras d
+00:19:12 [broll] INFO: Cena  8 (5.3s): ia        gigantes de calcário. Eles abriram canais na rocha e criaram
+00:19:15 [broll] INFO: Cena  9 (3.4s): ia        para cento e cinquenta metros cúbicos de água,
+00:19:18 [broll] INFO: Cena 10 (5.0s): ia        desafiando qualquer lógica da época. Sempre nos ensinaram qu
+00:19:20 [broll] INFO: Cena 11 (5.0s): ia        plantou para depois construir cidades. Novas descobertas sug
+00:19:24 [broll] INFO: Cena 12 (5.3s): ia        um povoado com processamento de cereais, desafiando a ideia 
+00:19:27 [broll] INFO: Cena 13 (3.9s): ia        Mas o que as pesquisas revelaram depois é ainda mais perturb
+00:19:29 [broll] INFO: Cena 14 (5.9s): ia        Noventa por cento de todo o sítio continua intocado sob a te
+00:19:29 [broll] INFO: Limite de download, aguardando 10s
+00:19:41 [broll] INFO: Cena 15 (4.8s): wikimedia Pelo menos vinte recintos circulares ainda dormem no escuro 
+00:19:43 [broll] INFO: Cena 16 (4.0s): wikimedia O complexo mais antigo do planeta mal começou a ser revelado
+00:19:45 [broll] INFO: Cena 17 (5.1s): ia        Se simples caçadores ergueram o impossível, o que realmente 
+00:19:47 [broll] INFO: Cena 18 (2.2s): ia        Você acredita na história oficial?
+00:19:47 [video_builder] INFO: Cena 1/18 (imagem, 5.4s)
+00:19:48 [video_builder] INFO: Encoder: x264
+00:19:54 [video_builder] INFO: Cena 2/18 (imagem, 3.7s)
+00:19:59 [video_builder] INFO: Cena 3/18 (imagem, 5.2s)
+00:20:04 [video_builder] INFO: Cena 4/18 (imagem, 5.1s)
+00:20:10 [video_builder] INFO: Cena 5/18 (imagem, 5.7s)
+00:20:16 [video_builder] INFO: Cena 6/18 (imagem, 3.4s)
+00:20:20 [video_builder] INFO: Cena 7/18 (imagem, 5.4s)
+00:20:26 [video_builder] INFO: Cena 8/18 (imagem, 5.3s)
+00:20:31 [video_builder] INFO: Cena 9/18 (imagem, 3.4s)
+00:20:35 [video_builder] INFO: Cena 10/18 (imagem, 5.0s)
+00:20:41 [video_builder] INFO: Cena 11/18 (imagem, 5.0s)
+00:20:46 [video_builder] INFO: Cena 12/18 (imagem, 5.3s)
+00:20:52 [video_builder] INFO: Cena 13/18 (imagem, 3.9s)
+00:20:56 [video_builder] INFO: Cena 14/18 (imagem, 5.9s)
+00:21:02 [video_builder] INFO: Cena 15/18 (imagem, 4.8s)
+00:21:07 [video_builder] INFO: Cena 16/18 (imagem, 4.0s)
+00:21:12 [video_builder] INFO: Cena 17/18 (imagem, 5.1s)
+00:21:18 [video_builder] INFO: Cena 18/18 (imagem, 2.2s)
+00:21:21 [video_builder] INFO: Música: trilha_06.mp3
+00:22:30 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261219T060041Z_pt.mp4 (83.9s)
+00:22:30 [produzir] INFO: ✅ Pronto: O que está enterrado sob Göbekli Tepe?
+00:22:30 [produzir] INFO: ▶ Produzindo: A língua antiga que você sabe ler, mas não entende
+00:22:30 [broll] INFO: Limite de download, aguardando 10s
+00:22:40 [broll] INFO: Limite de download, aguardando 10s
+00:22:50 [broll] INFO: Limite de download, aguardando 10s
+00:23:00 [broll] INFO: Limite de download, aguardando 10s
+00:23:12 [broll] INFO: Cena  6 (5.2s): wikimedia O etrusco não pertence ao tronco
+00:23:14 [broll] INFO: Cena  7 (2.6s): wikimedia das línguas europeias.
+00:23:16 [broll] INFO: Cena  8 (4.4s): wikimedia É um idioma isolado no tempo.
+00:23:16 [broll] INFO: Limite de download, aguardando 10s
+00:23:26 [broll] INFO: Limite de download, aguardando 10s
+00:23:36 [broll] INFO: Limite de download, aguardando 10s
+00:23:46 [broll] INFO: Limite de download, aguardando 10s
+00:23:56 [broll] WARNING: Cena 9: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/1/18/Akhilleus_Cha), tentando a próxima
+00:24:00 [broll] INFO: Cena  9 (5.6s): ia        Conforme o latim avançava, rituais sagrados de adivinhação e
+00:24:02 [broll] INFO: Cena 10 (5.4s): wikimedia viraram pó. Mas um único texto longo conseguiu atravessar do
+00:24:04 [broll] INFO: Cena 11 (3.8s): wikimedia de um jeito bizarro. Ele não foi guardado em uma biblioteca.
+00:24:07 [broll] INFO: Cena 12 (5.3s): ia        O livro foi rasgado em faixas de linho para enrolar o cadáve
+00:24:09 [broll] INFO: Cena 13 (5.6s): wikimedia Foram as ataduras de um morto que preservaram as palavras de
+00:24:09 [broll] INFO: Limite de download, aguardando 60s
+00:25:09 [broll] INFO: Limite de download, aguardando 60s
+00:26:09 [broll] INFO: Limite de download, aguardando 60s
+00:27:09 [broll] INFO: Limite de download, aguardando 60s
+00:28:09 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead ), tentando a próxima
+00:28:12 [broll] INFO: Cena 14 (3.4s): ia        Hoje, nós conseguimos falar o que eles escreveram,
+00:28:14 [broll] INFO: Cena 15 (3.4s): wikimedia mas a mensagem real continua sepultada na escuridão.
+00:28:15 [broll] INFO: Cena 16 (4.3s): wikimedia Se você pudesse traduzir apenas uma frase desse livro sagrad
+00:28:15 [broll] INFO: Limite de download, aguardando 60s
+00:29:16 [broll] INFO: Limite de download, aguardando 60s
+00:30:16 [broll] INFO: Limite de download, aguardando 60s
+00:31:16 [broll] INFO: Limite de download, aguardando 60s
+00:32:16 [broll] WARNING: Cena 17: erro numa fonte (429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead ), tentando a próxima
+00:32:18 [broll] INFO: Cena 17 (4.0s): ia        o que esperaria encontrar escrito nas faixas daquela múmia?
+00:32:18 [video_builder] INFO: Cena 1/17 (imagem, 2.3s)
+00:32:21 [video_builder] INFO: Cena 2/17 (imagem, 3.5s)
+00:32:24 [video_builder] INFO: Cena 3/17 (imagem, 4.3s)
+00:32:29 [video_builder] INFO: Cena 4/17 (imagem, 5.2s)
+00:32:34 [video_builder] INFO: Cena 5/17 (imagem, 3.5s)
+00:32:38 [video_builder] INFO: Cena 6/17 (imagem, 5.2s)
+00:32:43 [video_builder] INFO: Cena 7/17 (imagem, 2.6s)
+00:32:46 [video_builder] INFO: Cena 8/17 (imagem, 4.4s)
+00:32:50 [video_builder] INFO: Cena 9/17 (imagem, 5.6s)
+00:32:56 [video_builder] INFO: Cena 10/17 (imagem, 5.4s)
+00:33:01 [video_builder] INFO: Cena 11/17 (imagem, 3.8s)
+00:33:05 [video_builder] INFO: Cena 12/17 (imagem, 5.3s)
+00:33:10 [video_builder] INFO: Cena 13/17 (imagem, 5.6s)
+00:33:16 [video_builder] INFO: Cena 14/17 (imagem, 3.4s)
+00:33:19 [video_builder] INFO: Cena 15/17 (imagem, 3.4s)
+00:33:23 [video_builder] INFO: Cena 16/17 (imagem, 4.3s)
+00:33:27 [video_builder] INFO: Cena 17/17 (imagem, 4.0s)
+00:33:32 [video_builder] INFO: Música: trilha_01.mp3
+00:34:26 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261222T020125Z_pt.mp4 (71.7s)
+00:34:26 [produzir] INFO: ✅ Pronto: A língua antiga que você sabe ler, mas não entende
+00:34:26 [produzir] INFO: ▶ Produzindo: The Explorer Who Sent a Compass From Beyond
+00:34:30 [broll] INFO: Cena  1 (5.4s): ia        A woman walked into London holding a brass compass—a compass
+00:34:34 [broll] INFO: Cena  2 (3.4s): ia        return if he reached a lost golden city.
+00:34:38 [broll] INFO: Cena  3 (5.4s): ia        In 1923, Major Percy Fawcett survived chlorine gas in World 
+00:34:40 [broll] INFO: Cena  4 (2.9s): ia        yet he was obsessed with a lost civilization he called Z.
+00:34:43 [broll] INFO: Cena  5 (4.5s): ia        He took his eldest son Jack and left everything behind,
+00:34:46 [broll] INFO: Cena  6 (4.2s): ia        marching light into the green canopy for a three-year trek.
+00:34:50 [broll] INFO: Cena  7 (3.9s): ia        Fawcett had shown that brass compass to geographical society
+00:34:53 [broll] INFO: Cena  8 (3.4s): ia        promising to send it back only when he reached Z.
+00:34:56 [broll] INFO: Cena  9 (3.0s): ia        Deep in the river basin, a tribe surrounded them.
+00:34:59 [broll] INFO: Cena 10 (3.6s): ia        The natives claimed the Englishmen's spirits belonged somewh
+00:35:03 [broll] INFO: Cena 11 (3.6s): ia        They drugged both men during a ritual and carried them into 
+00:35:07 [broll] INFO: Cena 12 (6.1s): ia        Neither man ever returned. Over a hundred people were sent t
+00:35:10 [broll] INFO: Cena 13 (3.9s): ia        Then, his wife walked into London holding that promised comp
+00:35:13 [broll] INFO: Cena 14 (2.9s): ia        insisting her husband was still alive among the trees.
+00:35:15 [broll] INFO: Cena 15 (3.4s): ia        If he promised to send it back only upon reaching Z...
+00:35:19 [broll] INFO: Cena 16 (4.6s): ia        did Percy Fawcett actually find it, or did the jungle claim 
+00:35:19 [video_builder] INFO: Cena 1/16 (imagem, 5.4s)
+00:35:24 [video_builder] INFO: Cena 2/16 (imagem, 3.4s)
+00:35:28 [video_builder] INFO: Cena 3/16 (imagem, 5.4s)
+00:35:33 [video_builder] INFO: Cena 4/16 (imagem, 2.9s)
+00:35:36 [video_builder] INFO: Cena 5/16 (imagem, 4.5s)
+00:35:41 [video_builder] INFO: Cena 6/16 (imagem, 4.2s)
+00:35:45 [video_builder] INFO: Cena 7/16 (imagem, 3.9s)
+00:35:49 [video_builder] INFO: Cena 8/16 (imagem, 3.4s)
+00:35:52 [video_builder] INFO: Cena 9/16 (imagem, 3.0s)
+00:35:56 [video_builder] INFO: Cena 10/16 (imagem, 3.6s)
+00:35:59 [video_builder] INFO: Cena 11/16 (imagem, 3.6s)
+00:36:03 [video_builder] INFO: Cena 12/16 (imagem, 6.1s)
+00:36:09 [video_builder] INFO: Cena 13/16 (imagem, 3.9s)
+00:36:13 [video_builder] INFO: Cena 14/16 (imagem, 2.9s)
+00:36:16 [video_builder] INFO: Cena 15/16 (imagem, 3.4s)
+00:36:19 [video_builder] INFO: Cena 16/16 (imagem, 4.6s)
+00:36:24 [video_builder] INFO: Música: trilha_04.mp3
+00:37:14 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261221T045613Z_en.mp4 (64.3s)
+00:37:14 [produzir] INFO: ✅ Pronto: The Explorer Who Sent a Compass From Beyond
