@@ -4,7 +4,17 @@
     "script": "20261222T084211Z_pt",
     "titulo": "O segredo macabro que a polícia de 1888 tentou esconder",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "tiktok": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
   },
   "en": {
     "script": "20261223T031554Z_en",

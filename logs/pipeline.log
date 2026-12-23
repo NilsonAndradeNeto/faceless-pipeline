@@ -1,12 +1,3 @@
-23:51:06 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-23:52:36 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-23:52:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:52:40 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-23:53:48 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:53:48 [llm] INFO: gemini/gemini-3.7-flash [correcao] 2619→196 tokens, US$0.0000, 67.8s
-23:55:18 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-23:55:26 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:55:26 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2494→731 tokens, US$0.0000, 8.4s
 23:55:26 [scriptwriter] INFO: Checagem 2: 11 frases, 2 com problema, 0 para conferir
 23:55:26 [scriptwriter] INFO: Corrigindo:
 - "They found massive flood tunnels lined with tropical coconut fiber—material that physically shouldn't exist in the North Atlantic." → sem_base: A fonte menciona a descoberta de fibra de coco não nativa em uma praia (Smith's Cove), mas não menciona a existência de 'túneis de inundação massivos' revestidos com esse material.
@@ -3998,3 +3989,12 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 14:12:37 [visual_planner] INFO: 17 cenas (média 4.6s): 4 com imagem real, 13 com IA
 14:12:37 [produzir] INFO: Adiantado até 'plano visual': The 11,500-Year-Old Mystery of Göbekli Tepe
 14:12:37 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+19:44:44 [ciclo] INFO: — ciclo 23/12 19:44 —
+19:44:44 [produzir] INFO: ▶ Produzindo: O segredo macabro que a polícia de 1888 tentou esconder
+19:44:45 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+19:44:45 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+19:44:45 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+19:44:45 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+19:44:45 [produzir] INFO: ▶ Produzindo: The 11,500-Year-Old Mystery of Göbekli Tepe
+19:44:45 [produzir] INFO: Adiantado até 'plano visual': The 11,500-Year-Old Mystery of Göbekli Tepe
+19:44:45 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
