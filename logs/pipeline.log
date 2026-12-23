@@ -1,58 +1,3 @@
-16:51:18 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-16:51:18 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-23:43:41 [ciclo] INFO: — ciclo 25/11 23:43 —
-23:43:41 [ciclo] INFO: Fila PT vazia — gerando roteiro
-23:43:41 [scriptwriter] INFO: Escrevendo roteiro: O poço do dinheiro de Oak Island
-23:43:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:43:43 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:44:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:44:07 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5362→398 tokens, US$0.0000, 24.7s
-23:44:07 [scriptwriter] INFO: Editando para retenção...
-23:44:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:44:46 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:45:17 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:17 [llm] INFO: gemini/gemini-3-flash-preview [critica] 530→336 tokens, US$0.0000, 30.9s
-23:45:17 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 6}
-23:45:17 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-23:45:18 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:45:18 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:45:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:28 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5263→1022 tokens, US$0.0000, 9.3s
-23:45:28 [scriptwriter] INFO: Checagem 1: 13 frases, 1 com problema, 0 para conferir
-23:45:28 [scriptwriter] INFO: Corrigindo:
-- "Alguém construiu uma fortaleza subaquática impenetrável apenas para esconder um manuscrito." → sem_base: As fontes mencionam teorias sobre manuscritos de Shakespeare e sistemas de inundação, mas não classificam a estrutura como uma 'fortaleza subaquática impenetrável' nem confirmam que o objetivo único era esconder um manuscrito.
-23:45:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:45:28 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:45:56 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:56 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 5157→281 tokens, US$0.0000, 28.2s
-23:45:56 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:45:56 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:46:05 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:46:05 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5260→906 tokens, US$0.0000, 8.7s
-23:46:05 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 0 para conferir
-23:46:05 [scriptwriter] INFO: Roteiro salvo: 183 palavras, 1090 caracteres, confiança alta
-23:46:05 [ciclo] INFO: Fila EN vazia — gerando roteiro
-23:46:05 [scriptwriter] INFO: Escrevendo roteiro: The Oak Island money pit
-23:46:05 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-23:46:05 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-23:46:17 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:46:17 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 2685→346 tokens, US$0.0000, 11.7s
-23:46:17 [scriptwriter] INFO: Editando para retenção...
-23:47:47 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-23:47:55 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:47:55 [llm] INFO: gemini/gemini-3-flash-preview [critica] 486→298 tokens, US$0.0000, 7.6s
-23:47:55 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 5}
-23:47:55 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-23:49:25 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-23:49:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:49:36 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2544→1094 tokens, US$0.0000, 11.3s
-23:49:36 [scriptwriter] INFO: Checagem 1: 15 frases, 5 com problema, 0 para conferir
-23:49:36 [scriptwriter] INFO: Corrigindo:
-- "Someone built a lethal, medieval fortress ninety feet underground—and it’s still working seven hundred years later." → sem_base: A fonte não descreve a estrutura como uma 'fortaleza medieval letal', nem afirma que ela ainda está 'funcionando'.
-- "The pit instantly surged with freezing seawater." → sem_base: A fonte menciona inundação, mas não utiliza os termos 'instantaneamente' ou 'água congelante'.
-- "This wasn't a natural leak; it was a genius booby trap." → sem_base: A fonte cita que críticos consideram as áreas de busca como fenômenos naturais e não confirma a existência de uma armadilha (booby trap).
-- "and they even found a lead cross forged in the year twelve hundred." → contradiz: O roteiro afirma que a cruz é do ano 1200, enquanto a fonte dá um intervalo de 400 anos (entre 1200 e 1600).
-- "This hole has already swallowed millions of dollars and multiple lives, yet the bottom remains untouched." → sem_base: A fonte não menciona valores financeiros específicos nem a perda de vidas durante as escavações.
 23:51:06 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
 23:52:36 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
 23:52:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
@@ -3998,3 +3943,58 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 00:36:24 [video_builder] INFO: Música: trilha_04.mp3
 00:37:14 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261221T045613Z_en.mp4 (64.3s)
 00:37:14 [produzir] INFO: ✅ Pronto: The Explorer Who Sent a Compass From Beyond
+14:08:16 [ciclo] INFO: — ciclo 23/12 14:08 —
+14:08:16 [ciclo] INFO: Aprovado automaticamente: O segredo macabro que a polícia de 1888 tentou esconder
+14:08:16 [ciclo] INFO: Vídeo PT de hoje: O segredo macabro que a polícia de 1888 tentou esconder
+14:08:16 [ciclo] WARNING: 'The 11,000-Year-Old Temple Built Before Farming' tem frase sem base na fonte — reescrevendo (1/2)
+14:08:16 [scriptwriter] INFO: Escrevendo roteiro: Göbekli Tepe, the temple older than Stonehenge
+14:08:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:08:47 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2915→340 tokens, US$0.0000, 30.4s
+14:08:47 [scriptwriter] INFO: Editando para retenção...
+14:09:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:09:19 [llm] INFO: gemini/gemini-3.5-flash [critica] 467→284 tokens, US$0.0000, 32.1s
+14:09:19 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 6, 'climax': 7, 'final': 7}
+14:09:19 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+14:09:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:09:51 [llm] INFO: gemini/gemini-3.5-flash [provas] 2754→936 tokens, US$0.0000, 32.3s
+14:09:51 [scriptwriter] INFO: Checagem 1: 13 frases, 3 com problema, 1 para conferir
+14:09:51 [scriptwriter] INFO: Corrigindo:
+- "Seven thousand years before Stonehenge was built, simple hunter-gatherers erected massive stone temples without using a single metal tool or wheel." → sem_base: As fontes não mencionam Stonehenge, nem o uso ou ausência de ferramentas de metal ou rodas.
+- "Back then, humans had no agriculture." → contradiz: A fonte afirma que os habitantes já consumiam e se alimentavam com formas iniciais de cereais domesticados ('supplemented their diet with early forms of domesticated cereal').
+- "They survived purely by hunting migrating gazelle and grinding wild cereals on stone mortars." → contradiz: A fonte indica que a dieta incluía cereais domesticados e outros animais selvagens (como ovelhas, cabras e equídeos), não sendo composta exclusivamente por gazelas migratórias e cereais selvagens.
+14:10:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:10:14 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2746→223 tokens, US$0.0000, 22.9s
+14:10:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:10:40 [llm] INFO: gemini/gemini-3.5-flash [provas] 2749→843 tokens, US$0.0000, 25.8s
+14:10:40 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 1 para conferir
+14:10:40 [scriptwriter] INFO: Roteiro salvo: 174 palavras, 1176 caracteres, confiança media
+14:10:40 [ciclo] INFO: Aprovado automaticamente: The 11,500-Year-Old Mystery of Göbekli Tepe
+14:10:40 [ciclo] INFO: Vídeo EN de hoje: The 11,500-Year-Old Mystery of Göbekli Tepe
+14:10:40 [produzir] INFO: ▶ Produzindo: O segredo macabro que a polícia de 1888 tentou esconder
+14:10:41 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1003 caracteres, restam só 712) — usando a voz do Gemini
+14:11:00 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 78.0s
+14:11:03 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+14:11:03 [tts] INFO: Legenda alinhada: 160 de 161 palavras batem com o Whisper
+14:11:03 [tts] WARNING: Cortando 6.6s de fala extra no início do áudio do Gemini
+14:11:03 [tts] INFO: Narração pronta (gemini): 71.2s, 161 palavras
+14:11:04 [visual_planner] INFO: 19 imagens reais disponíveis nos artigos-fonte
+14:11:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:11:39 [llm] INFO: gemini/gemini-3.5-flash [visual] 1550→918 tokens, US$0.0000, 34.6s
+14:11:39 [visual_planner] INFO: 15 cenas (média 4.8s): 5 com imagem real, 10 com IA
+14:11:39 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+14:11:39 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+14:11:39 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+14:11:39 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+14:11:39 [produzir] INFO: ▶ Produzindo: The 11,500-Year-Old Mystery of Göbekli Tepe
+14:11:39 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1176 caracteres, restam só 712) — usando a voz do Gemini
+14:12:01 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 82.9s
+14:12:02 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+14:12:02 [tts] INFO: Legenda alinhada: 166 de 174 palavras batem com o Whisper
+14:12:02 [tts] WARNING: Cortando 5.8s de fala extra no início do áudio do Gemini
+14:12:03 [tts] INFO: Narração pronta (gemini): 77.0s, 174 palavras
+14:12:03 [visual_planner] INFO: 22 imagens reais disponíveis nos artigos-fonte
+14:12:37 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:12:37 [llm] INFO: gemini/gemini-3.5-flash [visual] 1743→1059 tokens, US$0.0000, 33.7s
+14:12:37 [visual_planner] INFO: 17 cenas (média 4.6s): 4 com imagem real, 13 com IA
+14:12:37 [produzir] INFO: Adiantado até 'plano visual': The 11,500-Year-Old Mystery of Göbekli Tepe
+14:12:37 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo

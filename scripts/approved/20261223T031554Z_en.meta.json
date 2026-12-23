@@ -1,0 +1,52 @@
+{
+  "id": "20261223T031554Z_en",
+  "lang": "en",
+  "tema": "Göbekli Tepe, the temple older than Stonehenge",
+  "titulo": "The 11,500-Year-Old Mystery of Göbekli Tepe",
+  "hook": "Over eleven thousand years ago, hunter-gatherers erected massive stone structures.",
+  "descricao": "Seven thousand years before Stonehenge, hunter-gatherers built massive stone circles in Turkey. Why did they build them before agriculture even existed? Share your theories below.",
+  "hashtags": [
+    "gobeklitepe",
+    "archaeology",
+    "ancienthistory",
+    "historymysteries",
+    "neolithic",
+    "turkeyhistory"
+  ],
+  "palavras": 174,
+  "caracteres": 1176,
+  "notas_editor_antes": {
+    "gancho": 6,
+    "ritmo": 7,
+    "viradas": 6,
+    "climax": 7,
+    "final": 7
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [
+      "Every single time, they repaired and rebuilt them all over again... until they mysteriously walked away and left them to the dust."
+    ],
+    "confianca": "media"
+  },
+  "versoes": {
+    "rascunho": "In nine thousand BC, someone carved stone giants atop a mountaintop. And what remains buried beneath them changes everything we know about ourselves. In 1994, archaeologist Klaus Schmidt walked up a quiet hill named Göbekli Tepe. He discovered massive T-shaped limestone pillars carved with wild beasts. Radiocarbon dating pushed these ruins seven thousand years before Stonehenge was built. Back then, humans were simple hunter-gatherers. They had no metal tools. They had no wheels. Yet they carved bedrock cisterns holding thousands of cubic feet of rainwater. They hunted migrating gazelle and ground wild cereals on stone mortars. Over centuries, these massive stone structures regularly collapsed into landslides. Each time, the ancient builders repaired and rebuilt them all over again. Then, they walked away and left them to the dust. Today, ninety percent of the complex remains completely buried underground. Geophysical surveys revealed at least twenty more hidden enclosures beneath the surface. Why did ancient hunter-gatherers construct giant stone temples before agriculture even existed? What do you think they were trying to build?",
+    "editado": "Seven thousand years before Stonehenge was built, simple hunter-gatherers erected massive stone temples without using a single metal tool or wheel. In 1994, archaeologist Klaus Schmidt walked up a quiet hill named Göbekli Tepe and uncovered something that shattered human history. Carved atop the mountain were giant T-shaped limestone pillars sculpted with wild beasts, dating back to nine thousand BC. Back then, humans had no agriculture. They survived purely by hunting migrating gazelle and grinding wild cereals on stone mortars. Yet somehow, these primitive people carved bedrock cisterns holding thousands of cubic feet of rainwater. Even wilder, as centuries passed, massive landslides regularly collapsed these structures. But the ancient builders refused to quit. Every single time, they repaired and rebuilt them all over again... until they mysteriously walked away and left them to the dust. Here is the real kicker: ninety percent of the complex remains completely buried underground. Geophysical surveys revealed at least twenty more hidden enclosures beneath the surface. Why construct giant stone temples before agriculture even existed? What do you think they were trying to build?"
+  },
+  "fontes": [
+    {
+      "titulo": "Göbekli Tepe",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-23",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.1,
+    "atualizado": "2026-12-23 14:12:37"
+  },
+  "voz": "gemini"
+}

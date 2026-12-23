@@ -1,0 +1,807 @@
+[
+  {
+    "palavra": "Uma",
+    "inicio": 0.15,
+    "fim": 0.37
+  },
+  {
+    "palavra": "testemunha",
+    "inicio": 0.37,
+    "fim": 1.15
+  },
+  {
+    "palavra": "ouviu",
+    "inicio": 1.15,
+    "fim": 1.75
+  },
+  {
+    "palavra": "o",
+    "inicio": 1.75,
+    "fim": 1.89
+  },
+  {
+    "palavra": "suspeito",
+    "inicio": 1.89,
+    "fim": 2.45
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.45,
+    "fim": 2.61
+  },
+  {
+    "palavra": "casaco",
+    "inicio": 2.61,
+    "fim": 3.09
+  },
+  {
+    "palavra": "escuro",
+    "inicio": 3.09,
+    "fim": 3.59
+  },
+  {
+    "palavra": "perguntar",
+    "inicio": 3.59,
+    "fim": 4.39
+  },
+  {
+    "palavra": "na",
+    "inicio": 4.39,
+    "fim": 4.53
+  },
+  {
+    "palavra": "escuridão:",
+    "inicio": 4.53,
+    "fim": 5.07
+  },
+  {
+    "palavra": "'Você",
+    "inicio": 5.77,
+    "fim": 6.01
+  },
+  {
+    "palavra": "quer?'.",
+    "inicio": 6.01,
+    "fim": 6.43
+  },
+  {
+    "palavra": "Annie",
+    "inicio": 7.17,
+    "fim": 7.43
+  },
+  {
+    "palavra": "Chapman",
+    "inicio": 7.43,
+    "fim": 7.93
+  },
+  {
+    "palavra": "respondeu",
+    "inicio": 7.93,
+    "fim": 8.57
+  },
+  {
+    "palavra": "'sim'.",
+    "inicio": 8.57,
+    "fim": 9.15
+  },
+  {
+    "palavra": "Poucos",
+    "inicio": 9.77,
+    "fim": 10.23
+  },
+  {
+    "palavra": "minutos",
+    "inicio": 10.23,
+    "fim": 10.69
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 10.69,
+    "fim": 11.19
+  },
+  {
+    "palavra": "seu",
+    "inicio": 11.19,
+    "fim": 11.87
+  },
+  {
+    "palavra": "útero",
+    "inicio": 11.87,
+    "fim": 12.31
+  },
+  {
+    "palavra": "tinha",
+    "inicio": 12.31,
+    "fim": 12.63
+  },
+  {
+    "palavra": "sido",
+    "inicio": 12.63,
+    "fim": 12.89
+  },
+  {
+    "palavra": "removido.",
+    "inicio": 12.89,
+    "fim": 13.53
+  },
+  {
+    "palavra": "Em",
+    "inicio": 14.27,
+    "fim": 14.45
+  },
+  {
+    "palavra": "1888,",
+    "inicio": 14.45,
+    "fim": 16.21
+  },
+  {
+    "palavra": "no",
+    "inicio": 16.21,
+    "fim": 16.37
+  },
+  {
+    "palavra": "distrito",
+    "inicio": 16.37,
+    "fim": 16.79
+  },
+  {
+    "palavra": "miserável",
+    "inicio": 16.79,
+    "fim": 17.53
+  },
+  {
+    "palavra": "de",
+    "inicio": 17.53,
+    "fim": 17.71
+  },
+  {
+    "palavra": "Whitechapel,",
+    "inicio": 17.71,
+    "fim": 18.73
+  },
+  {
+    "palavra": "quatro",
+    "inicio": 18.83,
+    "fim": 19.19
+  },
+  {
+    "palavra": "pence",
+    "inicio": 19.19,
+    "fim": 19.63
+  },
+  {
+    "palavra": "compravam",
+    "inicio": 19.63,
+    "fim": 20.25
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 20.25,
+    "fim": 20.69
+  },
+  {
+    "palavra": "uma",
+    "inicio": 20.69,
+    "fim": 21.07
+  },
+  {
+    "palavra": "cama",
+    "inicio": 21.07,
+    "fim": 21.37
+  },
+  {
+    "palavra": "em",
+    "inicio": 21.37,
+    "fim": 21.61
+  },
+  {
+    "palavra": "formato",
+    "inicio": 21.61,
+    "fim": 22.01
+  },
+  {
+    "palavra": "de",
+    "inicio": 22.01,
+    "fim": 22.17
+  },
+  {
+    "palavra": "caixão,",
+    "inicio": 22.17,
+    "fim": 23.03
+  },
+  {
+    "palavra": "mas",
+    "inicio": 23.45,
+    "fim": 23.55
+  },
+  {
+    "palavra": "o",
+    "inicio": 23.55,
+    "fim": 23.67
+  },
+  {
+    "palavra": "que",
+    "inicio": 23.67,
+    "fim": 23.75
+  },
+  {
+    "palavra": "a",
+    "inicio": 23.75,
+    "fim": 23.83
+  },
+  {
+    "palavra": "polícia",
+    "inicio": 23.83,
+    "fim": 24.17
+  },
+  {
+    "palavra": "encontrou",
+    "inicio": 24.17,
+    "fim": 24.73
+  },
+  {
+    "palavra": "naquelas",
+    "inicio": 24.73,
+    "fim": 25.17
+  },
+  {
+    "palavra": "sombras",
+    "inicio": 25.17,
+    "fim": 25.55
+  },
+  {
+    "palavra": "foi",
+    "inicio": 25.55,
+    "fim": 26.09
+  },
+  {
+    "palavra": "um",
+    "inicio": 26.09,
+    "fim": 26.23
+  },
+  {
+    "palavra": "horror",
+    "inicio": 26.23,
+    "fim": 26.53
+  },
+  {
+    "palavra": "muito",
+    "inicio": 26.53,
+    "fim": 27.25
+  },
+  {
+    "palavra": "pior.",
+    "inicio": 27.25,
+    "fim": 27.95
+  },
+  {
+    "palavra": "Cinco",
+    "inicio": 28.45,
+    "fim": 28.77
+  },
+  {
+    "palavra": "mulheres",
+    "inicio": 28.77,
+    "fim": 29.09
+  },
+  {
+    "palavra": "vulneráveis",
+    "inicio": 29.09,
+    "fim": 29.75
+  },
+  {
+    "palavra": "tiveram",
+    "inicio": 29.75,
+    "fim": 30.27
+  },
+  {
+    "palavra": "o",
+    "inicio": 30.27,
+    "fim": 30.41
+  },
+  {
+    "palavra": "mesmo",
+    "inicio": 30.41,
+    "fim": 30.69
+  },
+  {
+    "palavra": "fim",
+    "inicio": 30.69,
+    "fim": 30.95
+  },
+  {
+    "palavra": "trágico",
+    "inicio": 30.95,
+    "fim": 31.45
+  },
+  {
+    "palavra": "em",
+    "inicio": 31.45,
+    "fim": 31.83
+  },
+  {
+    "palavra": "um",
+    "inicio": 31.83,
+    "fim": 31.97
+  },
+  {
+    "palavra": "curto",
+    "inicio": 31.97,
+    "fim": 32.37
+  },
+  {
+    "palavra": "intervalo",
+    "inicio": 32.37,
+    "fim": 32.97
+  },
+  {
+    "palavra": "de",
+    "inicio": 32.97,
+    "fim": 33.11
+  },
+  {
+    "palavra": "meses,",
+    "inicio": 33.11,
+    "fim": 33.85
+  },
+  {
+    "palavra": "todas",
+    "inicio": 34.07,
+    "fim": 34.45
+  },
+  {
+    "palavra": "com",
+    "inicio": 34.45,
+    "fim": 34.83
+  },
+  {
+    "palavra": "a",
+    "inicio": 34.83,
+    "fim": 34.93
+  },
+  {
+    "palavra": "garganta",
+    "inicio": 34.93,
+    "fim": 35.29
+  },
+  {
+    "palavra": "cortada.",
+    "inicio": 35.29,
+    "fim": 35.81
+  },
+  {
+    "palavra": "Não",
+    "inicio": 36.57,
+    "fim": 36.77
+  },
+  {
+    "palavra": "eram",
+    "inicio": 36.77,
+    "fim": 37.13
+  },
+  {
+    "palavra": "crimes",
+    "inicio": 37.13,
+    "fim": 37.39
+  },
+  {
+    "palavra": "comuns.",
+    "inicio": 37.39,
+    "fim": 37.99
+  },
+  {
+    "palavra": "A",
+    "inicio": 38.51,
+    "fim": 38.67
+  },
+  {
+    "palavra": "imprensa",
+    "inicio": 38.67,
+    "fim": 39.03
+  },
+  {
+    "palavra": "espalhou",
+    "inicio": 39.03,
+    "fim": 39.43
+  },
+  {
+    "palavra": "o",
+    "inicio": 39.43,
+    "fim": 39.59
+  },
+  {
+    "palavra": "pânico",
+    "inicio": 39.59,
+    "fim": 39.95
+  },
+  {
+    "palavra": "divulgando",
+    "inicio": 39.95,
+    "fim": 40.43
+  },
+  {
+    "palavra": "a",
+    "inicio": 40.43,
+    "fim": 40.55
+  },
+  {
+    "palavra": "carta",
+    "inicio": 40.55,
+    "fim": 40.81
+  },
+  {
+    "palavra": "assinada",
+    "inicio": 40.81,
+    "fim": 41.23
+  },
+  {
+    "palavra": "como",
+    "inicio": 41.23,
+    "fim": 41.45
+  },
+  {
+    "palavra": "Jack,",
+    "inicio": 41.45,
+    "fim": 41.97
+  },
+  {
+    "palavra": "o",
+    "inicio": 41.97,
+    "fim": 42.09
+  },
+  {
+    "palavra": "Estripador.",
+    "inicio": 42.09,
+    "fim": 42.77
+  },
+  {
+    "palavra": "A",
+    "inicio": 43.33,
+    "fim": 43.47
+  },
+  {
+    "palavra": "própria",
+    "inicio": 43.47,
+    "fim": 43.75
+  },
+  {
+    "palavra": "polícia",
+    "inicio": 43.75,
+    "fim": 44.21
+  },
+  {
+    "palavra": "apagou",
+    "inicio": 44.21,
+    "fim": 44.65
+  },
+  {
+    "palavra": "uma",
+    "inicio": 44.65,
+    "fim": 44.81
+  },
+  {
+    "palavra": "pichação",
+    "inicio": 44.81,
+    "fim": 45.29
+  },
+  {
+    "palavra": "num",
+    "inicio": 45.29,
+    "fim": 45.49
+  },
+  {
+    "palavra": "muro",
+    "inicio": 45.49,
+    "fim": 45.77
+  },
+  {
+    "palavra": "antes",
+    "inicio": 45.77,
+    "fim": 46.29
+  },
+  {
+    "palavra": "do",
+    "inicio": 46.29,
+    "fim": 46.47
+  },
+  {
+    "palavra": "amanhecer",
+    "inicio": 46.47,
+    "fim": 46.97
+  },
+  {
+    "palavra": "por",
+    "inicio": 46.97,
+    "fim": 47.43
+  },
+  {
+    "palavra": "medo",
+    "inicio": 47.43,
+    "fim": 47.75
+  },
+  {
+    "palavra": "de",
+    "inicio": 47.75,
+    "fim": 47.97
+  },
+  {
+    "palavra": "revoltas",
+    "inicio": 47.97,
+    "fim": 48.37
+  },
+  {
+    "palavra": "violentas.",
+    "inicio": 48.37,
+    "fim": 49.03
+  },
+  {
+    "palavra": "Só",
+    "inicio": 49.89,
+    "fim": 50.03
+  },
+  {
+    "palavra": "que",
+    "inicio": 50.03,
+    "fim": 50.17
+  },
+  {
+    "palavra": "a",
+    "inicio": 50.17,
+    "fim": 50.23
+  },
+  {
+    "palavra": "investigação",
+    "inicio": 50.23,
+    "fim": 50.81
+  },
+  {
+    "palavra": "ficou",
+    "inicio": 50.81,
+    "fim": 51.11
+  },
+  {
+    "palavra": "realmente",
+    "inicio": 51.11,
+    "fim": 51.69
+  },
+  {
+    "palavra": "estarrecida",
+    "inicio": 51.69,
+    "fim": 52.57
+  },
+  {
+    "palavra": "quando",
+    "inicio": 52.57,
+    "fim": 53.09
+  },
+  {
+    "palavra": "George",
+    "inicio": 53.09,
+    "fim": 53.47
+  },
+  {
+    "palavra": "Lusk",
+    "inicio": 53.47,
+    "fim": 53.85
+  },
+  {
+    "palavra": "recebeu",
+    "inicio": 53.85,
+    "fim": 54.55
+  },
+  {
+    "palavra": "uma",
+    "inicio": 54.55,
+    "fim": 54.67
+  },
+  {
+    "palavra": "encomenda",
+    "inicio": 54.67,
+    "fim": 55.15
+  },
+  {
+    "palavra": "pelo",
+    "inicio": 55.15,
+    "fim": 55.37
+  },
+  {
+    "palavra": "correio.",
+    "inicio": 55.37,
+    "fim": 56.03
+  },
+  {
+    "palavra": "Dentro",
+    "inicio": 56.47,
+    "fim": 56.79
+  },
+  {
+    "palavra": "de",
+    "inicio": 56.79,
+    "fim": 56.91
+  },
+  {
+    "palavra": "uma",
+    "inicio": 56.91,
+    "fim": 56.97
+  },
+  {
+    "palavra": "pequena",
+    "inicio": 56.97,
+    "fim": 57.33
+  },
+  {
+    "palavra": "caixa,",
+    "inicio": 57.33,
+    "fim": 57.79
+  },
+  {
+    "palavra": "havia",
+    "inicio": 57.79,
+    "fim": 58.27
+  },
+  {
+    "palavra": "metade",
+    "inicio": 58.27,
+    "fim": 58.85
+  },
+  {
+    "palavra": "de",
+    "inicio": 58.85,
+    "fim": 59.05
+  },
+  {
+    "palavra": "um",
+    "inicio": 59.05,
+    "fim": 59.23
+  },
+  {
+    "palavra": "rim",
+    "inicio": 59.23,
+    "fim": 59.39
+  },
+  {
+    "palavra": "humano",
+    "inicio": 59.39,
+    "fim": 59.73
+  },
+  {
+    "palavra": "preservado",
+    "inicio": 59.73,
+    "fim": 60.47
+  },
+  {
+    "palavra": "de",
+    "inicio": 60.47,
+    "fim": 60.85
+  },
+  {
+    "palavra": "uma",
+    "inicio": 60.85,
+    "fim": 61.07
+  },
+  {
+    "palavra": "das",
+    "inicio": 61.07,
+    "fim": 61.25
+  },
+  {
+    "palavra": "vítimas.",
+    "inicio": 61.25,
+    "fim": 61.79
+  },
+  {
+    "palavra": "O",
+    "inicio": 62.57,
+    "fim": 62.71
+  },
+  {
+    "palavra": "mistério",
+    "inicio": 62.71,
+    "fim": 63.15
+  },
+  {
+    "palavra": "jamais",
+    "inicio": 63.15,
+    "fim": 63.59
+  },
+  {
+    "palavra": "foi",
+    "inicio": 63.59,
+    "fim": 63.87
+  },
+  {
+    "palavra": "resolvido",
+    "inicio": 63.87,
+    "fim": 64.33
+  },
+  {
+    "palavra": "pela",
+    "inicio": 64.33,
+    "fim": 64.57
+  },
+  {
+    "palavra": "Scotland",
+    "inicio": 64.57,
+    "fim": 64.99
+  },
+  {
+    "palavra": "Yard.",
+    "inicio": 64.99,
+    "fim": 65.51
+  },
+  {
+    "palavra": "Na",
+    "inicio": 66.05,
+    "fim": 66.23
+  },
+  {
+    "palavra": "sua",
+    "inicio": 66.23,
+    "fim": 66.37
+  },
+  {
+    "palavra": "opinião,",
+    "inicio": 66.37,
+    "fim": 67.03
+  },
+  {
+    "palavra": "Jack",
+    "inicio": 67.03,
+    "fim": 67.49
+  },
+  {
+    "palavra": "era",
+    "inicio": 67.49,
+    "fim": 67.73
+  },
+  {
+    "palavra": "um",
+    "inicio": 67.73,
+    "fim": 67.89
+  },
+  {
+    "palavra": "médico",
+    "inicio": 67.89,
+    "fim": 68.21
+  },
+  {
+    "palavra": "da",
+    "inicio": 68.21,
+    "fim": 68.47
+  },
+  {
+    "palavra": "elite",
+    "inicio": 68.47,
+    "fim": 68.67
+  },
+  {
+    "palavra": "ou",
+    "inicio": 68.67,
+    "fim": 69.19
+  },
+  {
+    "palavra": "um",
+    "inicio": 69.19,
+    "fim": 69.51
+  },
+  {
+    "palavra": "monstro",
+    "inicio": 69.51,
+    "fim": 69.87
+  },
+  {
+    "palavra": "inventado",
+    "inicio": 69.87,
+    "fim": 70.49
+  },
+  {
+    "palavra": "pela",
+    "inicio": 70.49,
+    "fim": 70.73
+  },
+  {
+    "palavra": "imprensa?",
+    "inicio": 70.73,
+    "fim": 71.21
+  }
+]

@@ -42,5 +42,15 @@
       "titulo": "Jack, o Estripador",
       "url": "https://pt.wikipedia.org/wiki/Jack,_o_Estripador"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-23",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.18,
+    "atualizado": "2026-12-23 14:11:39"
+  },
+  "voz": "gemini"
 }

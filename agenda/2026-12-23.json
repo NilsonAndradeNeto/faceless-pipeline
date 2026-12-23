@@ -1,3 +1,15 @@
 {
-  "data": "2026-12-23"
+  "data": "2026-12-23",
+  "pt": {
+    "script": "20261222T084211Z_pt",
+    "titulo": "O segredo macabro que a polícia de 1888 tentou esconder",
+    "aprovacao": "automatica",
+    "posts": {}
+  },
+  "en": {
+    "script": "20261223T031554Z_en",
+    "titulo": "The 11,500-Year-Old Mystery of Göbekli Tepe",
+    "aprovacao": "automatica",
+    "posts": {}
+  }
 }
