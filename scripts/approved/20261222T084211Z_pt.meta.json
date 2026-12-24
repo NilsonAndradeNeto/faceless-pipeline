@@ -46,11 +46,21 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-23",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2026-12-24 00:12:31"
+    "progresso": 1.0,
+    "atualizado": "2026-12-24 14:14:50"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "FromHellLetter.jpg — Unknown authorUnknown author (credited to Jack the Ripper) (Public domain)",
+    "JacktheRipper1888.jpg — R. Taylor (R. &amp; E. Taylor (Firm)) (Public domain)",
+    "JacktheRipperPuck.jpg — William Mecham (Public domain)",
+    "The Penny Illustrated Paper - September 8, 1888 - Jack the Ripper.jpg — Unknown authorUnknown author (Public domain)",
+    "Whitechapel Spitalfields 7 murders.JPG — Ordnance Survey; modified by User:ΑΩ (Public domain)"
+  ],
+  "imagens_ia": 10,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261222T084211Z_pt.mp4",
+  "duracao_seg": 71.8
 }

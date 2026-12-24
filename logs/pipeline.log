@@ -1,92 +1,3 @@
-00:02:50 [video_builder] INFO: Cena 14/17 (imagem, 5.3s)
-00:02:56 [video_builder] INFO: Cena 15/17 (imagem, 5.1s)
-00:03:03 [video_builder] INFO: Cena 16/17 (imagem, 5.6s)
-00:03:11 [video_builder] INFO: Cena 17/17 (imagem, 5.0s)
-00:03:19 [video_builder] INFO: Música: trilha_08.mp3
-00:04:39 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261123T065440Z_en.mp4 (79.4s)
-00:04:39 [produzir] INFO: ✅ Pronto: The 72-Second Deep Space Signal That Mystified Science
-16:28:08 [ciclo] INFO: — ciclo 26/11 16:28 —
-16:28:08 [ciclo] INFO: Aprovado automaticamente: O segredo mortal do Poço do Dinheiro
-16:28:08 [ciclo] INFO: Vídeo PT de hoje: O segredo mortal do Poço do Dinheiro
-16:28:08 [ciclo] WARNING: Sem vídeo EN hoje
-16:28:08 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-16:28:09 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1090 caracteres, restam só 771) — usando a voz do Gemini
-16:29:11 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 79.5s
-16:29:13 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-16:29:13 [tts] INFO: Legenda alinhada: 178 de 183 palavras batem com o Whisper
-16:29:13 [tts] WARNING: Cortando 6.0s de fala extra no início do áudio do Gemini
-16:29:13 [tts] INFO: Narração pronta (gemini): 73.1s, 183 palavras
-16:29:14 [visual_planner] INFO: 3 imagens reais disponíveis nos artigos-fonte
-16:29:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-16:29:19 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-16:30:49 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
-16:31:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-16:31:01 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
-16:31:03 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-16:31:03 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
-16:31:03 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
-16:31:03 [produzir] WARNING: Cota do Gemini no limite — retoma quando liberar
-16:31:03 [ciclo] INFO: Gemini no limite — produção retoma no próximo ciclo
-23:43:30 [ciclo] INFO: — ciclo 26/11 23:43 —
-23:43:30 [ciclo] INFO: Fila PT vazia — gerando roteiro
-23:43:30 [researcher] INFO: Tema escolhido (pt): D.B. Cooper: o sequestrador de avião que nunca foi encontrado
-23:43:31 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-23:43:31 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 166→169 tokens, US$0.0000, 1.2s
-23:43:32 [researcher] INFO: Fontes: D. B. Cooper (en), D. B. Cooper (pt)
-23:43:32 [scriptwriter] INFO: Escrevendo roteiro: D.B. Cooper: o sequestrador de avião que nunca foi encontrado
-23:43:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:43:59 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5419→407 tokens, US$0.0000, 26.5s
-23:43:59 [scriptwriter] INFO: Editando para retenção...
-23:44:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:44:20 [llm] INFO: gemini/gemini-3.5-flash [critica] 494→329 tokens, US$0.0000, 21.4s
-23:44:20 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 7}
-23:44:20 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-23:45:09 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:09 [llm] INFO: gemini/gemini-3.5-flash [provas] 5305→996 tokens, US$0.0000, 48.5s
-23:45:09 [scriptwriter] INFO: Checagem 1: 11 frases, 3 com problema, 1 para conferir
-23:45:09 [scriptwriter] INFO: Corrigindo:
-- "Um homem saltou de um avião a três mil metros de altura vestindo apenas terno, mocassins e portando quatro paraquedas." → contradiz: As fontes indicam que dois dos quatro paraquedas foram encontrados deixados a bordo do avião, portanto ele não saltou portando os quatro paraquedas.
-- "O FBI vasculhou toda a floresta por anos, mas no assento encontrou apenas sua gravata preta abandonada." → contradiz: As fontes indicam que o FBI encontrou múltiplos itens a bordo (66 impressões digitais, alfinete de gravata, gravata e dois paraquedas), contradizendo a afirmação de que encontraram apenas a gravata.
-- "Anos depois, um menino achou notas podres na beira de um rio, mas o resto da fortuna e o sequestrador nunca foram achados." → sem_base: As fontes mencionam que parte do dinheiro foi encontrada em 1980 na beira do rio, mas não afirmam que quem o encontrou foi um menino.
-23:45:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:19 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5345→272 tokens, US$0.0000, 10.7s
-23:45:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:45:41 [llm] INFO: gemini/gemini-3.5-flash [provas] 5300→939 tokens, US$0.0000, 22.0s
-23:45:41 [scriptwriter] INFO: Checagem 2: 11 frases, 1 com problema, 0 para conferir
-23:45:41 [scriptwriter] INFO: Corrigindo:
-- "Um homem saltou de um avião a três mil metros de altura vestindo apenas terno e mocassins." → contradiz: As fontes afirmam que ele também usava uma capa de chuva preta (raincoat), camisa branca e gravata, não apenas terno e mocassins.
-23:46:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:46:07 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5178→280 tokens, US$0.0000, 25.4s
-23:46:07 [scriptwriter] INFO: Roteiro salvo: 176 palavras, 995 caracteres, confiança baixa
-23:46:07 [ciclo] INFO: Fila EN vazia — gerando roteiro
-23:46:07 [scriptwriter] INFO: Escrevendo roteiro: The Oak Island money pit
-23:46:19 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:46:19 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2685→332 tokens, US$0.0000, 11.9s
-23:46:19 [scriptwriter] INFO: Editando para retenção...
-23:46:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:46:41 [llm] INFO: gemini/gemini-3.5-flash [critica] 467→284 tokens, US$0.0000, 22.8s
-23:46:41 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 6}
-23:46:41 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-23:47:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:47:00 [llm] INFO: gemini/gemini-3.5-flash [provas] 2530→1249 tokens, US$0.0000, 18.5s
-23:47:00 [scriptwriter] INFO: Checagem 1: 16 frases, 5 com problema, 0 para conferir
-23:47:00 [scriptwriter] INFO: Corrigindo:
-- "Over six hundred years ago, before Columbus ever sailed, someone engineered an ocean cove to hide a secret deep beneath the earth—and modern machines still cannot reach the bottom." → sem_base: As fontes mencionam análises em pântano indicando intrusão de água salgada no final do século XIV e especulação sobre manipulação humana, mas não afirmam que uma enseada foi projetada para esconder um segredo nem que máquinas modernas não conseguem alcançar o fundo.
-- "Rushed ocean water flooded the shaft, trapping their efforts." → sem_base: A fonte relata apenas que os trabalhos foram interrompidos por inundações ("where the work was halted by flooding"), sem especificar a origem da água nem descrever o evento como uma armadilha disparada.
-- "Someone had deliberately trapped the pit with sea tunnels." → sem_base: As fontes não confirmam a existência de túneis marítimos ou que o poço foi preparado intencionalmente com armadilhas; inclusive citam críticas que atribuem as inundações a fenômenos naturais.
-- "Analysis shows human manipulation altered the island long before settlers came, digging deep into clay and slate." → sem_base: A fonte menciona a hipótese de manipulação humana para a intrusão de água salgada no pântano e descreve a geologia de argila (clay) e ardósia (slate), mas não valida que análises comprovaram escavações profundas nesses materiais antes da chegada dos colonos.
-- "This centuries-old obsession cost fortunes and lives." → sem_base: O texto-fonte descreve as buscas e investimentos ao longo dos anos, mas não menciona especificamente a perda de vidas humanas.
-23:47:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:47:14 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2711→202 tokens, US$0.0000, 13.9s
-23:47:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:47:24 [llm] INFO: gemini/gemini-3.5-flash [provas] 2504→982 tokens, US$0.0000, 9.7s
-23:47:24 [scriptwriter] INFO: Checagem 2: 15 frases, 0 com problema, 0 para conferir
-23:47:24 [scriptwriter] INFO: Roteiro salvo: 153 palavras, 959 caracteres, confiança alta
-23:47:24 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-23:47:24 [visual_planner] INFO: 3 imagens reais disponíveis nos artigos-fonte
-23:47:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:47:45 [llm] INFO: gemini/gemini-3.5-flash [visual] 888→995 tokens, US$0.0000, 20.4s
-23:47:45 [visual_planner] INFO: 16 cenas (média 4.6s): 0 com imagem real, 16 com IA
 23:47:45 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
 23:47:45 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
 23:47:45 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
@@ -3998,3 +3909,92 @@ AttributeError: 'list' object has no attribute 'get'
 00:12:31 [produzir] INFO: ▶ Produzindo: The 11,500-Year-Old Mystery of Göbekli Tepe
 00:12:31 [produzir] INFO: Adiantado até 'plano visual': The 11,500-Year-Old Mystery of Göbekli Tepe
 00:12:31 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+14:08:09 [ciclo] INFO: — ciclo 24/12 14:08 —
+14:08:09 [ciclo] INFO: Aprovado automaticamente: A verdade por trás da maldição do rei Tutancâmon
+14:08:09 [ciclo] INFO: Vídeo PT de hoje: A verdade por trás da maldição do rei Tutancâmon
+14:08:09 [ciclo] WARNING: Sem vídeo EN hoje
+14:08:09 [produzir] INFO: ▶ Produzindo: A verdade por trás da maldição do rei Tutancâmon
+14:08:10 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 996 caracteres, restam só 712) — usando a voz do Gemini
+14:08:31 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 70.6s
+14:08:34 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+14:08:34 [tts] INFO: Legenda alinhada: 160 de 172 palavras batem com o Whisper
+14:08:34 [tts] WARNING: Cortando 5.9s de fala extra no início do áudio do Gemini
+14:08:34 [tts] INFO: Narração pronta (gemini): 64.5s, 172 palavras
+14:08:35 [visual_planner] INFO: 8 imagens reais disponíveis nos artigos-fonte
+14:08:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:08:54 [llm] INFO: gemini/gemini-3.5-flash [visual] 999→958 tokens, US$0.0000, 18.4s
+14:08:54 [visual_planner] INFO: 15 cenas (média 4.3s): 2 com imagem real, 13 com IA
+14:08:56 [broll] INFO: Cena  1 (5.3s): wikimedia O homem que financiou a busca pela tumba do rei Tutancâmon m
+14:09:00 [broll] INFO: Cena  2 (3.5s): ia        corte de navalha sobre uma picada de mosquito.
+14:09:04 [broll] INFO: Cena  3 (4.8s): ia        Em novembro de mil novecentos e vinte e dois, Howard Carter 
+14:09:06 [broll] INFO: Cena  4 (5.6s): ia        onde mais de cinco mil peças de marfim, ébano e ouro reluzia
+14:09:08 [broll] INFO: Cena  5 (5.1s): ia        Mas, naquele mesmo dia, uma cobra naja invadiu a casa de Car
+14:09:11 [broll] INFO: Cena  6 (2.9s): ia        o canário do arqueólogo ainda na gaiola.
+14:09:13 [broll] INFO: Cena  7 (3.3s): ia        Era a serpente real cobrando o primeiro sangue.
+14:09:16 [broll] INFO: Cena  8 (4.5s): ia        Semanas depois, Lord Carnarvon passou a navalha sobre a pica
+14:09:19 [broll] INFO: Cena  9 (2.9s): ia        A febre tomou conta do seu corpo e os órgãos falharam.
+14:09:23 [broll] INFO: Cena 10 (5.1s): ia        No instante exato em que ele morreu, o inexplicável acontece
+14:09:25 [broll] INFO: Cena 11 (3.3s): ia        Todas as luzes da cidade do Cairo se apagaram juntas.
+14:09:27 [broll] INFO: Cena 12 (4.4s): ia        Ao mesmo tempo, na Inglaterra, sua cadela uivou e caiu morta
+14:09:29 [broll] INFO: Cena 13 (4.2s): wikimedia Cientistas dizem que foi apenas uma infecção no sangue ou fu
+14:09:31 [broll] INFO: Cena 14 (4.3s): ia        Contudo, nenhuma teoria explicou a escuridão repentina na ca
+14:09:35 [broll] INFO: Cena 15 (5.9s): ia        Para você, tudo não passou de coincidência ou foi um aviso d
+14:09:35 [video_builder] INFO: Cena 1/15 (imagem, 5.3s)
+14:09:36 [video_builder] INFO: Encoder: x264
+14:09:42 [video_builder] INFO: Cena 2/15 (imagem, 3.5s)
+14:09:46 [video_builder] INFO: Cena 3/15 (imagem, 4.8s)
+14:09:51 [video_builder] INFO: Cena 4/15 (imagem, 5.6s)
+14:09:57 [video_builder] INFO: Cena 5/15 (imagem, 5.1s)
+14:10:03 [video_builder] INFO: Cena 6/15 (imagem, 2.9s)
+14:10:07 [video_builder] INFO: Cena 7/15 (imagem, 3.3s)
+14:10:11 [video_builder] INFO: Cena 8/15 (imagem, 4.5s)
+14:10:16 [video_builder] INFO: Cena 9/15 (imagem, 2.9s)
+14:10:20 [video_builder] INFO: Cena 10/15 (imagem, 5.1s)
+14:10:25 [video_builder] INFO: Cena 11/15 (imagem, 3.3s)
+14:10:30 [video_builder] INFO: Cena 12/15 (imagem, 4.4s)
+14:10:35 [video_builder] INFO: Cena 13/15 (imagem, 4.2s)
+14:10:40 [video_builder] INFO: Cena 14/15 (imagem, 4.3s)
+14:10:45 [video_builder] INFO: Cena 15/15 (imagem, 5.9s)
+14:10:52 [video_builder] INFO: Música: trilha_05.mp3
+14:11:44 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261224T030531Z_pt.mp4 (65.1s)
+14:11:44 [produzir] INFO: ✅ Pronto: A verdade por trás da maldição do rei Tutancâmon
+14:11:44 [produzir] INFO: ▶ Produzindo: O segredo macabro que a polícia de 1888 tentou esconder
+14:11:48 [broll] INFO: Cena  1 (5.8s): ia        Uma testemunha ouviu o suspeito de casaco escuro perguntar n
+14:11:52 [broll] INFO: Cena  2 (4.0s): ia        'Você quer?'. Annie Chapman respondeu 'sim'.
+14:11:56 [broll] INFO: Cena  3 (4.5s): ia        Poucos minutos depois, seu útero tinha sido removido.
+14:11:58 [broll] INFO: Cena  4 (4.6s): wikimedia Em 1888, no distrito miserável de Whitechapel,
+14:12:00 [broll] INFO: Cena  5 (4.6s): ia        quatro pence compravam apenas uma cama em formato de caixão,
+14:12:03 [broll] INFO: Cena  6 (5.0s): ia        mas o que a polícia encontrou naquelas sombras foi um horror
+14:12:06 [broll] INFO: Cena  7 (5.6s): ia        Cinco mulheres vulneráveis tiveram o mesmo fim trágico em um
+14:12:10 [broll] INFO: Cena  8 (4.4s): ia        todas com a garganta cortada. Não eram crimes comuns.
+14:12:12 [broll] INFO: Cena  9 (3.5s): wikimedia A imprensa espalhou o pânico divulgando a carta assinada com
+14:12:14 [broll] INFO: Cena 10 (5.0s): ia        o Estripador. A própria polícia apagou uma pichação num muro
+14:12:16 [broll] INFO: Cena 11 (2.9s): wikimedia por medo de revoltas violentas.
+14:12:18 [broll] INFO: Cena 12 (5.3s): ia        Só que a investigação ficou realmente estarrecida quando Geo
+14:12:20 [broll] INFO: Cena 13 (5.3s): wikimedia pelo correio. Dentro de uma pequena caixa, havia metade de u
+14:12:23 [broll] INFO: Cena 14 (5.6s): ia        de uma das vítimas. O mistério jamais foi resolvido pela Sco
+14:12:25 [broll] INFO: Cena 15 (5.8s): wikimedia Na sua opinião, Jack era um médico da elite ou um monstro in
+14:12:25 [video_builder] INFO: Cena 1/15 (imagem, 5.8s)
+14:12:31 [video_builder] INFO: Cena 2/15 (imagem, 4.0s)
+14:12:36 [video_builder] INFO: Cena 3/15 (imagem, 4.5s)
+14:12:41 [video_builder] INFO: Cena 4/15 (imagem, 4.6s)
+14:12:47 [video_builder] INFO: Cena 5/15 (imagem, 4.6s)
+14:12:52 [video_builder] INFO: Cena 6/15 (imagem, 5.0s)
+14:12:57 [video_builder] INFO: Cena 7/15 (imagem, 5.6s)
+14:13:04 [video_builder] INFO: Cena 8/15 (imagem, 4.4s)
+14:13:09 [video_builder] INFO: Cena 9/15 (imagem, 3.5s)
+14:13:14 [video_builder] INFO: Cena 10/15 (imagem, 5.0s)
+14:13:20 [video_builder] INFO: Cena 11/15 (imagem, 2.9s)
+14:13:24 [video_builder] INFO: Cena 12/15 (imagem, 5.3s)
+14:13:30 [video_builder] INFO: Cena 13/15 (imagem, 5.3s)
+14:13:36 [video_builder] INFO: Cena 14/15 (imagem, 5.6s)
+14:13:42 [video_builder] INFO: Cena 15/15 (imagem, 5.8s)
+14:13:50 [video_builder] INFO: Música: trilha_08.mp3
+14:14:50 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261222T084211Z_pt.mp4 (71.8s)
+14:14:50 [produzir] INFO: ✅ Pronto: O segredo macabro que a polícia de 1888 tentou esconder
+14:14:50 [produzir] INFO: ▶ Produzindo: The 11,500-Year-Old Mystery of Göbekli Tepe
+14:14:50 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+14:14:50 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+14:14:50 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+14:14:50 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+14:14:50 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo

@@ -1,3 +1,14 @@
 {
-  "data": "2026-12-24"
+  "data": "2026-12-24",
+  "pt": {
+    "script": "20261224T030531Z_pt",
+    "titulo": "A verdade por trás da maldição do rei Tutancâmon",
+    "aprovacao": "automatica",
+    "posts": {}
+  },
+  "en": {
+    "script": null,
+    "motivo": "nenhum roteiro válido na fila",
+    "posts": {}
+  }
 }

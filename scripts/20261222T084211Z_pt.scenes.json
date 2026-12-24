@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A dark shadowy silhouette of a man in a Victorian top hat and heavy dark overcoat standing in a foggy London alleyway at night, illuminated by a distant gas lamp., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/132363aa3eb37fbd.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -19,6 +26,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A Victorian woman wearing a humble shawl and long apron speaking to a mysterious man shrouded in dense night fog on cobblestone streets, Victorian London 1888 atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2d5dd3b229a354b5.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -30,6 +44,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. An abandoned Victorian bonnet and a worn leather doctor's Gladstone bag lying on wet cobblestones in a dark empty alley, gaslight reflection, mysterious crime scene context., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6e690e1976ec272f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -47,6 +68,13 @@
         "autor": "Ordnance Survey; modified by User:ΑΩ"
       },
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A grim narrow street in 1888 Whitechapel London, dilapidated brick tenement buildings, thick smog, impoverished Victorian residents walking in shadows under flickering gas lamps., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Whitechapel_Spitalfields_7_murders.JPG/1280px-Whitechapel_Spitalfields_7_murders.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0fe842015e256859.jpg",
+      "credito": "Whitechapel Spitalfields 7 murders.JPG — Ordnance Survey; modified by User:ΑΩ (Public domain)"
     }
   },
   {
@@ -58,6 +86,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. Inside a dim Victorian doss house in Whitechapel, narrow wooden coffin beds lined up in a row, exhausted workers sleeping under heavy blankets, gloomy historic interior., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ad967c750fbcbc27.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -69,6 +104,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A 1888 Victorian police constable holding a lit bullseye lantern, peering into a dark pitch-black alleyway with a tense shocked expression, dramatic cinematic shadows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/13a0fcd990e45b18.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -80,6 +122,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. Five antique pocket watches lying on a dark wooden table next to vintage Victorian street maps, gloomy candlelight casting long shadows, mysterious timeline concept., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ee3862366317ba7a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -91,6 +140,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. Close-up of a sharp Victorian surgical scalpel resting beside an open vintage leather medical pouch on a dimly lit wooden desk, ominous low key lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8ecc6f19bb01b6ce.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -108,6 +164,13 @@
         "autor": "Unknown authorUnknown author"
       },
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A young Victorian London street newsboy holding up a newspaper headline broadsheet about the Whitechapel murderer, crowded foggy street in 1888, dramatic street lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/The_Penny_Illustrated_Paper_-_September_8%2C_1888_-_Jack_the_Ripper.jpg/1280px-The_Penny_Illustrated_Paper_-_September_8%2C_1888_-_Jack_the_Ripper.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/92923d982ae85636.jpg",
+      "credito": "The Penny Illustrated Paper - September 8, 1888 - Jack the Ripper.jpg — Unknown authorUnknown author (Public domain)"
     }
   },
   {
@@ -119,6 +182,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A Victorian police officer scrubbing chalk writing off a damp red brick wall in a dark alley just before dawn, lantern light, secret removal., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a4a6d6abbf1f06f2.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -136,6 +206,13 @@
         "autor": "R. Taylor (R. &amp; E. Taylor (Firm))"
       },
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. An angry crowd of Victorian working-class men holding torches and lanterns in a foggy London square at night, tense atmospheric historical scene, 1888., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/JacktheRipper1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a549fbb0532eb94c.jpg",
+      "credito": "JacktheRipper1888.jpg — R. Taylor (R. &amp; E. Taylor (Firm)) (Public domain)"
     }
   },
   {
@@ -147,6 +224,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. Hands of a Victorian man opening a small rustic wooden postal box on a dark mahogany desk beside a flickering oil lamp, suspenseful low lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0fe0f195599eff54.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -164,6 +248,13 @@
         "autor": "Unknown authorUnknown author (credited to Jack the Ripper)"
       },
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A small Victorian wooden box containing a glass jar filled with amber preservative fluid, resting beside an old handwritten letter, dark historic library backdrop., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/FromHellLetter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6d1041056c499053.jpg",
+      "credito": "FromHellLetter.jpg — Unknown authorUnknown author (credited to Jack the Ripper) (Public domain)"
     }
   },
   {
@@ -175,6 +266,13 @@
     "visual": {
       "real": null,
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A 1888 Scotland Yard detective desk filled with scattered case files, magnifying glass, brass inkwell, and unanswered notes under a green banker lamp., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3a5079e82ca7769d.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -192,6 +290,13 @@
         "autor": "William Mecham"
       },
       "ia": "Victorian London, 1888, Whitechapel, period-accurate clothing and technology. A top hat, silver-headed cane, and surgical instruments laid next to dramatic Victorian newspaper clippings on a dark velvet surface, split lighting effect., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/JacktheRipperPuck.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4e7076d3d999f4c7.jpg",
+      "credito": "JacktheRipperPuck.jpg — William Mecham (Public domain)"
     }
   }
 ]

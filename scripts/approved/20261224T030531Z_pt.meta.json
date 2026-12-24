@@ -42,5 +42,22 @@
       "titulo": "Maldição do faraó",
       "url": "https://pt.wikipedia.org/wiki/Maldi%C3%A7%C3%A3o_do_fara%C3%B3"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-24",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-24 14:11:44"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Aspergillus niger 01.jpg — ? (Public domain)",
+    "George Herbert, 5th Earl of Carnarvon, reading (cropped).jpg — Harry Burton (Public domain)"
+  ],
+  "imagens_ia": 13,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261224T030531Z_pt.mp4",
+  "duracao_seg": 65.1
 }

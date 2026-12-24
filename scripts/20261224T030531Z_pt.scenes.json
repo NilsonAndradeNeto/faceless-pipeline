@@ -1,0 +1,284 @@
+[
+  {
+    "n": 1,
+    "texto": "O homem que financiou a busca pela tumba do rei Tutancâmon morreu por causa de um simples",
+    "inicio": 0.0,
+    "fim": 5.31,
+    "duracao": 5.31,
+    "visual": {
+      "real": {
+        "nome": "George Herbert, 5th Earl of Carnarvon, reading (cropped).jpg",
+        "descricao": "George Herbert, 5th Earl of Carnarvon, at Howard Carter’s home on the Theban west bank, according to Griffith Institute, Oxford",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/George_Herbert%2C_5th_Earl_of_Carnarvon%2C_reading_%28cropped%29.jpg/1280px-George_Herbert%2C_5th_Earl_of_Carnarvon%2C_reading_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Harry Burton"
+      },
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A 1920s wealthy British nobleman wearing a vintage linen suit and fedora hat standing in a dusty Egyptian desert landscape near valley tombs, sun setting dramatically, cinematic mystery light., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/George_Herbert%2C_5th_Earl_of_Carnarvon%2C_reading_%28cropped%29.jpg/1280px-George_Herbert%2C_5th_Earl_of_Carnarvon%2C_reading_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/956dd36cc1ead732.jpg",
+      "credito": "George Herbert, 5th Earl of Carnarvon, reading (cropped).jpg — Harry Burton (Public domain)"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "corte de navalha sobre uma picada de mosquito.",
+    "inicio": 5.31,
+    "fim": 8.85,
+    "duracao": 3.54,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. Close-up shot of a 1920s vintage brass razor resting on a wooden table beside a small glass bottle of antiseptic tincture, warm dim room lighting, moody atmospheric shadows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/91c3604433ff5ca4.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "Em novembro de mil novecentos e vinte e dois, Howard Carter encontrou a escada do túmulo,",
+    "inicio": 8.85,
+    "fim": 13.69,
+    "duracao": 4.84,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A stone staircase carved into the desert sand leading down into pitch black darkness beneath ancient Egyptian rocks, illuminated by the warm beam of a vintage kerosene lamp, 1920s excavation atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b41a5a45ad3526b4.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "onde mais de cinco mil peças de marfim, ébano e ouro reluziam na escuridão.",
+    "inicio": 13.69,
+    "fim": 19.31,
+    "duracao": 5.62,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. Inside a cramped ancient Egyptian burial chamber, golden treasures, ornate gilded chests, ebony furniture, and ivory statues gleam brilliantly under a soft flickering spotlight surrounded by deep shadows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a65cd4ed964427d9.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "Mas, naquele mesmo dia, uma cobra naja invadiu a casa de Carter e devorou",
+    "inicio": 19.31,
+    "fim": 24.37,
+    "duracao": 5.06,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A dark Egyptian cobra snake slithering across a dusty wooden floor inside a 1920s colonial house, dramatic low camera angle, shadows cast by vintage wooden furniture., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7aa00ce97e90e63d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "o canário do arqueólogo ainda na gaiola.",
+    "inicio": 24.37,
+    "fim": 27.29,
+    "duracao": 2.92,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. An ornate antique brass birdcage sitting on a mahogany side table near an open window, empty and slightly tilted, soft mysterious late afternoon light streaming through linen curtains., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e5ec661ab0947dab.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "Era a serpente real cobrando o primeiro sangue.",
+    "inicio": 27.29,
+    "fim": 30.61,
+    "duracao": 3.32,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. Ancient Egyptian relief wall carving depicting the sacred royal cobra Uraeus, illuminated by glowing torchlight, detailed gold and blue lapis lazuli inlays, mystical stone texture., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4e78477c50a8e62a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "Semanas depois, Lord Carnarvon passou a navalha sobre a picada infeccionada.",
+    "inicio": 30.61,
+    "fim": 35.11,
+    "duracao": 4.5,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A man silhouette sitting at a vintage washbasin table with a silver mirror, holding a vintage straight razor in semi darkness, warm moody candlelight, cinematic mystery aesthetic., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7d275c2bbf70cb76.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "A febre tomou conta do seu corpo e os órgãos falharam.",
+    "inicio": 35.11,
+    "fim": 37.97,
+    "duracao": 2.86,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A dark 1920s hotel bedroom seen from high angle, an unmade brass bed illuminated by a weak bedside lamp, medicine bottles on a nightstand, ominous heavy shadows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/456317b0ec2768ee.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "No instante exato em que ele morreu, o inexplicável aconteceu.",
+    "inicio": 37.97,
+    "fim": 43.03,
+    "duracao": 5.06,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A vintage grandfather clock standing in a dark grand room, its hands stopped precisely at midnight, dramatic shadows and ethereal mist swirling across the wooden floorboards., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f70d6b3b5a8ff7d8.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Todas as luzes da cidade do Cairo se apagaram juntas.",
+    "inicio": 43.03,
+    "fim": 46.37,
+    "duracao": 3.34,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A wide night skyline view of Cairo in the 1920s along the Nile river completely plunged into pitch darkness, stars shining brightly above silent black city silhouettes., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/fd5d6996a0aa87a3.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "Ao mesmo tempo, na Inglaterra, sua cadela uivou e caiu morta.",
+    "inicio": 46.37,
+    "fim": 50.79,
+    "duracao": 4.42,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A cozy 1920s English countryside estate hallway at night, an empty vintage dog bed beside a silent fireplace, moonlight streaming through leaded glass windows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2b62a97e5b081c1d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "Cientistas dizem que foi apenas uma infecção no sangue ou fungos antigos.",
+    "inicio": 50.79,
+    "fim": 54.99,
+    "duracao": 4.2,
+    "visual": {
+      "real": {
+        "nome": "Aspergillus niger 01.jpg",
+        "descricao": "",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Aspergillus_niger_01.jpg/1280px-Aspergillus_niger_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "?"
+      },
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. Microscopic view of ancient fungal spores glistening with glowing green particles against a dark organic texture, scientific laboratory aesthetic, dramatic dark field lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Aspergillus_niger_01.jpg/1280px-Aspergillus_niger_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/98a54f9a415bd3cf.jpg",
+      "credito": "Aspergillus niger 01.jpg — ? (Public domain)"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Contudo, nenhuma teoria explicou a escuridão repentina na capital inteira.",
+    "inicio": 54.99,
+    "fim": 59.27,
+    "duracao": 4.28,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. An old vintage streetlamp on a 1920s Cairo street standing unlit under a dark stormy night sky, shadows cast over cobblestones, mysterious atmospheric lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c2bc5f31d2f1cd01.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "Para você, tudo não passou de coincidência ou foi um aviso do passado?",
+    "inicio": 59.27,
+    "fim": 65.14999999999999,
+    "duracao": 5.88,
+    "visual": {
+      "real": null,
+      "ia": "Egypt and England, 1920s, period-accurate clothing and technology. A golden ancient Egyptian amulet resting on ancient papyrus scrolls beside a glowing oil candle in a dark room, ethereal dust motes floating in light rays, mystery backdrop., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/cf5cc3d59afe874a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

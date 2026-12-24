@@ -1,0 +1,862 @@
+[
+  {
+    "palavra": "O",
+    "inicio": 0.15,
+    "fim": 0.35
+  },
+  {
+    "palavra": "homem",
+    "inicio": 0.35,
+    "fim": 0.63
+  },
+  {
+    "palavra": "que",
+    "inicio": 0.63,
+    "fim": 0.79
+  },
+  {
+    "palavra": "financiou",
+    "inicio": 0.79,
+    "fim": 1.43
+  },
+  {
+    "palavra": "a",
+    "inicio": 1.43,
+    "fim": 1.57
+  },
+  {
+    "palavra": "busca",
+    "inicio": 1.57,
+    "fim": 1.85
+  },
+  {
+    "palavra": "pela",
+    "inicio": 1.85,
+    "fim": 2.17
+  },
+  {
+    "palavra": "tumba",
+    "inicio": 2.17,
+    "fim": 2.55
+  },
+  {
+    "palavra": "do",
+    "inicio": 2.55,
+    "fim": 2.71
+  },
+  {
+    "palavra": "rei",
+    "inicio": 2.71,
+    "fim": 2.95
+  },
+  {
+    "palavra": "Tutancâmon",
+    "inicio": 2.95,
+    "fim": 3.87
+  },
+  {
+    "palavra": "morreu",
+    "inicio": 3.87,
+    "fim": 4.19
+  },
+  {
+    "palavra": "por",
+    "inicio": 4.19,
+    "fim": 4.37
+  },
+  {
+    "palavra": "causa",
+    "inicio": 4.37,
+    "fim": 4.57
+  },
+  {
+    "palavra": "de",
+    "inicio": 4.57,
+    "fim": 4.77
+  },
+  {
+    "palavra": "um",
+    "inicio": 4.77,
+    "fim": 4.85
+  },
+  {
+    "palavra": "simples",
+    "inicio": 4.85,
+    "fim": 5.31
+  },
+  {
+    "palavra": "corte",
+    "inicio": 5.31,
+    "fim": 5.87
+  },
+  {
+    "palavra": "de",
+    "inicio": 5.87,
+    "fim": 6.01
+  },
+  {
+    "palavra": "navalha",
+    "inicio": 6.01,
+    "fim": 6.53
+  },
+  {
+    "palavra": "sobre",
+    "inicio": 6.53,
+    "fim": 6.79
+  },
+  {
+    "palavra": "uma",
+    "inicio": 6.79,
+    "fim": 7.05
+  },
+  {
+    "palavra": "picada",
+    "inicio": 7.05,
+    "fim": 7.51
+  },
+  {
+    "palavra": "de",
+    "inicio": 7.51,
+    "fim": 7.67
+  },
+  {
+    "palavra": "mosquito.",
+    "inicio": 7.67,
+    "fim": 8.39
+  },
+  {
+    "palavra": "Em",
+    "inicio": 8.85,
+    "fim": 8.99
+  },
+  {
+    "palavra": "novembro",
+    "inicio": 8.99,
+    "fim": 9.45
+  },
+  {
+    "palavra": "de",
+    "inicio": 9.45,
+    "fim": 9.57
+  },
+  {
+    "palavra": "mil",
+    "inicio": 9.57,
+    "fim": 9.81
+  },
+  {
+    "palavra": "novecentos",
+    "inicio": 9.81,
+    "fim": 10.05
+  },
+  {
+    "palavra": "e",
+    "inicio": 10.05,
+    "fim": 10.29
+  },
+  {
+    "palavra": "vinte",
+    "inicio": 10.29,
+    "fim": 10.53
+  },
+  {
+    "palavra": "e",
+    "inicio": 10.53,
+    "fim": 10.77
+  },
+  {
+    "palavra": "dois,",
+    "inicio": 10.77,
+    "fim": 11.01
+  },
+  {
+    "palavra": "Howard",
+    "inicio": 11.01,
+    "fim": 11.27
+  },
+  {
+    "palavra": "Carter",
+    "inicio": 11.27,
+    "fim": 11.69
+  },
+  {
+    "palavra": "encontrou",
+    "inicio": 11.69,
+    "fim": 12.25
+  },
+  {
+    "palavra": "a",
+    "inicio": 12.25,
+    "fim": 12.37
+  },
+  {
+    "palavra": "escada",
+    "inicio": 12.37,
+    "fim": 12.73
+  },
+  {
+    "palavra": "do",
+    "inicio": 12.73,
+    "fim": 12.91
+  },
+  {
+    "palavra": "túmulo,",
+    "inicio": 12.91,
+    "fim": 13.59
+  },
+  {
+    "palavra": "onde",
+    "inicio": 13.69,
+    "fim": 13.85
+  },
+  {
+    "palavra": "mais",
+    "inicio": 13.85,
+    "fim": 14.05
+  },
+  {
+    "palavra": "de",
+    "inicio": 14.05,
+    "fim": 14.25
+  },
+  {
+    "palavra": "cinco",
+    "inicio": 14.25,
+    "fim": 14.75
+  },
+  {
+    "palavra": "mil",
+    "inicio": 14.75,
+    "fim": 15.01
+  },
+  {
+    "palavra": "peças",
+    "inicio": 15.01,
+    "fim": 15.47
+  },
+  {
+    "palavra": "de",
+    "inicio": 15.47,
+    "fim": 15.67
+  },
+  {
+    "palavra": "marfim,",
+    "inicio": 15.67,
+    "fim": 16.59
+  },
+  {
+    "palavra": "ébano",
+    "inicio": 16.59,
+    "fim": 16.83
+  },
+  {
+    "palavra": "e",
+    "inicio": 16.83,
+    "fim": 17.07
+  },
+  {
+    "palavra": "ouro",
+    "inicio": 17.07,
+    "fim": 17.29
+  },
+  {
+    "palavra": "reluziam",
+    "inicio": 17.29,
+    "fim": 18.01
+  },
+  {
+    "palavra": "na",
+    "inicio": 18.01,
+    "fim": 18.17
+  },
+  {
+    "palavra": "escuridão.",
+    "inicio": 18.17,
+    "fim": 19.11
+  },
+  {
+    "palavra": "Mas,",
+    "inicio": 19.31,
+    "fim": 19.65
+  },
+  {
+    "palavra": "naquele",
+    "inicio": 19.65,
+    "fim": 20.31
+  },
+  {
+    "palavra": "mesmo",
+    "inicio": 20.31,
+    "fim": 20.59
+  },
+  {
+    "palavra": "dia,",
+    "inicio": 20.59,
+    "fim": 21.09
+  },
+  {
+    "palavra": "uma",
+    "inicio": 21.09,
+    "fim": 21.53
+  },
+  {
+    "palavra": "cobra",
+    "inicio": 21.53,
+    "fim": 21.96
+  },
+  {
+    "palavra": "naja",
+    "inicio": 21.96,
+    "fim": 22.39
+  },
+  {
+    "palavra": "invadiu",
+    "inicio": 22.39,
+    "fim": 22.79
+  },
+  {
+    "palavra": "a",
+    "inicio": 22.79,
+    "fim": 22.99
+  },
+  {
+    "palavra": "casa",
+    "inicio": 22.99,
+    "fim": 23.17
+  },
+  {
+    "palavra": "de",
+    "inicio": 23.17,
+    "fim": 23.35
+  },
+  {
+    "palavra": "Carter",
+    "inicio": 23.35,
+    "fim": 23.61
+  },
+  {
+    "palavra": "e",
+    "inicio": 23.67,
+    "fim": 24.01
+  },
+  {
+    "palavra": "devorou",
+    "inicio": 24.01,
+    "fim": 24.37
+  },
+  {
+    "palavra": "o",
+    "inicio": 24.37,
+    "fim": 24.51
+  },
+  {
+    "palavra": "canário",
+    "inicio": 24.51,
+    "fim": 24.95
+  },
+  {
+    "palavra": "do",
+    "inicio": 24.95,
+    "fim": 25.13
+  },
+  {
+    "palavra": "arqueólogo",
+    "inicio": 25.13,
+    "fim": 25.69
+  },
+  {
+    "palavra": "ainda",
+    "inicio": 25.69,
+    "fim": 26.05
+  },
+  {
+    "palavra": "na",
+    "inicio": 26.05,
+    "fim": 26.31
+  },
+  {
+    "palavra": "gaiola.",
+    "inicio": 26.31,
+    "fim": 26.89
+  },
+  {
+    "palavra": "Era",
+    "inicio": 27.29,
+    "fim": 27.51
+  },
+  {
+    "palavra": "a",
+    "inicio": 27.51,
+    "fim": 27.65
+  },
+  {
+    "palavra": "serpente",
+    "inicio": 27.65,
+    "fim": 28.13
+  },
+  {
+    "palavra": "real",
+    "inicio": 28.13,
+    "fim": 28.41
+  },
+  {
+    "palavra": "cobrando",
+    "inicio": 28.41,
+    "fim": 28.87
+  },
+  {
+    "palavra": "o",
+    "inicio": 28.87,
+    "fim": 29.03
+  },
+  {
+    "palavra": "primeiro",
+    "inicio": 29.03,
+    "fim": 29.41
+  },
+  {
+    "palavra": "sangue.",
+    "inicio": 29.41,
+    "fim": 29.95
+  },
+  {
+    "palavra": "Semanas",
+    "inicio": 30.61,
+    "fim": 30.95
+  },
+  {
+    "palavra": "depois,",
+    "inicio": 30.95,
+    "fim": 31.77
+  },
+  {
+    "palavra": "Lord",
+    "inicio": 31.77,
+    "fim": 31.89
+  },
+  {
+    "palavra": "Carnarvon",
+    "inicio": 31.89,
+    "fim": 32.45
+  },
+  {
+    "palavra": "passou",
+    "inicio": 32.45,
+    "fim": 32.73
+  },
+  {
+    "palavra": "a",
+    "inicio": 32.73,
+    "fim": 32.91
+  },
+  {
+    "palavra": "navalha",
+    "inicio": 32.91,
+    "fim": 33.31
+  },
+  {
+    "palavra": "sobre",
+    "inicio": 33.31,
+    "fim": 33.51
+  },
+  {
+    "palavra": "a",
+    "inicio": 33.51,
+    "fim": 33.65
+  },
+  {
+    "palavra": "picada",
+    "inicio": 33.65,
+    "fim": 33.97
+  },
+  {
+    "palavra": "infeccionada.",
+    "inicio": 33.97,
+    "fim": 34.79
+  },
+  {
+    "palavra": "A",
+    "inicio": 35.11,
+    "fim": 35.29
+  },
+  {
+    "palavra": "febre",
+    "inicio": 35.29,
+    "fim": 35.61
+  },
+  {
+    "palavra": "tomou",
+    "inicio": 35.61,
+    "fim": 35.95
+  },
+  {
+    "palavra": "conta",
+    "inicio": 35.95,
+    "fim": 36.23
+  },
+  {
+    "palavra": "do",
+    "inicio": 36.23,
+    "fim": 36.39
+  },
+  {
+    "palavra": "seu",
+    "inicio": 36.39,
+    "fim": 36.49
+  },
+  {
+    "palavra": "corpo",
+    "inicio": 36.49,
+    "fim": 36.81
+  },
+  {
+    "palavra": "e",
+    "inicio": 36.81,
+    "fim": 37.43
+  },
+  {
+    "palavra": "os",
+    "inicio": 37.43,
+    "fim": 37.59
+  },
+  {
+    "palavra": "órgãos",
+    "inicio": 37.59,
+    "fim": 37.91
+  },
+  {
+    "palavra": "falharam.",
+    "inicio": 37.91,
+    "fim": 38.51
+  },
+  {
+    "palavra": "No",
+    "inicio": 37.97,
+    "fim": 39.09
+  },
+  {
+    "palavra": "instante",
+    "inicio": 39.09,
+    "fim": 39.49
+  },
+  {
+    "palavra": "exato",
+    "inicio": 39.49,
+    "fim": 40.01
+  },
+  {
+    "palavra": "em",
+    "inicio": 40.01,
+    "fim": 40.15
+  },
+  {
+    "palavra": "que",
+    "inicio": 40.15,
+    "fim": 40.21
+  },
+  {
+    "palavra": "ele",
+    "inicio": 40.21,
+    "fim": 40.31
+  },
+  {
+    "palavra": "morreu,",
+    "inicio": 40.31,
+    "fim": 40.75
+  },
+  {
+    "palavra": "o",
+    "inicio": 40.75,
+    "fim": 41.11
+  },
+  {
+    "palavra": "inexplicável",
+    "inicio": 41.11,
+    "fim": 41.83
+  },
+  {
+    "palavra": "aconteceu.",
+    "inicio": 41.83,
+    "fim": 42.33
+  },
+  {
+    "palavra": "Todas",
+    "inicio": 43.03,
+    "fim": 43.39
+  },
+  {
+    "palavra": "as",
+    "inicio": 43.39,
+    "fim": 43.57
+  },
+  {
+    "palavra": "luzes",
+    "inicio": 43.57,
+    "fim": 43.93
+  },
+  {
+    "palavra": "da",
+    "inicio": 43.93,
+    "fim": 44.05
+  },
+  {
+    "palavra": "cidade",
+    "inicio": 44.05,
+    "fim": 44.35
+  },
+  {
+    "palavra": "do",
+    "inicio": 44.35,
+    "fim": 44.57
+  },
+  {
+    "palavra": "Cairo",
+    "inicio": 44.57,
+    "fim": 44.81
+  },
+  {
+    "palavra": "se",
+    "inicio": 44.81,
+    "fim": 44.99
+  },
+  {
+    "palavra": "apagaram",
+    "inicio": 44.99,
+    "fim": 45.37
+  },
+  {
+    "palavra": "juntas.",
+    "inicio": 45.37,
+    "fim": 45.97
+  },
+  {
+    "palavra": "Ao",
+    "inicio": 46.37,
+    "fim": 46.49
+  },
+  {
+    "palavra": "mesmo",
+    "inicio": 46.49,
+    "fim": 46.67
+  },
+  {
+    "palavra": "tempo,",
+    "inicio": 46.67,
+    "fim": 47.17
+  },
+  {
+    "palavra": "na",
+    "inicio": 47.17,
+    "fim": 47.25
+  },
+  {
+    "palavra": "Inglaterra,",
+    "inicio": 47.25,
+    "fim": 47.83
+  },
+  {
+    "palavra": "sua",
+    "inicio": 47.83,
+    "fim": 48.17
+  },
+  {
+    "palavra": "cadela",
+    "inicio": 48.17,
+    "fim": 48.53
+  },
+  {
+    "palavra": "uivou",
+    "inicio": 48.53,
+    "fim": 48.95
+  },
+  {
+    "palavra": "e",
+    "inicio": 48.95,
+    "fim": 49.41
+  },
+  {
+    "palavra": "caiu",
+    "inicio": 49.41,
+    "fim": 49.71
+  },
+  {
+    "palavra": "morta.",
+    "inicio": 49.71,
+    "fim": 50.17
+  },
+  {
+    "palavra": "Cientistas",
+    "inicio": 50.79,
+    "fim": 51.27
+  },
+  {
+    "palavra": "dizem",
+    "inicio": 51.27,
+    "fim": 51.65
+  },
+  {
+    "palavra": "que",
+    "inicio": 51.65,
+    "fim": 51.77
+  },
+  {
+    "palavra": "foi",
+    "inicio": 51.77,
+    "fim": 51.89
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 51.89,
+    "fim": 52.13
+  },
+  {
+    "palavra": "uma",
+    "inicio": 52.13,
+    "fim": 52.37
+  },
+  {
+    "palavra": "infecção",
+    "inicio": 52.37,
+    "fim": 52.77
+  },
+  {
+    "palavra": "no",
+    "inicio": 52.77,
+    "fim": 52.91
+  },
+  {
+    "palavra": "sangue",
+    "inicio": 52.91,
+    "fim": 53.37
+  },
+  {
+    "palavra": "ou",
+    "inicio": 53.37,
+    "fim": 53.61
+  },
+  {
+    "palavra": "fungos",
+    "inicio": 53.61,
+    "fim": 53.95
+  },
+  {
+    "palavra": "antigos.",
+    "inicio": 53.95,
+    "fim": 54.43
+  },
+  {
+    "palavra": "Contudo,",
+    "inicio": 54.99,
+    "fim": 55.59
+  },
+  {
+    "palavra": "nenhuma",
+    "inicio": 55.59,
+    "fim": 56.05
+  },
+  {
+    "palavra": "teoria",
+    "inicio": 56.05,
+    "fim": 56.51
+  },
+  {
+    "palavra": "explicou",
+    "inicio": 56.51,
+    "fim": 57.13
+  },
+  {
+    "palavra": "a",
+    "inicio": 57.13,
+    "fim": 57.25
+  },
+  {
+    "palavra": "escuridão",
+    "inicio": 57.25,
+    "fim": 57.71
+  },
+  {
+    "palavra": "repentina",
+    "inicio": 57.71,
+    "fim": 58.25
+  },
+  {
+    "palavra": "na",
+    "inicio": 58.25,
+    "fim": 58.41
+  },
+  {
+    "palavra": "capital",
+    "inicio": 58.41,
+    "fim": 58.67
+  },
+  {
+    "palavra": "inteira.",
+    "inicio": 58.67,
+    "fim": 59.27
+  },
+  {
+    "palavra": "Para",
+    "inicio": 59.27,
+    "fim": 60.07
+  },
+  {
+    "palavra": "você,",
+    "inicio": 60.07,
+    "fim": 60.83
+  },
+  {
+    "palavra": "tudo",
+    "inicio": 60.83,
+    "fim": 61.13
+  },
+  {
+    "palavra": "não",
+    "inicio": 61.13,
+    "fim": 61.33
+  },
+  {
+    "palavra": "passou",
+    "inicio": 61.33,
+    "fim": 61.59
+  },
+  {
+    "palavra": "de",
+    "inicio": 61.59,
+    "fim": 61.75
+  },
+  {
+    "palavra": "coincidência",
+    "inicio": 61.75,
+    "fim": 62.35
+  },
+  {
+    "palavra": "ou",
+    "inicio": 62.35,
+    "fim": 62.89
+  },
+  {
+    "palavra": "foi",
+    "inicio": 62.89,
+    "fim": 63.15
+  },
+  {
+    "palavra": "um",
+    "inicio": 63.15,
+    "fim": 63.31
+  },
+  {
+    "palavra": "aviso",
+    "inicio": 63.31,
+    "fim": 63.79
+  },
+  {
+    "palavra": "do",
+    "inicio": 63.79,
+    "fim": 63.95
+  },
+  {
+    "palavra": "passado?",
+    "inicio": 63.95,
+    "fim": 64.55
+  }
+]
