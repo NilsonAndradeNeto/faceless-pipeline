@@ -1,12 +1,3 @@
-23:35:31 [scriptwriter] INFO: Escrevendo roteiro: Kaspar Hauser, the boy who appeared out of nowhere
-23:35:53 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:35:53 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2917→368 tokens, US$0.0000, 22.0s
-23:35:53 [scriptwriter] INFO: Editando para retenção...
-23:36:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:36:12 [llm] INFO: gemini/gemini-3.5-flash [critica] 480→279 tokens, US$0.0000, 19.2s
-23:36:12 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
-23:36:12 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-23:36:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 23:36:39 [llm] INFO: gemini/gemini-3.5-flash [provas] 2751→913 tokens, US$0.0000, 26.3s
 23:36:39 [scriptwriter] INFO: Checagem 1: 11 frases, 1 com problema, 0 para conferir
 23:36:39 [scriptwriter] INFO: Corrigindo:
@@ -3998,3 +3989,12 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 00:04:47 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 00:04:47 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 00:04:47 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+14:09:34 [ciclo] INFO: — ciclo 25/12 14:09 —
+14:09:34 [ciclo] WARNING: Sem vídeo PT hoje
+14:09:34 [ciclo] WARNING: Sem vídeo EN hoje
+14:09:34 [produzir] INFO: ▶ Produzindo: The 11,500-Year-Old Mystery of Göbekli Tepe
+14:09:35 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
+14:09:35 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
+14:09:35 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
+14:09:35 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
+14:09:35 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
