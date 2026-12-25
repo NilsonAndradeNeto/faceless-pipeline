@@ -42,11 +42,20 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-23",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2026-12-25 14:09:35"
+    "progresso": 1.0,
+    "atualizado": "2026-12-25 19:43:50"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Göbekli Tepe, Urfa.jpg — Teomancimit (CC BY-SA 3.0)",
+    "Klaus Schmidt Monumento 2014 5.jpg — Ordercrazy (CC0)",
+    "The archaeological site of Göbekli Tepe - main excavation area.png — German Archaeological Institute, photo E. Kücük. (CC BY 4.0)",
+    "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg — Sue Fleckney (CC BY-SA 2.0)"
+  ],
+  "imagens_ia": 13,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261223T031554Z_en.mp4",
+  "duracao_seg": 77.6
 }

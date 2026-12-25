@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Pre-pottery Neolithic hunter-gatherers wearing animal hides hauling a massive T-shaped stone pillar using wooden rollers and thick ropes on a dusty Anatolian hilltop under a clear blue sky, wide angle shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5c8673208003cb10.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -25,6 +32,13 @@
         "autor": "Ordercrazy"
       },
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. An archaeologist in 1990s sun hat and field vest walking up a dry, grassy Anatolian mound covered in flint artifacts, golden afternoon light, landscape view., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Klaus_Schmidt_Monumento_2014_5.jpg/1280px-Klaus_Schmidt_Monumento_2014_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/fb017770f47ad72a.jpg",
+      "credito": "Klaus Schmidt Monumento 2014 5.jpg — Ordercrazy (CC0)"
     }
   },
   {
@@ -42,6 +56,13 @@
         "autor": "Teomancimit"
       },
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A weathered stone pillar emerging from red dirt as hand tools brush away soil, revealing intricate prehistoric relief carvings of animals, high contrast natural sunlight., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d544dea9dd5f9755.jpg",
+      "credito": "Göbekli Tepe, Urfa.jpg — Teomancimit (CC BY-SA 3.0)"
     }
   },
   {
@@ -59,6 +80,13 @@
         "autor": "Sue Fleckney"
       },
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Close-up of a monolithic T-shaped limestone pillar with detailed low-relief carvings of wild boars, vultures, and scorpions, backlit by warm morning sunlight on a hill., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey_%28cropped%29.jpg/1280px-Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d78b66cbeabfa065.jpg",
+      "credito": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg — Sue Fleckney (CC BY-SA 2.0)"
     }
   },
   {
@@ -70,6 +98,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A dramatic wide shot of a circular megalithic stone sanctuary under a starry night sky, fires burning inside the ring of T-pillars, ancient ceremonial atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/073a468adacbdf7d.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -81,6 +116,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Ancient Neolithic human hands holding primitive wild einkorn wheat grains near a coarse stone slab, set against a dry Anatolian soil background, cinematic side lighting with natural earth tones., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/9d75c5649c4f0d2e.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -92,6 +134,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Neolithic villagers in leather robes grinding grain on basalt mortars in the foreground, while hunters carry wild sheep across a golden grassy savannah in the background., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ef419c2e26ba07b5.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -103,6 +152,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A deep ancient channel carved directly into natural limestone bedrock on an arid hilltop, holding still rainwater, surrounded by primitive stone chisels resting on dry earth., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8e153ee826d19940.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -114,6 +170,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Dark storm clouds gathering over an ancient megalithic stone temple on a high Anatolian ridge, heavy torrential rain pouring onto monolithic carved pillars, dramatic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e41a8a0b78ccc8d7.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -125,6 +188,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Erosion and falling earth burying the side of an ancient circular stone temple wall, cracked limestone T-pillars tilting heavily as dry dust clouds rise in dramatic sunlight., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d62ed86b8fb93ef0.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -136,6 +206,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Neolithic workers using wooden leverage beams and stone hammers to reinforce a leaning megalithic pillar, determined ancient stonemasons working together under a warm dusk sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/65dedd939492f4aa.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -147,6 +224,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A newly constructed concentric stone wall wrapping around older carved T-pillars, showing distinct layers of prehistoric stone masonry techniques under bright natural daylight., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5aee57311e3c6a8e.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -158,6 +242,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. An abandoned circular stone temple slowly being buried by windblown dirt and wild shrubs, silhouetted against a golden setting sun, serene and forgotten atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/db67426d115fed3f.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -169,6 +260,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A cross-section illustration concept showing a small excavated stone circular temple on the surface, with massive unexcavated stone rings visible deep beneath the earth layers., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e87271dbc4badf8d.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -186,6 +284,13 @@
         "autor": "German Archaeological Institute, photo E. Kücük."
       },
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A high-tech digital ground-penetrating radar scan overlay over a hilltop landscape, revealing glowing circular outlines of hidden stone structures beneath the soil., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png/1280px-The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4d30f9e9d71ec1a6.jpg",
+      "credito": "The archaeological site of Göbekli Tepe - main excavation area.png — German Archaeological Institute, photo E. Kücük. (CC BY 4.0)"
     }
   },
   {
@@ -197,6 +302,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. A solitary hunter standing atop a high limestone cliff looking down at a glowing prehistoric stone circle under a starry night sky, atmospheric mystery., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/2038b8746c8d4b3a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -208,6 +320,13 @@
     "visual": {
       "real": null,
       "ia": "Southeastern Anatolia, Pre-Pottery Neolithic c. 9500 BC & 1990s archaeological excavation, period-accurate clothing and technology. Low-angle shot looking up at a massive carved T-shaped pillar featuring animal symbols, pointed toward the Milky Way galaxy in a clear nocturnal sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e9ec74ccc0735436.jpg",
+      "credito": "imagem gerada por IA"
     }
   }
 ]

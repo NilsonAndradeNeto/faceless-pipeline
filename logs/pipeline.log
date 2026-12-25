@@ -1,43 +1,3 @@
-23:36:39 [llm] INFO: gemini/gemini-3.5-flash [provas] 2751→913 tokens, US$0.0000, 26.3s
-23:36:39 [scriptwriter] INFO: Checagem 1: 11 frases, 1 com problema, 0 para conferir
-23:36:39 [scriptwriter] INFO: Corrigindo:
-- "A teenager trapped his whole life in a tiny, dark cell stumbled into the city unable to speak, repeating only one sentence: "I want to be a cavalryman."" → contradiz: As fontes afirmam que Hauser tinha algum vocabulário, sabia fazer orações, ler um pouco e repetia outras palavras como 'Horse! Horse!' e 'Don't know', contradizendo a afirmação de que ele era incapaz de falar e repetia apenas uma única frase.
-23:36:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:36:45 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2672→220 tokens, US$0.0000, 6.5s
-23:37:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-23:37:00 [llm] INFO: gemini/gemini-3.5-flash [provas] 2744→697 tokens, US$0.0000, 14.6s
-23:37:00 [scriptwriter] INFO: Checagem 2: 11 frases, 0 com problema, 0 para conferir
-23:37:00 [scriptwriter] INFO: Roteiro salvo: 169 palavras, 1024 caracteres, confiança alta
-23:37:00 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-23:37:00 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-23:37:00 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-23:37:00 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-23:37:00 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-23:37:00 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-23:37:00 [produzir] INFO: Adiantado até 'plano visual': O segredo mortal do Poço do Dinheiro
-23:37:00 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-23:37:00 [ciclo] ERROR: Falha ao publicar en youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
 23:37:51 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgRMqs8zYTd/
 23:37:51 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
@@ -3998,3 +3958,43 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 14:09:35 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 14:09:35 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 14:09:35 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+19:39:40 [ciclo] INFO: — ciclo 25/12 19:39 —
+19:39:40 [produzir] INFO: ▶ Produzindo: The 11,500-Year-Old Mystery of Göbekli Tepe
+19:39:44 [broll] INFO: Cena  1 (6.0s): ia        Over eleven thousand years ago, hunter-gatherers erected mas
+19:39:44 [broll] INFO: Cena  2 (5.3s): wikimedia In 1994, archaeologist Klaus Schmidt walked up a quiet hill 
+19:39:44 [broll] INFO: Cena  3 (4.4s): wikimedia Tepe and uncovered something that shattered human history.
+19:39:45 [broll] INFO: Cena  4 (5.5s): wikimedia Carved atop the mountain were giant T-shaped limestone pilla
+19:39:48 [broll] INFO: Cena  5 (3.3s): ia        dating back to nine thousand BC.
+19:39:51 [broll] INFO: Cena  6 (5.0s): ia        Back then, people supplemented their diet with early forms o
+19:39:54 [broll] INFO: Cena  7 (6.0s): ia        They hunted animals like gazelle and wild sheep while proces
+19:39:56 [broll] INFO: Cena  8 (5.2s): ia        Yet somehow, these primitive people carved bedrock cisterns 
+19:40:00 [broll] INFO: Cena  9 (4.0s): ia        of rainwater. Even wilder, as centuries passed,
+19:40:02 [broll] INFO: Cena 10 (3.7s): ia        massive landslides regularly collapsed these structures.
+19:40:05 [broll] INFO: Cena 11 (2.9s): ia        But the ancient builders refused to quit.
+19:40:08 [broll] INFO: Cena 12 (4.1s): ia        Every single time, they repaired and rebuilt them all over a
+19:40:11 [broll] INFO: Cena 13 (4.3s): ia        until they mysteriously walked away and left them to the dus
+19:40:17 [broll] INFO: Cena 14 (5.8s): ia        Here is the real kicker: ninety percent of the complex remai
+19:40:18 [broll] INFO: Cena 15 (5.4s): wikimedia Geophysical surveys revealed at least twenty more hidden enc
+19:40:21 [broll] INFO: Cena 16 (4.6s): ia        Why construct giant stone temples before agriculture even ex
+19:40:24 [broll] INFO: Cena 17 (2.1s): ia        What do you think they were trying to build?
+19:40:24 [video_builder] INFO: Cena 1/17 (imagem, 6.0s)
+19:40:24 [video_builder] INFO: Encoder: x264
+19:40:33 [video_builder] INFO: Cena 2/17 (imagem, 5.3s)
+19:40:40 [video_builder] INFO: Cena 3/17 (imagem, 4.4s)
+19:40:48 [video_builder] INFO: Cena 4/17 (imagem, 5.5s)
+19:40:57 [video_builder] INFO: Cena 5/17 (imagem, 3.3s)
+19:41:02 [video_builder] INFO: Cena 6/17 (imagem, 5.0s)
+19:41:09 [video_builder] INFO: Cena 7/17 (imagem, 6.0s)
+19:41:18 [video_builder] INFO: Cena 8/17 (imagem, 5.2s)
+19:41:25 [video_builder] INFO: Cena 9/17 (imagem, 4.0s)
+19:41:31 [video_builder] INFO: Cena 10/17 (imagem, 3.7s)
+19:41:37 [video_builder] INFO: Cena 11/17 (imagem, 2.9s)
+19:41:42 [video_builder] INFO: Cena 12/17 (imagem, 4.1s)
+19:41:48 [video_builder] INFO: Cena 13/17 (imagem, 4.3s)
+19:41:54 [video_builder] INFO: Cena 14/17 (imagem, 5.8s)
+19:42:02 [video_builder] INFO: Cena 15/17 (imagem, 5.4s)
+19:42:11 [video_builder] INFO: Cena 16/17 (imagem, 4.6s)
+19:42:17 [video_builder] INFO: Cena 17/17 (imagem, 2.1s)
+19:42:22 [video_builder] INFO: Música: trilha_02.mp3
+19:43:50 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261223T031554Z_en.mp4 (77.6s)
+19:43:50 [produzir] INFO: ✅ Pronto: The 11,500-Year-Old Mystery of Göbekli Tepe
