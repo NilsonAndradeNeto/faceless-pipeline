@@ -667,3 +667,11 @@
 {"ts": "2026-12-25T00:00:11", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 3143, "tokens_saida": 341, "custo_usd": 0.0, "segundos": 7.7}
 {"ts": "2026-12-25T00:00:49", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "critica", "tokens_entrada": 479, "tokens_saida": 279, "custo_usd": 0.0, "segundos": 37.9}
 {"ts": "2026-12-25T00:01:42", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2977, "tokens_saida": 946, "custo_usd": 0.0, "segundos": 53.5}
+{"ts": "2026-12-25T23:51:11", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 5044, "tokens_saida": 368, "custo_usd": 0.0, "segundos": 7.9}
+{"ts": "2026-12-25T23:51:51", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 512, "tokens_saida": 337, "custo_usd": 0.0, "segundos": 29.2}
+{"ts": "2026-12-25T23:56:46", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "roteiro", "tokens_entrada": 3143, "tokens_saida": 354, "custo_usd": 0.0, "segundos": 16.2}
+{"ts": "2026-12-25T23:57:00", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "critica", "tokens_entrada": 483, "tokens_saida": 289, "custo_usd": 0.0, "segundos": 12.9}
+{"ts": "2026-12-25T23:57:24", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2987, "tokens_saida": 917, "custo_usd": 0.0, "segundos": 23.9}
+{"ts": "2026-12-25T23:57:43", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "correcao", "tokens_entrada": 2963, "tokens_saida": 240, "custo_usd": 0.0, "segundos": 8.4}
+{"ts": "2026-12-25T23:58:32", "provedor": "gemini", "modelo": "gemini-3.5-flash", "tarefa": "provas", "tokens_entrada": 2990, "tokens_saida": 832, "custo_usd": 0.0, "segundos": 48.7}
+{"ts": "2026-12-25T23:59:36", "provedor": "gemini", "modelo": "gemini-3-flash-preview", "tarefa": "correcao", "tokens_entrada": 2891, "tokens_saida": 238, "custo_usd": 0.0, "segundos": 63.7}

@@ -1,0 +1,44 @@
+{
+  "id": "20261224T030838Z_en",
+  "lang": "en",
+  "tema": "The Phaistos Disc, a script no one can translate",
+  "titulo": "The Impossible Printing Press of the Bronze Age",
+  "hook": "Imagine finding a printing press three thousand years before it was actually invented.",
+  "descricao": "A 3,000-year-old disk found in the ashes of Crete uses technology that shouldn't exist. What do you think the message says?",
+  "hashtags": [
+    "history",
+    "mystery",
+    "archaeology",
+    "ancient civilization",
+    "phaistos disc",
+    "unsolved",
+    "bronze age",
+    "crete"
+  ],
+  "palavras": 180,
+  "caracteres": 1090,
+  "notas_editor_antes": {
+    "gancho": 5,
+    "ritmo": 6,
+    "viradas": 6,
+    "climax": 7,
+    "final": 6
+  },
+  "checagem": {
+    "sem_comprovacao": [
+      "It’s an early example of printing, yet it’s the only one of its kind ever found."
+    ],
+    "conferir": [],
+    "confianca": "baixa"
+  },
+  "versoes": {
+    "rascunho": "A clay disk sat in the ash for three thousand years, waiting. Researchers think it's a message, but it shouldn't even exist. In 1908, Luigi Pernier was digging through a ruined palace in Crete. He found a basement filled with black earth and burnt animal bones. In the center lay a fired clay disk, perfectly preserved. Forty-five unique symbols spiral toward its heart. There are plumed heads, shields, and strange birds. But when experts looked closer, they noticed something impossible. The symbols weren't carved or written by hand. Each character was pressed into the soft clay using individual stamps. This is movable type, used three thousand years before the printing press. It is the world’s first printed document. And it is the only one of its kind ever found. For over a century, the greatest minds have tried to break the code. They see the patterns, but the language remains silent. Is it a sacred hymn, a royal decree, or a warning? Someone mass-produced a message that only appears once in history. What were the Minoans so desperate for us to remember?",
+    "editado": "Imagine finding a printing press three thousand years before it was actually invented. In 1908, Luigi Pernier was digging through a ruined palace in Crete when he uncovered a basement filled with black earth and burnt animal bones. In the center sat a perfectly preserved clay disk. It was covered in forty-five unique symbols—strange birds, shields, and plumed heads—all spiraling toward its heart. But when experts looked closer, they realized something impossible. These symbols weren't carved or written by hand. Every single character was pressed into the soft clay using individual stamps. This is movable type, used three millennia before the printing press. It’s the world’s first printed document, yet it’s the only one of its kind ever found. For over a century, the greatest minds have tried to break the code, but the language remains silent. Is it a sacred hymn, a royal decree, or a warning? Someone mass-produced a message that only appears once in history. What were the Minoans so desperate for us to remember that they built a machine to say it?"
+  },
+  "fontes": [
+    {
+      "titulo": "Phaistos Disc",
+      "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+    }
+  ]
+}
