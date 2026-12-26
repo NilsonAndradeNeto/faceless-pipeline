@@ -1,4 +1,3 @@
-03:44:06 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 03:44:06 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 163→302 tokens, US$0.0000, 1.4s
 03:44:08 [researcher] INFO: Fontes: Mausoleum of Qin Shi Huang (en), Exército de terracota (pt)
 03:44:08 [scriptwriter] INFO: Escrevendo roteiro: Por que ninguém abre o túmulo de Qin Shi Huang
@@ -3998,3 +3997,4 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 13:13:55 [video_builder] INFO: Música: trilha_02.mp3
 13:15:10 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261224T030838Z_en.mp4 (78.3s)
 13:15:10 [produzir] INFO: ✅ Pronto: The Unbreakable 4,000-Year-Old Code
+17:42:30 [ciclo] INFO: — ciclo 26/12 17:42 —
