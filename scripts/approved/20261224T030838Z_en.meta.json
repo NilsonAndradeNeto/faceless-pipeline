@@ -1,0 +1,61 @@
+{
+  "id": "20261224T030838Z_en",
+  "lang": "en",
+  "tema": "The Phaistos Disc, a script no one can translate",
+  "titulo": "The Unbreakable 4,000-Year-Old Code",
+  "hook": "Deep inside a basement filled with burnt bones and black ash, archeologists found an object that technically shouldn’t exist.",
+  "descricao": "In 1908, archaeologists found a clay disc in Crete that uses a printing technology thousands of years ahead of its time. Do you think it is a prayer, a map, or a warning?",
+  "hashtags": [
+    "ancienthistory",
+    "unsolvedmysteries",
+    "archaeology",
+    "phaistosdisc",
+    "minoan",
+    "historyshorts",
+    "lostcivilizations"
+  ],
+  "palavras": 185,
+  "caracteres": 1105,
+  "notas_editor_antes": {
+    "gancho": 5,
+    "ritmo": 6,
+    "viradas": 7,
+    "climax": 6,
+    "final": 7
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [],
+    "confianca": "alta"
+  },
+  "versoes": {
+    "rascunho": "Luigi Pernier reached into the ash of a Minoan basement. He pulled out a clay disc that technically shouldn't exist. The palace of Phaistos had been silent for thousands of years. Inside a hidden chamber, Pernier found a layer of black earth and burnt bones. Buried in that soot was a fired clay disc covered in a spiral of symbols. Forty-five unique signs. A plumed head. A shield. A hive. A bird. But as scholars looked closer, the discovery became an impossibility. These symbols weren't carved with a knife or drawn by hand. Each character was pressed into the wet clay using individual, pre-made stamps. It was a printing press. The problem is, this disc is nearly four thousand years old. Johannes Gutenberg wouldn't invent this for another three millennia. Then the technology simply vanished. We still can't read a single word of the script. It is a message from a ghost civilization that refused to be understood. If you held the key, what do you think they were trying to tell us?",
+    "editado": "Deep inside a basement filled with burnt bones and black ash, archeologists found an object that technically shouldn’t exist. It’s a fired clay disc from the silent ruins of the Phaistos palace, and it’s hiding a secret that breaks our entire timeline of history. At first glance, it looks like ancient scribbles—a spiral of unique symbols like plumed heads and shields. But as scholars looked closer, they realized the impossible truth. These symbols weren't carved by hand or drawn with a knife. Every single character was pressed into the wet clay using individual, pre-made stamps. This wasn’t just a message; it was a printing press. The problem? This disc is nearly four thousand years old. Johannes Gutenberg wouldn't 'invent' this technology for another three millennia. Then, just as quickly as it appeared, this revolutionary tech simply vanished from the face of the Earth. To this day, we still can’t translate a single word of the script. It’s a message from a ghost civilization that refuses to be understood. If you could crack the code, what do you think they were trying to warn us about?"
+  },
+  "fontes": [
+    {
+      "titulo": "Phaistos Disc",
+      "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-26",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-26 13:15:10"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Discos Phaitos Umzeichnung.png — D. Herdemerten, Derivat-Arbeit Perhelion. (CC BY-SA 3.0 de)",
+    "Phaistos 01.jpg — Olaf Tausch (CC BY-SA 3.0)",
+    "Phaistos Disc — Side A.jpg — Gleb Simonov (Public domain)",
+    "Phaistos Disc — Side B.jpg — Gleb Simonov (Public domain)",
+    "PhaistosDiskTranscribed.png — ? (PD)"
+  ],
+  "imagens_ia": 12,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261224T030838Z_en.mp4",
+  "duracao_seg": 78.3
+}

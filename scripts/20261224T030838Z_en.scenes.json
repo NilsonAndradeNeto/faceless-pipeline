@@ -1,0 +1,338 @@
+[
+  {
+    "n": 1,
+    "texto": "Deep inside a basement filled with burnt bones and black ash,",
+    "inicio": 0.0,
+    "fim": 4.73,
+    "duracao": 4.73,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Vertical shot, dimly lit underground basement of an ancient Minoan palace, scattered black ash, charcoal debris, burnt soil, dramatic shadows, mysterious dark atmosphere, ancient stone walls, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b4458dd1dfd8fe87.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "archeologists found an object that technically shouldn’t exist.",
+    "inicio": 4.73,
+    "fim": 9.83,
+    "duracao": 5.1,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Close-up from above showing early twentieth century archaeologist hands carefully brushing away dirt from a covered clay artifact in dark soil, warm lantern lighting, realistic texture, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/56249d707767173a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "It’s a fired clay disc from the silent ruins of the Phaistos palace,",
+    "inicio": 9.83,
+    "fim": 14.69,
+    "duracao": 4.86,
+    "visual": {
+      "real": {
+        "nome": "Phaistos 01.jpg",
+        "descricao": "Ruins of Phaistos (Φαιστός), Municipality of Festos, Crete, Greece",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Phaistos_01.jpg/1280px-Phaistos_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Olaf Tausch"
+      },
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Cinematic wide shot of the silent stone ruins of the Minoan palace of Phaistos under a golden twilight sky, ancient Mediterranean landscape, olive trees, atmospheric lighting, vertical format 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Phaistos_01.jpg/1280px-Phaistos_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/93ee6c468b35278b.jpg",
+      "credito": "Phaistos 01.jpg — Olaf Tausch (CC BY-SA 3.0)"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "and it’s hiding a secret that breaks our entire timeline of history.",
+    "inicio": 14.69,
+    "fim": 19.69,
+    "duracao": 5.0,
+    "visual": {
+      "real": {
+        "nome": "Phaistos Disc — Side A.jpg",
+        "descricao": "Phaistos Disc — Side A",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg/1280px-Phaistos_Disc_%E2%80%94_Side_A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Gleb Simonov"
+      },
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Close-up macro photography of an ancient terracotta clay disc engraved with mysterious spiral hieroglyphic symbols, side lighting highlighting detailed impressions, cinematic mystery tone, Minoan Crete, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg/1280px-Phaistos_Disc_%E2%80%94_Side_A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ad24af2372b7d343.jpg",
+      "credito": "Phaistos Disc — Side A.jpg — Gleb Simonov (Public domain)"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "At first glance, it looks like ancient scribbles—a spiral of unique symbols like",
+    "inicio": 19.69,
+    "fim": 24.97,
+    "duracao": 5.28,
+    "visual": {
+      "real": {
+        "nome": "PhaistosDiskTranscribed.png",
+        "descricao": "",
+        "licenca": "PD",
+        "url": "https://upload.wikimedia.org/wikipedia/en/5/50/PhaistosDiskTranscribed.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "?"
+      },
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Macro shot of spiral pattern symbols stamped into reddish terracotta clay, detailed view of ancient Crete hieroglyphs, plumed head motif, warm studio lighting, mysterious historical artifact, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/50/PhaistosDiskTranscribed.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e3f1043385c3abcf.jpg",
+      "credito": "PhaistosDiskTranscribed.png — ? (PD)"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "plumed heads and shields. But as scholars looked closer,",
+    "inicio": 24.97,
+    "fim": 29.21,
+    "duracao": 4.24,
+    "visual": {
+      "real": {
+        "nome": "Discos Phaitos Umzeichnung.png",
+        "descricao": "Phaistos Disc. Fields numbering by Louis Godart.",
+        "licenca": "CC BY-SA 3.0 de",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Discos_Phaitos_Umzeichnung.png/1280px-Discos_Phaitos_Umzeichnung.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "D. Herdemerten, Derivat-Arbeit Perhelion."
+      },
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Detailed extreme close-up of a stamped symbol representing a plumed head profile and a round shield on ancient terracotta surface, crisp focus on impressions in clay, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Discos_Phaitos_Umzeichnung.png/1280px-Discos_Phaitos_Umzeichnung.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3222aa45331bea96.jpg",
+      "credito": "Discos Phaitos Umzeichnung.png — D. Herdemerten, Derivat-Arbeit Perhelion. (CC BY-SA 3.0 de)"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "they realized the impossible truth.",
+    "inicio": 29.21,
+    "fim": 32.33,
+    "duracao": 3.12,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. An old scholar looking intensely at an ancient artifact through a magnifying glass, dramatic side illumination in a dimly lit study surrounded by ancient manuscripts, vertical composition 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e23185e21012d007.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "These symbols weren't carved by hand or drawn with a knife.",
+    "inicio": 32.33,
+    "fim": 36.61,
+    "duracao": 4.28,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Macro view of wet terracotta clay being pressed with a hand carved stamp tool, showing neat uniform depression marks rather than hand-carved grooves, realistic craft detail, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/06d830b233143eb4.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "Every single character was pressed into the wet clay using individual,",
+    "inicio": 36.61,
+    "fim": 41.19,
+    "duracao": 4.58,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Close-up of Bronze Age craftsman hands holding small bronze punches, pressing detailed symbol stamps into soft terracotta disc on a wooden workbench, warm workshop light, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f7dd6f44379f2227.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "pre-made stamps. This wasn’t just a message;",
+    "inicio": 41.19,
+    "fim": 44.57,
+    "duracao": 3.38,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Set of small bronze and wooden stamp seals with carved pictograms arranged neatly on an ancient artisan workbench, soft focus background, historic crafting tools, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/66f5171da9e8077d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "it was a printing press. The problem?",
+    "inicio": 44.57,
+    "fim": 47.61,
+    "duracao": 3.04,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Conceptual artistic shot comparing ancient clay stamped symbols with vintage metal movable type block letters, dark moody background, high contrast lighting, historical mystery, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/98e000ddeb1eb239.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "This disc is nearly four thousand years old.",
+    "inicio": 47.61,
+    "fim": 52.01,
+    "duracao": 4.4,
+    "visual": {
+      "real": {
+        "nome": "Phaistos Disc — Side B.jpg",
+        "descricao": "Phaistos Disc — Side B",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Phaistos_Disc_%E2%80%94_Side_B.jpg/1280px-Phaistos_Disc_%E2%80%94_Side_B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Gleb Simonov"
+      },
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Full view of the ancient terracotta Phaistos disc resting on dark velvet, ancient lighting, side lighting revealing depth of stamped characters, Bronze Age artifact exhibition, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Phaistos_Disc_%E2%80%94_Side_B.jpg/1280px-Phaistos_Disc_%E2%80%94_Side_B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b35cde39a3d3eb1c.jpg",
+      "credito": "Phaistos Disc — Side B.jpg — Gleb Simonov (Public domain)"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "Johannes Gutenberg wouldn't 'invent' this technology for another three millennia.",
+    "inicio": 52.01,
+    "fim": 57.19,
+    "duracao": 5.18,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Historical fifteenth-century printing workshop of Johannes Gutenberg, wooden printing press, scattered paper sheets, warm glowing lantern illumination, realistic vintage interior atmosphere, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/89676cf7e41a65c1.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Then, just as quickly as it appeared, this revolutionary tech simply vanished from",
+    "inicio": 57.19,
+    "fim": 62.53,
+    "duracao": 5.34,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Ancient Minoan city covered in rising smoke and dust, deserted stone courtyard under storm clouds, feeling of lost civilization and abandoned technology, cinematic atmosphere, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6277b11b06fe6828.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "the face of the Earth. To this day, we still can’t translate a single word of",
+    "inicio": 62.53,
+    "fim": 67.69,
+    "duracao": 5.16,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Modern researcher sitting at a dark desk filled with open linguistic reference books and high-resolution photos of undeciphered ancient scripts, frustrated gesture, focused moody light, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8e30620340dcb81f.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "the script. It’s a message from a ghost civilization that refuses to be understood.",
+    "inicio": 67.69,
+    "fim": 73.91,
+    "duracao": 6.22,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Eerie atmospheric shot of abandoned ancient Minoan stone altars under mist and moonlight, mysterious silhouette of lost culture relics, ghostly historical ambiance, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/468bd19bd066d9e4.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "If you could crack the code, what do you think they were trying to warn us about?",
+    "inicio": 73.91,
+    "fim": 78.28999999999999,
+    "duracao": 4.38,
+    "visual": {
+      "real": null,
+      "ia": "Minoan Crete, Greece, Bronze Age, c. 1700 BC, period-accurate clothing and technology. Mysterious low-angle shot of the Phaistos disc illuminated by a glowing golden light from within its spiral path, dark mystical atmosphere, ancient warning vibe, vertical 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/747fcd0c9ed9063f.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

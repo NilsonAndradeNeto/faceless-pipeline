@@ -1,0 +1,927 @@
+[
+  {
+    "palavra": "Deep",
+    "inicio": 0.15,
+    "fim": 0.37
+  },
+  {
+    "palavra": "inside",
+    "inicio": 0.37,
+    "fim": 0.81
+  },
+  {
+    "palavra": "a",
+    "inicio": 0.81,
+    "fim": 1.03
+  },
+  {
+    "palavra": "basement",
+    "inicio": 1.03,
+    "fim": 1.41
+  },
+  {
+    "palavra": "filled",
+    "inicio": 1.41,
+    "fim": 1.99
+  },
+  {
+    "palavra": "with",
+    "inicio": 1.99,
+    "fim": 2.27
+  },
+  {
+    "palavra": "burnt",
+    "inicio": 2.27,
+    "fim": 2.59
+  },
+  {
+    "palavra": "bones",
+    "inicio": 2.59,
+    "fim": 3.07
+  },
+  {
+    "palavra": "and",
+    "inicio": 3.07,
+    "fim": 3.47
+  },
+  {
+    "palavra": "black",
+    "inicio": 3.47,
+    "fim": 3.75
+  },
+  {
+    "palavra": "ash,",
+    "inicio": 3.75,
+    "fim": 4.73
+  },
+  {
+    "palavra": "archeologists",
+    "inicio": 4.73,
+    "fim": 5.73
+  },
+  {
+    "palavra": "found",
+    "inicio": 5.73,
+    "fim": 6.19
+  },
+  {
+    "palavra": "an",
+    "inicio": 6.19,
+    "fim": 6.37
+  },
+  {
+    "palavra": "object",
+    "inicio": 6.37,
+    "fim": 6.77
+  },
+  {
+    "palavra": "that",
+    "inicio": 6.77,
+    "fim": 7.27
+  },
+  {
+    "palavra": "technically",
+    "inicio": 7.27,
+    "fim": 7.91
+  },
+  {
+    "palavra": "shouldn’t",
+    "inicio": 7.91,
+    "fim": 8.59
+  },
+  {
+    "palavra": "exist.",
+    "inicio": 8.59,
+    "fim": 9.01
+  },
+  {
+    "palavra": "It’s",
+    "inicio": 9.83,
+    "fim": 10.13
+  },
+  {
+    "palavra": "a",
+    "inicio": 10.13,
+    "fim": 10.33
+  },
+  {
+    "palavra": "fired",
+    "inicio": 10.33,
+    "fim": 10.73
+  },
+  {
+    "palavra": "clay",
+    "inicio": 10.73,
+    "fim": 11.07
+  },
+  {
+    "palavra": "disc",
+    "inicio": 11.07,
+    "fim": 11.45
+  },
+  {
+    "palavra": "from",
+    "inicio": 11.45,
+    "fim": 11.87
+  },
+  {
+    "palavra": "the",
+    "inicio": 11.87,
+    "fim": 11.99
+  },
+  {
+    "palavra": "silent",
+    "inicio": 11.99,
+    "fim": 12.33
+  },
+  {
+    "palavra": "ruins",
+    "inicio": 12.33,
+    "fim": 12.71
+  },
+  {
+    "palavra": "of",
+    "inicio": 12.71,
+    "fim": 13.03
+  },
+  {
+    "palavra": "the",
+    "inicio": 13.03,
+    "fim": 13.17
+  },
+  {
+    "palavra": "Phaistos",
+    "inicio": 13.17,
+    "fim": 13.61
+  },
+  {
+    "palavra": "palace,",
+    "inicio": 13.61,
+    "fim": 14.03
+  },
+  {
+    "palavra": "and",
+    "inicio": 14.69,
+    "fim": 14.83
+  },
+  {
+    "palavra": "it’s",
+    "inicio": 14.83,
+    "fim": 15.03
+  },
+  {
+    "palavra": "hiding",
+    "inicio": 15.03,
+    "fim": 15.43
+  },
+  {
+    "palavra": "a",
+    "inicio": 15.43,
+    "fim": 15.67
+  },
+  {
+    "palavra": "secret",
+    "inicio": 15.67,
+    "fim": 15.99
+  },
+  {
+    "palavra": "that",
+    "inicio": 15.99,
+    "fim": 16.39
+  },
+  {
+    "palavra": "breaks",
+    "inicio": 16.39,
+    "fim": 16.67
+  },
+  {
+    "palavra": "our",
+    "inicio": 16.67,
+    "fim": 16.91
+  },
+  {
+    "palavra": "entire",
+    "inicio": 16.91,
+    "fim": 17.33
+  },
+  {
+    "palavra": "timeline",
+    "inicio": 17.33,
+    "fim": 17.87
+  },
+  {
+    "palavra": "of",
+    "inicio": 17.87,
+    "fim": 18.19
+  },
+  {
+    "palavra": "history.",
+    "inicio": 18.19,
+    "fim": 18.49
+  },
+  {
+    "palavra": "At",
+    "inicio": 19.69,
+    "fim": 19.89
+  },
+  {
+    "palavra": "first",
+    "inicio": 19.89,
+    "fim": 20.07
+  },
+  {
+    "palavra": "glance,",
+    "inicio": 20.07,
+    "fim": 20.37
+  },
+  {
+    "palavra": "it",
+    "inicio": 20.37,
+    "fim": 20.95
+  },
+  {
+    "palavra": "looks",
+    "inicio": 20.95,
+    "fim": 21.25
+  },
+  {
+    "palavra": "like",
+    "inicio": 21.25,
+    "fim": 21.53
+  },
+  {
+    "palavra": "ancient",
+    "inicio": 21.53,
+    "fim": 21.95
+  },
+  {
+    "palavra": "scribbles—a",
+    "inicio": 21.95,
+    "fim": 23.07
+  },
+  {
+    "palavra": "spiral",
+    "inicio": 23.07,
+    "fim": 23.47
+  },
+  {
+    "palavra": "of",
+    "inicio": 23.47,
+    "fim": 23.75
+  },
+  {
+    "palavra": "unique",
+    "inicio": 23.75,
+    "fim": 24.07
+  },
+  {
+    "palavra": "symbols",
+    "inicio": 24.07,
+    "fim": 24.51
+  },
+  {
+    "palavra": "like",
+    "inicio": 24.51,
+    "fim": 24.97
+  },
+  {
+    "palavra": "plumed",
+    "inicio": 24.97,
+    "fim": 25.45
+  },
+  {
+    "palavra": "heads",
+    "inicio": 25.45,
+    "fim": 25.79
+  },
+  {
+    "palavra": "and",
+    "inicio": 25.79,
+    "fim": 26.03
+  },
+  {
+    "palavra": "shields.",
+    "inicio": 26.03,
+    "fim": 26.71
+  },
+  {
+    "palavra": "But",
+    "inicio": 27.37,
+    "fim": 27.53
+  },
+  {
+    "palavra": "as",
+    "inicio": 27.53,
+    "fim": 27.71
+  },
+  {
+    "palavra": "scholars",
+    "inicio": 27.71,
+    "fim": 28.15
+  },
+  {
+    "palavra": "looked",
+    "inicio": 28.15,
+    "fim": 28.55
+  },
+  {
+    "palavra": "closer,",
+    "inicio": 28.55,
+    "fim": 29.21
+  },
+  {
+    "palavra": "they",
+    "inicio": 29.21,
+    "fim": 29.55
+  },
+  {
+    "palavra": "realized",
+    "inicio": 29.55,
+    "fim": 29.99
+  },
+  {
+    "palavra": "the",
+    "inicio": 29.99,
+    "fim": 30.29
+  },
+  {
+    "palavra": "impossible",
+    "inicio": 30.29,
+    "fim": 30.79
+  },
+  {
+    "palavra": "truth.",
+    "inicio": 30.79,
+    "fim": 31.43
+  },
+  {
+    "palavra": "These",
+    "inicio": 32.33,
+    "fim": 32.51
+  },
+  {
+    "palavra": "symbols",
+    "inicio": 32.51,
+    "fim": 32.91
+  },
+  {
+    "palavra": "weren't",
+    "inicio": 32.91,
+    "fim": 33.39
+  },
+  {
+    "palavra": "carved",
+    "inicio": 33.39,
+    "fim": 33.81
+  },
+  {
+    "palavra": "by",
+    "inicio": 33.81,
+    "fim": 34.15
+  },
+  {
+    "palavra": "hand",
+    "inicio": 34.15,
+    "fim": 34.51
+  },
+  {
+    "palavra": "or",
+    "inicio": 34.51,
+    "fim": 34.85
+  },
+  {
+    "palavra": "drawn",
+    "inicio": 34.85,
+    "fim": 35.19
+  },
+  {
+    "palavra": "with",
+    "inicio": 35.19,
+    "fim": 35.43
+  },
+  {
+    "palavra": "a",
+    "inicio": 35.43,
+    "fim": 35.53
+  },
+  {
+    "palavra": "knife.",
+    "inicio": 35.53,
+    "fim": 35.97
+  },
+  {
+    "palavra": "Every",
+    "inicio": 36.61,
+    "fim": 36.93
+  },
+  {
+    "palavra": "single",
+    "inicio": 36.93,
+    "fim": 37.39
+  },
+  {
+    "palavra": "character",
+    "inicio": 37.39,
+    "fim": 37.91
+  },
+  {
+    "palavra": "was",
+    "inicio": 37.91,
+    "fim": 38.35
+  },
+  {
+    "palavra": "pressed",
+    "inicio": 38.35,
+    "fim": 38.81
+  },
+  {
+    "palavra": "into",
+    "inicio": 38.81,
+    "fim": 39.25
+  },
+  {
+    "palavra": "the",
+    "inicio": 39.25,
+    "fim": 39.39
+  },
+  {
+    "palavra": "wet",
+    "inicio": 39.39,
+    "fim": 39.57
+  },
+  {
+    "palavra": "clay",
+    "inicio": 39.57,
+    "fim": 39.91
+  },
+  {
+    "palavra": "using",
+    "inicio": 39.91,
+    "fim": 40.55
+  },
+  {
+    "palavra": "individual,",
+    "inicio": 40.55,
+    "fim": 41.19
+  },
+  {
+    "palavra": "pre-made",
+    "inicio": 41.19,
+    "fim": 42.05
+  },
+  {
+    "palavra": "stamps.",
+    "inicio": 42.05,
+    "fim": 42.57
+  },
+  {
+    "palavra": "This",
+    "inicio": 43.33,
+    "fim": 43.57
+  },
+  {
+    "palavra": "wasn’t",
+    "inicio": 43.57,
+    "fim": 43.97
+  },
+  {
+    "palavra": "just",
+    "inicio": 43.97,
+    "fim": 44.15
+  },
+  {
+    "palavra": "a",
+    "inicio": 44.15,
+    "fim": 44.29
+  },
+  {
+    "palavra": "message;",
+    "inicio": 44.29,
+    "fim": 44.57
+  },
+  {
+    "palavra": "it",
+    "inicio": 44.57,
+    "fim": 45.29
+  },
+  {
+    "palavra": "was",
+    "inicio": 45.29,
+    "fim": 45.49
+  },
+  {
+    "palavra": "a",
+    "inicio": 45.49,
+    "fim": 45.59
+  },
+  {
+    "palavra": "printing",
+    "inicio": 45.59,
+    "fim": 45.87
+  },
+  {
+    "palavra": "press.",
+    "inicio": 45.87,
+    "fim": 46.27
+  },
+  {
+    "palavra": "The",
+    "inicio": 47.15,
+    "fim": 47.31
+  },
+  {
+    "palavra": "problem?",
+    "inicio": 47.31,
+    "fim": 47.61
+  },
+  {
+    "palavra": "This",
+    "inicio": 47.61,
+    "fim": 48.49
+  },
+  {
+    "palavra": "disc",
+    "inicio": 48.49,
+    "fim": 48.81
+  },
+  {
+    "palavra": "is",
+    "inicio": 48.81,
+    "fim": 49.13
+  },
+  {
+    "palavra": "nearly",
+    "inicio": 49.13,
+    "fim": 49.41
+  },
+  {
+    "palavra": "four",
+    "inicio": 49.41,
+    "fim": 49.94
+  },
+  {
+    "palavra": "thousand",
+    "inicio": 49.94,
+    "fim": 50.47
+  },
+  {
+    "palavra": "years",
+    "inicio": 50.47,
+    "fim": 50.87
+  },
+  {
+    "palavra": "old.",
+    "inicio": 50.87,
+    "fim": 51.27
+  },
+  {
+    "palavra": "Johannes",
+    "inicio": 52.01,
+    "fim": 52.25
+  },
+  {
+    "palavra": "Gutenberg",
+    "inicio": 52.25,
+    "fim": 52.81
+  },
+  {
+    "palavra": "wouldn't",
+    "inicio": 52.81,
+    "fim": 53.19
+  },
+  {
+    "palavra": "'invent'",
+    "inicio": 53.19,
+    "fim": 53.83
+  },
+  {
+    "palavra": "this",
+    "inicio": 53.83,
+    "fim": 54.35
+  },
+  {
+    "palavra": "technology",
+    "inicio": 54.35,
+    "fim": 54.85
+  },
+  {
+    "palavra": "for",
+    "inicio": 54.85,
+    "fim": 55.21
+  },
+  {
+    "palavra": "another",
+    "inicio": 55.21,
+    "fim": 55.41
+  },
+  {
+    "palavra": "three",
+    "inicio": 55.41,
+    "fim": 55.75
+  },
+  {
+    "palavra": "millennia.",
+    "inicio": 55.75,
+    "fim": 56.47
+  },
+  {
+    "palavra": "Then,",
+    "inicio": 57.19,
+    "fim": 57.53
+  },
+  {
+    "palavra": "just",
+    "inicio": 57.53,
+    "fim": 58.07
+  },
+  {
+    "palavra": "as",
+    "inicio": 58.07,
+    "fim": 58.23
+  },
+  {
+    "palavra": "quickly",
+    "inicio": 58.23,
+    "fim": 58.61
+  },
+  {
+    "palavra": "as",
+    "inicio": 58.61,
+    "fim": 58.89
+  },
+  {
+    "palavra": "it",
+    "inicio": 58.89,
+    "fim": 59.01
+  },
+  {
+    "palavra": "appeared,",
+    "inicio": 59.01,
+    "fim": 59.57
+  },
+  {
+    "palavra": "this",
+    "inicio": 59.57,
+    "fim": 60.01
+  },
+  {
+    "palavra": "revolutionary",
+    "inicio": 60.01,
+    "fim": 60.59
+  },
+  {
+    "palavra": "tech",
+    "inicio": 60.59,
+    "fim": 61.17
+  },
+  {
+    "palavra": "simply",
+    "inicio": 61.17,
+    "fim": 61.67
+  },
+  {
+    "palavra": "vanished",
+    "inicio": 61.67,
+    "fim": 62.17
+  },
+  {
+    "palavra": "from",
+    "inicio": 62.17,
+    "fim": 62.53
+  },
+  {
+    "palavra": "the",
+    "inicio": 62.53,
+    "fim": 62.65
+  },
+  {
+    "palavra": "face",
+    "inicio": 62.65,
+    "fim": 62.87
+  },
+  {
+    "palavra": "of",
+    "inicio": 62.87,
+    "fim": 63.05
+  },
+  {
+    "palavra": "the",
+    "inicio": 63.05,
+    "fim": 63.17
+  },
+  {
+    "palavra": "Earth.",
+    "inicio": 63.17,
+    "fim": 63.39
+  },
+  {
+    "palavra": "To",
+    "inicio": 64.23,
+    "fim": 64.37
+  },
+  {
+    "palavra": "this",
+    "inicio": 64.37,
+    "fim": 64.55
+  },
+  {
+    "palavra": "day,",
+    "inicio": 64.55,
+    "fim": 64.91
+  },
+  {
+    "palavra": "we",
+    "inicio": 64.91,
+    "fim": 65.41
+  },
+  {
+    "palavra": "still",
+    "inicio": 65.41,
+    "fim": 65.71
+  },
+  {
+    "palavra": "can’t",
+    "inicio": 65.71,
+    "fim": 66.05
+  },
+  {
+    "palavra": "translate",
+    "inicio": 66.05,
+    "fim": 66.47
+  },
+  {
+    "palavra": "a",
+    "inicio": 66.47,
+    "fim": 66.71
+  },
+  {
+    "palavra": "single",
+    "inicio": 66.71,
+    "fim": 67.11
+  },
+  {
+    "palavra": "word",
+    "inicio": 67.11,
+    "fim": 67.49
+  },
+  {
+    "palavra": "of",
+    "inicio": 67.49,
+    "fim": 67.69
+  },
+  {
+    "palavra": "the",
+    "inicio": 67.69,
+    "fim": 67.79
+  },
+  {
+    "palavra": "script.",
+    "inicio": 67.79,
+    "fim": 67.97
+  },
+  {
+    "palavra": "It’s",
+    "inicio": 68.73,
+    "fim": 68.95
+  },
+  {
+    "palavra": "a",
+    "inicio": 68.95,
+    "fim": 69.05
+  },
+  {
+    "palavra": "message",
+    "inicio": 69.05,
+    "fim": 69.35
+  },
+  {
+    "palavra": "from",
+    "inicio": 69.35,
+    "fim": 69.67
+  },
+  {
+    "palavra": "a",
+    "inicio": 69.67,
+    "fim": 69.79
+  },
+  {
+    "palavra": "ghost",
+    "inicio": 69.79,
+    "fim": 70.15
+  },
+  {
+    "palavra": "civilization",
+    "inicio": 70.15,
+    "fim": 70.63
+  },
+  {
+    "palavra": "that",
+    "inicio": 70.63,
+    "fim": 71.39
+  },
+  {
+    "palavra": "refuses",
+    "inicio": 71.39,
+    "fim": 71.93
+  },
+  {
+    "palavra": "to",
+    "inicio": 71.93,
+    "fim": 72.27
+  },
+  {
+    "palavra": "be",
+    "inicio": 72.27,
+    "fim": 72.37
+  },
+  {
+    "palavra": "understood.",
+    "inicio": 72.37,
+    "fim": 72.73
+  },
+  {
+    "palavra": "If",
+    "inicio": 73.91,
+    "fim": 74.11
+  },
+  {
+    "palavra": "you",
+    "inicio": 74.11,
+    "fim": 74.23
+  },
+  {
+    "palavra": "could",
+    "inicio": 74.23,
+    "fim": 74.35
+  },
+  {
+    "palavra": "crack",
+    "inicio": 74.35,
+    "fim": 74.59
+  },
+  {
+    "palavra": "the",
+    "inicio": 74.59,
+    "fim": 74.79
+  },
+  {
+    "palavra": "code,",
+    "inicio": 74.79,
+    "fim": 75.21
+  },
+  {
+    "palavra": "what",
+    "inicio": 75.21,
+    "fim": 75.69
+  },
+  {
+    "palavra": "do",
+    "inicio": 75.69,
+    "fim": 75.81
+  },
+  {
+    "palavra": "you",
+    "inicio": 75.81,
+    "fim": 75.91
+  },
+  {
+    "palavra": "think",
+    "inicio": 75.91,
+    "fim": 76.23
+  },
+  {
+    "palavra": "they",
+    "inicio": 76.23,
+    "fim": 76.45
+  },
+  {
+    "palavra": "were",
+    "inicio": 76.45,
+    "fim": 76.55
+  },
+  {
+    "palavra": "trying",
+    "inicio": 76.55,
+    "fim": 76.75
+  },
+  {
+    "palavra": "to",
+    "inicio": 76.75,
+    "fim": 76.93
+  },
+  {
+    "palavra": "warn",
+    "inicio": 76.93,
+    "fim": 77.13
+  },
+  {
+    "palavra": "us",
+    "inicio": 77.13,
+    "fim": 77.31
+  },
+  {
+    "palavra": "about?",
+    "inicio": 77.31,
+    "fim": 77.69
+  }
+]

@@ -1,72 +1,3 @@
-20:40:30 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261128T023346Z_pt.mp4 (72.8s)
-20:40:30 [produzir] INFO: ✅ Pronto: O mistério do código 6EQUJ5 vindo do espaço
-20:40:30 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-20:40:34 [broll] INFO: Cena  1 (3.2s): ia        A teenager trapped his whole life in a tiny,
-20:40:37 [broll] INFO: Cena  2 (5.1s): ia        dark cell stumbled into the city, barely able to speak beyon
-20:40:41 [broll] INFO: Cena  3 (3.8s): ia        repeated words. Police locked him in a tower as a vagrant,
-20:40:43 [broll] INFO: Cena  4 (4.7s): wikimedia but his story soon exposed a terrifying nightmare.
-20:40:53 [broll] INFO: Cena  5 (5.2s): ia        Every morning, a masked stranger had left rye bread and wate
-20:41:03 [broll] INFO: Cena  6 (5.8s): ia        taught him how to walk, and finally dumped him in Nuremberg 
-20:41:03 [broll] INFO: Limite de download, aguardando 10s
-20:41:13 [broll] INFO: Limite de download, aguardando 10s
-20:41:23 [broll] INFO: Limite de download, aguardando 10s
-20:41:33 [broll] INFO: Limite de download, aguardando 10s
-20:41:43 [broll] WARNING: Cena 7: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Kaspar_hauser), tentando a próxima
-20:41:54 [broll] INFO: Cena  7 (4.5s): ia        Kaspar became an overnight sensation, but relentless violenc
-20:42:02 [broll] INFO: Cena  8 (2.9s): ia        First, a blade slashed his forehead.
-20:42:12 [broll] INFO: Cena  9 (4.4s): ia        Then, a mysterious gunshot rang out in his bedroom.
-20:42:14 [broll] INFO: Cena 10 (5.3s): wikimedia Skeptics claimed he was staging these injuries for attention
-20:42:25 [broll] INFO: Cena 11 (2.2s): ia        Kaspar staggered home bleeding heavily.
-20:42:34 [broll] INFO: Cena 12 (4.1s): ia        He claimed a stranger stabbed his chest in a park.
-20:42:36 [broll] INFO: Cena 13 (5.3s): wikimedia Searching the snow, police found a violet purse containing a
-20:42:36 [broll] INFO: Limite de download, aguardando 10s
-20:42:46 [broll] INFO: Limite de download, aguardando 10s
-20:42:56 [broll] INFO: Limite de download, aguardando 10s
-20:43:06 [broll] INFO: Limite de download, aguardando 10s
-20:43:16 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Kaspar_hauser), tentando a próxima
-20:43:27 [broll] INFO: Cena 14 (4.7s): ia        in mirror-writing. Three days later, Kaspar was dead.
-20:43:27 [broll] INFO: Limite de download, aguardando 60s
-20:44:27 [broll] INFO: Limite de download, aguardando 60s
-20:45:27 [broll] INFO: Limite de download, aguardando 60s
-20:46:27 [broll] INFO: Limite de download, aguardando 60s
-20:47:27 [broll] WARNING: Cena 15: erro numa fonte (429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead ), tentando a próxima
-20:47:27 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-20:47:27 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-20:47:27 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-20:47:27 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-20:47:27 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-20:47:27 [produzir] INFO: Adiantado até 'plano visual': O segredo mortal do Poço do Dinheiro
-20:47:27 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-20:47:27 [produzir] INFO: Adiantado até 'plano visual': O sequestrador de avião que evaporou no ar
-20:47:27 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-20:47:28 [ciclo] ERROR: Falha ao publicar pt youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-20:47:28 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
-20:47:28 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
-03:44:05 [ciclo] INFO: — ciclo 29/11 03:44 —
-03:44:05 [ciclo] INFO: Fila PT vazia — gerando roteiro
-03:44:05 [researcher] INFO: Tema escolhido (pt): Por que ninguém abre o túmulo de Qin Shi Huang
 03:44:06 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 03:44:06 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 163→302 tokens, US$0.0000, 1.4s
 03:44:08 [researcher] INFO: Fontes: Mausoleum of Qin Shi Huang (en), Exército de terracota (pt)
@@ -3998,3 +3929,72 @@ agents.llm_client.CotaEsgotada: Cota do Gemini no limite — retoma quando liber
 23:59:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 23:59:36 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 2891→238 tokens, US$0.0000, 63.7s
 23:59:36 [scriptwriter] INFO: Roteiro salvo: 180 palavras, 1090 caracteres, confiança baixa
+13:08:01 [ciclo] INFO: — ciclo 26/12 13:08 —
+13:08:01 [ciclo] WARNING: Sem vídeo PT hoje
+13:08:01 [ciclo] WARNING: 'The Impossible Printing Press of the Bronze Age' tem frase sem base na fonte — reescrevendo (1/2)
+13:08:01 [scriptwriter] INFO: Escrevendo roteiro: The Phaistos Disc, a script no one can translate
+13:08:03 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+13:08:03 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+13:08:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:08:15 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 3143→335 tokens, US$0.0000, 12.1s
+13:08:15 [scriptwriter] INFO: Editando para retenção...
+13:09:45 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+13:10:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:10:02 [llm] INFO: gemini/gemini-3-flash-preview [critica] 469→301 tokens, US$0.0000, 16.9s
+13:10:02 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+13:10:02 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+13:10:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:10:31 [llm] INFO: gemini/gemini-3.5-flash [provas] 2999→924 tokens, US$0.0000, 29.1s
+13:10:31 [scriptwriter] INFO: Checagem 1: 14 frases, 0 com problema, 0 para conferir
+13:10:31 [scriptwriter] INFO: Roteiro salvo: 185 palavras, 1105 caracteres, confiança alta
+13:10:31 [ciclo] INFO: Aprovado automaticamente: The Unbreakable 4,000-Year-Old Code
+13:10:31 [ciclo] INFO: Vídeo EN de hoje: The Unbreakable 4,000-Year-Old Code
+13:10:31 [produzir] INFO: ▶ Produzindo: The Unbreakable 4,000-Year-Old Code
+13:10:31 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1105 caracteres, restam só 712) — usando a voz do Gemini
+13:10:50 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 83.8s
+13:10:54 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+13:10:54 [tts] INFO: Legenda alinhada: 180 de 185 palavras batem com o Whisper
+13:10:54 [tts] WARNING: Cortando 6.0s de fala extra no início do áudio do Gemini
+13:10:54 [tts] INFO: Narração pronta (gemini): 77.7s, 185 palavras
+13:10:55 [visual_planner] INFO: 6 imagens reais disponíveis nos artigos-fonte
+13:11:18 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:11:18 [llm] INFO: gemini/gemini-3.5-flash [visual] 951→1151 tokens, US$0.0000, 23.6s
+13:11:18 [visual_planner] INFO: 17 cenas (média 4.6s): 5 com imagem real, 12 com IA
+13:11:23 [broll] INFO: Cena  1 (4.7s): ia        Deep inside a basement filled with burnt bones and black ash
+13:11:27 [broll] INFO: Cena  2 (5.1s): ia        archeologists found an object that technically shouldn’t exi
+13:11:28 [broll] INFO: Cena  3 (4.9s): wikimedia It’s a fired clay disc from the silent ruins of the Phaistos
+13:11:30 [broll] INFO: Cena  4 (5.0s): wikimedia and it’s hiding a secret that breaks our entire timeline of 
+13:11:31 [broll] INFO: Cena  5 (5.3s): wikimedia At first glance, it looks like ancient scribbles—a spiral of
+13:11:33 [broll] INFO: Cena  6 (4.2s): wikimedia plumed heads and shields. But as scholars looked closer,
+13:11:36 [broll] INFO: Cena  7 (3.1s): ia        they realized the impossible truth.
+13:11:39 [broll] INFO: Cena  8 (4.3s): ia        These symbols weren't carved by hand or drawn with a knife.
+13:11:41 [broll] INFO: Cena  9 (4.6s): ia        Every single character was pressed into the wet clay using i
+13:11:44 [broll] INFO: Cena 10 (3.4s): ia        pre-made stamps. This wasn’t just a message;
+13:11:47 [broll] INFO: Cena 11 (3.0s): ia        it was a printing press. The problem?
+13:11:49 [broll] INFO: Cena 12 (4.4s): wikimedia This disc is nearly four thousand years old.
+13:11:51 [broll] INFO: Cena 13 (5.2s): ia        Johannes Gutenberg wouldn't 'invent' this technology for ano
+13:11:54 [broll] INFO: Cena 14 (5.3s): ia        Then, just as quickly as it appeared, this revolutionary tec
+13:11:57 [broll] INFO: Cena 15 (5.2s): ia        the face of the Earth. To this day, we still can’t translate
+13:12:02 [broll] INFO: Cena 16 (6.2s): ia        the script. It’s a message from a ghost civilization that re
+13:12:05 [broll] INFO: Cena 17 (4.4s): ia        If you could crack the code, what do you think they were try
+13:12:05 [video_builder] INFO: Cena 1/17 (imagem, 4.7s)
+13:12:05 [video_builder] INFO: Encoder: x264
+13:12:11 [video_builder] INFO: Cena 2/17 (imagem, 5.1s)
+13:12:18 [video_builder] INFO: Cena 3/17 (imagem, 4.9s)
+13:12:26 [video_builder] INFO: Cena 4/17 (imagem, 5.0s)
+13:12:34 [video_builder] INFO: Cena 5/17 (imagem, 5.3s)
+13:12:38 [video_builder] INFO: Cena 6/17 (imagem, 4.2s)
+13:12:44 [video_builder] INFO: Cena 7/17 (imagem, 3.1s)
+13:12:49 [video_builder] INFO: Cena 8/17 (imagem, 4.3s)
+13:12:55 [video_builder] INFO: Cena 9/17 (imagem, 4.6s)
+13:13:02 [video_builder] INFO: Cena 10/17 (imagem, 3.4s)
+13:13:06 [video_builder] INFO: Cena 11/17 (imagem, 3.0s)
+13:13:11 [video_builder] INFO: Cena 12/17 (imagem, 4.4s)
+13:13:18 [video_builder] INFO: Cena 13/17 (imagem, 5.2s)
+13:13:25 [video_builder] INFO: Cena 14/17 (imagem, 5.3s)
+13:13:33 [video_builder] INFO: Cena 15/17 (imagem, 5.2s)
+13:13:40 [video_builder] INFO: Cena 16/17 (imagem, 6.2s)
+13:13:48 [video_builder] INFO: Cena 17/17 (imagem, 4.4s)
+13:13:55 [video_builder] INFO: Música: trilha_02.mp3
+13:15:10 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261224T030838Z_en.mp4 (78.3s)
+13:15:10 [produzir] INFO: ✅ Pronto: The Unbreakable 4,000-Year-Old Code
