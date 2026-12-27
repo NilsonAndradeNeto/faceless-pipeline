@@ -9,6 +9,15 @@
     "script": "20261224T030838Z_en",
     "titulo": "The Unbreakable 4,000-Year-Old Code",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      },
+      "instagram": {
+        "estado": "conta não conectada"
+      }
+    }
   }
 }
