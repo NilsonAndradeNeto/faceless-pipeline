@@ -1,0 +1,338 @@
+[
+  {
+    "n": 1,
+    "texto": "Sete pessoas tocaram nessa múmia de cinco mil anos e todas morreram",
+    "inicio": 0.0,
+    "fim": 5.61,
+    "duracao": 5.61,
+    "visual": {
+      "real": {
+        "nome": "Otzi-Quinson.jpg",
+        "descricao": "reconstruction of Ötzi mummy as shown in Prehistory Museum of Quinson, Alpes-de-Haute-Provence, France",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "120"
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. Cinematic vertical shot of a prehistoric mummy partially encased in blue glacial ice, surrounded by modern archaeological tools and gloves, misty atmosphere, dramatic lighting, Copper Age context, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/80023daa97da66e3.jpg",
+      "credito": "Otzi-Quinson.jpg — 120 (CC BY-SA 3.0)"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "em acidentes estranhos. O que parecia um acidente no gelo era a cena",
+    "inicio": 5.61,
+    "fim": 10.77,
+    "duracao": 5.16,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A wide shot of a treacherous, jagged mountain ridge in the Alps, heavy snowstorm, a lone hiking boot half-buried in deep snow, ominous shadows cast by the setting sun, cinematic atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6803320ae70b5931.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "de um crime congelada. Nas ferramentas de Ötzi,",
+    "inicio": 10.77,
+    "fim": 14.77,
+    "duracao": 4.0,
+    "visual": {
+      "real": {
+        "nome": "Ötzi the Iceman - Lithic assemblage.png",
+        "descricao": "Ötzi the Iceman: Lithic assemblagea) dagger, b) endscraper, c) small flake, d) arrowhead 14, e) arrowhead 12, f) borer\nThe original caption in Wierer et al read",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/%C3%96tzi_the_Iceman_-_Lithic_assemblage.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A."
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. Close-up of primitive flint tools, a dagger with a wooden handle, and arrowheads resting on a rough animal skin, soft natural light, ancient textures, 3300 BCE alpine setting, high detail., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/%C3%96tzi_the_Iceman_-_Lithic_assemblage.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ae5ae893ec975ca0.jpg",
+      "credito": "Ötzi the Iceman - Lithic assemblage.png — Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A. (CC BY-SA 4.0)"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "um homem com sessenta e uma tatuagens e um machado de cobre raro,",
+    "inicio": 14.77,
+    "fim": 19.23,
+    "duracao": 4.46,
+    "visual": {
+      "real": {
+        "nome": "ReconstructedOetziAxe.jpg",
+        "descricao": "Reconstruction of the copper axe of Ötzi the Iceman. Reconstruction made by ArchäoTechnik Wulf Hein, Dorn-Assenheim, Germany.",
+        "licenca": "CC BY 3.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ReconstructedOetziAxe.jpg/1280px-ReconstructedOetziAxe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Bullenwächter"
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. Detailed shot of a Copper Age man's forearm showing simple linear charcoal tattoos, holding a rare copper axe with a yew wood handle, wearing fur garments, cinematic lighting, historical accuracy., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ReconstructedOetziAxe.jpg/1280px-ReconstructedOetziAxe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e0e09b96a6448231.jpg",
+      "credito": "ReconstructedOetziAxe.jpg — Bullenwächter (CC BY 3.0)"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "cientistas acharam o sangue de quatro pessoas diferentes.",
+    "inicio": 19.23,
+    "fim": 23.53,
+    "duracao": 4.3,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. Macrophotography of a prehistoric flint arrowhead, dark microscopic stains on the stone surface, blurred background of a laboratory setting mixed with ancient mountain textures, dramatic contrast, sharp focus., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/424190776288132a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "Ele lutou contra um grupo e fugiu ferido para as alturas.",
+    "inicio": 23.53,
+    "fim": 27.51,
+    "duracao": 3.98,
+    "visual": {
+      "real": {
+        "nome": "Ötzi‘s last days.png",
+        "descricao": "Results of the present study integrated to past reconstructions of Ötzi‘s last days, based on the Iceman last itinerary and meals [154, 158–160], the state of h",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C3%96tzi%E2%80%98s_last_days.png/1280px-%C3%96tzi%E2%80%98s_last_days.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A."
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A distant silhouette of a man in primitive fur clothing climbing a steep, snowy mountain slope, leaving a trail of footprints, cold blue dawn, harsh wind blowing snow, epic scale., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C3%96tzi%E2%80%98s_last_days.png/1280px-%C3%96tzi%E2%80%98s_last_days.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f3f15bfd790622ff.jpg",
+      "credito": "Ötzi‘s last days.png — Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A. (CC BY-SA 4.0)"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "Mas ele não morreu de frio. Uma ponta de flecha estava cravada fundo no seu ombro",
+    "inicio": 27.51,
+    "fim": 32.73,
+    "duracao": 5.22,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. Close-up of the back of a primitive leather tunic, a small tear showing a flint arrowhead lodged deep within the fibers, no blood shown, dramatic shadows, textures of deer hide and grass., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3c4ab651c63fda80.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "esquerdo. O cabo da arma foi arrancado por alguém com ele ainda em vida.",
+    "inicio": 32.73,
+    "fim": 38.55,
+    "duracao": 5.82,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A pair of rough, weathered hands gripping a broken wooden arrow shaft, pulling away from a body out of frame, snowy ground, cinematic low-angle shot, Copper Age tools and textures., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6454b4fb5b3d9d9c.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "Ele expirou sozinho, abraçado pelo gelo eterno.",
+    "inicio": 38.55,
+    "fim": 43.35,
+    "duracao": 4.8,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A peaceful but haunting shot of a hollow in the rocks, wind-blown snow covering a curled shape, blue glacial light, ancient mountain silence, 9:16 aspect ratio, cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5c9a7c22b8343e4b.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "Só que a morte dele cobrou um preço caro.",
+    "inicio": 43.35,
+    "fim": 46.49,
+    "duracao": 3.14,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A symbolic shot of a heavy, dark storm cloud gathering over a sharp alpine peak, a single raven flying through the mist, ominous and cinematic atmosphere, high contrast., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/21a5cc7137540578.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Dizem que uma maldição persegue quem perturbou o seu descanso.",
+    "inicio": 46.49,
+    "fim": 50.87,
+    "duracao": 4.38,
+    "visual": {
+      "real": {
+        "nome": "Oetzi Memorial.jpg",
+        "descricao": "Ötzi Memorial (Ötztal)",
+        "licenca": "GFDL",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Oetzi_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Kogo"
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A modern stone memorial monument standing lonely in a vast, desolate alpine landscape, swirling mist, cold grey sky, sense of isolation and ancient mystery, cinematic photography., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/60539e76a1bdb655.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "Sete pessoas já morreram. Helmut Simon,",
+    "inicio": 50.87,
+    "fim": 53.95,
+    "duracao": 3.08,
+    "visual": {
+      "real": {
+        "nome": "Oetzi Memorial Inschrift.jpg",
+        "descricao": "Trentino-Alto Ádige, Similaun (Ötztal Alps), Ötzi-Hinweistafel (deutsche Inschrift)",
+        "licenca": "GFDL",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Oetzi_Memorial_Inschrift.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Kogo"
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A close-up of a weathered German inscription on a metal plaque, raindrops frozen on the surface, blurred snowy mountain peaks in the background, somber mood, cinematic depth of field., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a436f18d68bfa1ab.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "o homem que o descobriu, morreu em uma nevasca.",
+    "inicio": 53.95,
+    "fim": 57.57,
+    "duracao": 3.62,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A POV shot through a heavy whiteout blizzard, barely visible mountain edges, a modern climbing rope trailing into the white void, extreme cold atmosphere, high tension, cinematic grain., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/75f98ab05e83d500.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Ele foi encontrado exatamente na mesma posição que a múmia.",
+    "inicio": 57.57,
+    "fim": 62.35,
+    "duracao": 4.78,
+    "visual": {
+      "real": {
+        "nome": "Otzi-Quinson.jpg",
+        "descricao": "reconstruction of Ötzi mummy as shown in Prehistory Museum of Quinson, Alpes-de-Haute-Provence, France",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "120"
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A cinematic vertical shot of a human figure-shaped indentation in deep, fresh snow, matching the iconic pose of the Iceman, soft blue moonlight, eerie silence, mountain pass background., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c02d8b1def39c192.jpg",
+      "credito": "Otzi-Quinson.jpg — 120 (CC BY-SA 3.0)"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "O gelo guardou o corpo, mas não apagou o rastro de sangue.",
+    "inicio": 62.35,
+    "fim": 66.57,
+    "duracao": 4.22,
+    "visual": {
+      "real": null,
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. A macro shot of a trail of dark, frozen droplets on a white glacier surface, leading toward a rocky crevice, high contrast, cinematic lighting, ancient mountain pass, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/bddc6b86c64545af.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "Quem eram os quatro homens que perseguiram Ötzi até o topo do mundo?",
+    "inicio": 66.57,
+    "fim": 71.11,
+    "duracao": 4.54,
+    "visual": {
+      "real": {
+        "nome": "Archeoparc - Museum Ötzi Kleidung.jpg",
+        "descricao": "Archeoparc (Schnals valley / South Tyrol). Museum: Reconstruction of the neolithic clothes  worn by Ötzi.",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Archeoparc_-_Museum_%C3%96tzi_Kleidung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Wolfgang Sauber"
+      },
+      "ia": "Ötztal Alps, 3300 BCE, Copper Age, period-accurate clothing and technology. Four blurred silhouettes of hunters in primitive fur and hide clothing, carrying bows and quivers, standing on a misty mountain ridge against a cold sunrise, epic scale, mysterious atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/6341bf0b065d9ff8.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

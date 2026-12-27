@@ -1,0 +1,857 @@
+[
+  {
+    "palavra": "Sete",
+    "inicio": 0.15,
+    "fim": 0.55
+  },
+  {
+    "palavra": "pessoas",
+    "inicio": 0.55,
+    "fim": 1.11
+  },
+  {
+    "palavra": "tocaram",
+    "inicio": 1.11,
+    "fim": 1.95
+  },
+  {
+    "palavra": "nessa",
+    "inicio": 1.95,
+    "fim": 2.19
+  },
+  {
+    "palavra": "múmia",
+    "inicio": 2.19,
+    "fim": 2.61
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.61,
+    "fim": 2.89
+  },
+  {
+    "palavra": "cinco",
+    "inicio": 2.89,
+    "fim": 3.37
+  },
+  {
+    "palavra": "mil",
+    "inicio": 3.37,
+    "fim": 3.59
+  },
+  {
+    "palavra": "anos",
+    "inicio": 3.59,
+    "fim": 4.01
+  },
+  {
+    "palavra": "e",
+    "inicio": 4.01,
+    "fim": 4.61
+  },
+  {
+    "palavra": "todas",
+    "inicio": 4.61,
+    "fim": 4.99
+  },
+  {
+    "palavra": "morreram",
+    "inicio": 4.99,
+    "fim": 5.61
+  },
+  {
+    "palavra": "em",
+    "inicio": 5.61,
+    "fim": 5.87
+  },
+  {
+    "palavra": "acidentes",
+    "inicio": 5.87,
+    "fim": 6.43
+  },
+  {
+    "palavra": "estranhos.",
+    "inicio": 6.43,
+    "fim": 7.21
+  },
+  {
+    "palavra": "O",
+    "inicio": 8.05,
+    "fim": 8.15
+  },
+  {
+    "palavra": "que",
+    "inicio": 8.15,
+    "fim": 8.25
+  },
+  {
+    "palavra": "parecia",
+    "inicio": 8.25,
+    "fim": 8.75
+  },
+  {
+    "palavra": "um",
+    "inicio": 8.75,
+    "fim": 8.89
+  },
+  {
+    "palavra": "acidente",
+    "inicio": 8.89,
+    "fim": 9.31
+  },
+  {
+    "palavra": "no",
+    "inicio": 9.31,
+    "fim": 9.57
+  },
+  {
+    "palavra": "gelo",
+    "inicio": 9.57,
+    "fim": 9.97
+  },
+  {
+    "palavra": "era",
+    "inicio": 9.97,
+    "fim": 10.35
+  },
+  {
+    "palavra": "a",
+    "inicio": 10.35,
+    "fim": 10.49
+  },
+  {
+    "palavra": "cena",
+    "inicio": 10.49,
+    "fim": 10.77
+  },
+  {
+    "palavra": "de",
+    "inicio": 10.77,
+    "fim": 10.97
+  },
+  {
+    "palavra": "um",
+    "inicio": 10.97,
+    "fim": 11.09
+  },
+  {
+    "palavra": "crime",
+    "inicio": 11.09,
+    "fim": 11.45
+  },
+  {
+    "palavra": "congelada.",
+    "inicio": 11.45,
+    "fim": 12.35
+  },
+  {
+    "palavra": "Nas",
+    "inicio": 13.33,
+    "fim": 13.47
+  },
+  {
+    "palavra": "ferramentas",
+    "inicio": 13.47,
+    "fim": 14.05
+  },
+  {
+    "palavra": "de",
+    "inicio": 14.05,
+    "fim": 14.23
+  },
+  {
+    "palavra": "Ötzi,",
+    "inicio": 14.23,
+    "fim": 14.77
+  },
+  {
+    "palavra": "um",
+    "inicio": 14.77,
+    "fim": 15.13
+  },
+  {
+    "palavra": "homem",
+    "inicio": 15.13,
+    "fim": 15.33
+  },
+  {
+    "palavra": "com",
+    "inicio": 15.33,
+    "fim": 15.51
+  },
+  {
+    "palavra": "sessenta",
+    "inicio": 15.51,
+    "fim": 15.703
+  },
+  {
+    "palavra": "e",
+    "inicio": 15.703,
+    "fim": 15.897
+  },
+  {
+    "palavra": "uma",
+    "inicio": 15.897,
+    "fim": 16.09
+  },
+  {
+    "palavra": "tatuagens",
+    "inicio": 16.09,
+    "fim": 16.99
+  },
+  {
+    "palavra": "e",
+    "inicio": 16.99,
+    "fim": 17.29
+  },
+  {
+    "palavra": "um",
+    "inicio": 17.29,
+    "fim": 17.41
+  },
+  {
+    "palavra": "machado",
+    "inicio": 17.41,
+    "fim": 17.91
+  },
+  {
+    "palavra": "de",
+    "inicio": 17.91,
+    "fim": 18.09
+  },
+  {
+    "palavra": "cobre",
+    "inicio": 18.09,
+    "fim": 18.41
+  },
+  {
+    "palavra": "raro,",
+    "inicio": 18.41,
+    "fim": 19.21
+  },
+  {
+    "palavra": "cientistas",
+    "inicio": 19.23,
+    "fim": 19.77
+  },
+  {
+    "palavra": "acharam",
+    "inicio": 19.77,
+    "fim": 20.15
+  },
+  {
+    "palavra": "o",
+    "inicio": 20.15,
+    "fim": 20.31
+  },
+  {
+    "palavra": "sangue",
+    "inicio": 20.31,
+    "fim": 20.59
+  },
+  {
+    "palavra": "de",
+    "inicio": 20.59,
+    "fim": 20.75
+  },
+  {
+    "palavra": "quatro",
+    "inicio": 20.75,
+    "fim": 21.19
+  },
+  {
+    "palavra": "pessoas",
+    "inicio": 21.19,
+    "fim": 21.79
+  },
+  {
+    "palavra": "diferentes.",
+    "inicio": 21.79,
+    "fim": 22.25
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 23.53,
+    "fim": 23.59
+  },
+  {
+    "palavra": "lutou",
+    "inicio": 23.59,
+    "fim": 23.97
+  },
+  {
+    "palavra": "contra",
+    "inicio": 23.97,
+    "fim": 24.27
+  },
+  {
+    "palavra": "um",
+    "inicio": 24.27,
+    "fim": 24.41
+  },
+  {
+    "palavra": "grupo",
+    "inicio": 24.41,
+    "fim": 24.67
+  },
+  {
+    "palavra": "e",
+    "inicio": 24.67,
+    "fim": 25.01
+  },
+  {
+    "palavra": "fugiu",
+    "inicio": 25.01,
+    "fim": 25.31
+  },
+  {
+    "palavra": "ferido",
+    "inicio": 25.31,
+    "fim": 25.75
+  },
+  {
+    "palavra": "para",
+    "inicio": 25.75,
+    "fim": 26.01
+  },
+  {
+    "palavra": "as",
+    "inicio": 26.01,
+    "fim": 26.11
+  },
+  {
+    "palavra": "alturas.",
+    "inicio": 26.11,
+    "fim": 27.03
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 27.51,
+    "fim": 27.71
+  },
+  {
+    "palavra": "ele",
+    "inicio": 27.71,
+    "fim": 27.87
+  },
+  {
+    "palavra": "não",
+    "inicio": 27.87,
+    "fim": 27.99
+  },
+  {
+    "palavra": "morreu",
+    "inicio": 27.99,
+    "fim": 28.31
+  },
+  {
+    "palavra": "de",
+    "inicio": 28.31,
+    "fim": 28.49
+  },
+  {
+    "palavra": "frio.",
+    "inicio": 28.49,
+    "fim": 29.19
+  },
+  {
+    "palavra": "Uma",
+    "inicio": 29.51,
+    "fim": 29.71
+  },
+  {
+    "palavra": "ponta",
+    "inicio": 29.71,
+    "fim": 30.09
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.09,
+    "fim": 30.21
+  },
+  {
+    "palavra": "flecha",
+    "inicio": 30.21,
+    "fim": 30.53
+  },
+  {
+    "palavra": "estava",
+    "inicio": 30.53,
+    "fim": 30.85
+  },
+  {
+    "palavra": "cravada",
+    "inicio": 30.85,
+    "fim": 31.49
+  },
+  {
+    "palavra": "fundo",
+    "inicio": 31.49,
+    "fim": 31.83
+  },
+  {
+    "palavra": "no",
+    "inicio": 31.83,
+    "fim": 32.23
+  },
+  {
+    "palavra": "seu",
+    "inicio": 32.23,
+    "fim": 32.37
+  },
+  {
+    "palavra": "ombro",
+    "inicio": 32.37,
+    "fim": 32.73
+  },
+  {
+    "palavra": "esquerdo.",
+    "inicio": 32.73,
+    "fim": 33.77
+  },
+  {
+    "palavra": "O",
+    "inicio": 34.19,
+    "fim": 34.37
+  },
+  {
+    "palavra": "cabo",
+    "inicio": 34.37,
+    "fim": 34.61
+  },
+  {
+    "palavra": "da",
+    "inicio": 34.61,
+    "fim": 34.77
+  },
+  {
+    "palavra": "arma",
+    "inicio": 34.77,
+    "fim": 34.95
+  },
+  {
+    "palavra": "foi",
+    "inicio": 34.95,
+    "fim": 35.19
+  },
+  {
+    "palavra": "arrancado",
+    "inicio": 35.19,
+    "fim": 35.69
+  },
+  {
+    "palavra": "por",
+    "inicio": 35.69,
+    "fim": 35.99
+  },
+  {
+    "palavra": "alguém",
+    "inicio": 35.99,
+    "fim": 36.25
+  },
+  {
+    "palavra": "com",
+    "inicio": 36.25,
+    "fim": 36.55
+  },
+  {
+    "palavra": "ele",
+    "inicio": 36.55,
+    "fim": 36.77
+  },
+  {
+    "palavra": "ainda",
+    "inicio": 36.77,
+    "fim": 37.09
+  },
+  {
+    "palavra": "em",
+    "inicio": 37.09,
+    "fim": 37.31
+  },
+  {
+    "palavra": "vida.",
+    "inicio": 37.31,
+    "fim": 37.69
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 38.55,
+    "fim": 38.73
+  },
+  {
+    "palavra": "expirou",
+    "inicio": 38.73,
+    "fim": 39.07
+  },
+  {
+    "palavra": "sozinho,",
+    "inicio": 39.07,
+    "fim": 40.17
+  },
+  {
+    "palavra": "abraçado",
+    "inicio": 40.17,
+    "fim": 40.79
+  },
+  {
+    "palavra": "pelo",
+    "inicio": 40.79,
+    "fim": 41.09
+  },
+  {
+    "palavra": "gelo",
+    "inicio": 41.09,
+    "fim": 41.53
+  },
+  {
+    "palavra": "eterno.",
+    "inicio": 41.53,
+    "fim": 42.13
+  },
+  {
+    "palavra": "Só",
+    "inicio": 43.35,
+    "fim": 43.49
+  },
+  {
+    "palavra": "que",
+    "inicio": 43.49,
+    "fim": 43.59
+  },
+  {
+    "palavra": "a",
+    "inicio": 43.59,
+    "fim": 43.69
+  },
+  {
+    "palavra": "morte",
+    "inicio": 43.69,
+    "fim": 43.97
+  },
+  {
+    "palavra": "dele",
+    "inicio": 43.97,
+    "fim": 44.25
+  },
+  {
+    "palavra": "cobrou",
+    "inicio": 44.25,
+    "fim": 44.75
+  },
+  {
+    "palavra": "um",
+    "inicio": 44.75,
+    "fim": 44.87
+  },
+  {
+    "palavra": "preço",
+    "inicio": 44.87,
+    "fim": 45.13
+  },
+  {
+    "palavra": "caro.",
+    "inicio": 45.13,
+    "fim": 45.83
+  },
+  {
+    "palavra": "Dizem",
+    "inicio": 46.49,
+    "fim": 46.75
+  },
+  {
+    "palavra": "que",
+    "inicio": 46.75,
+    "fim": 46.87
+  },
+  {
+    "palavra": "uma",
+    "inicio": 46.87,
+    "fim": 47.03
+  },
+  {
+    "palavra": "maldição",
+    "inicio": 47.03,
+    "fim": 47.67
+  },
+  {
+    "palavra": "persegue",
+    "inicio": 47.67,
+    "fim": 48.27
+  },
+  {
+    "palavra": "quem",
+    "inicio": 48.27,
+    "fim": 48.51
+  },
+  {
+    "palavra": "perturbou",
+    "inicio": 48.51,
+    "fim": 49.19
+  },
+  {
+    "palavra": "o",
+    "inicio": 49.19,
+    "fim": 49.35
+  },
+  {
+    "palavra": "seu",
+    "inicio": 49.35,
+    "fim": 49.47
+  },
+  {
+    "palavra": "descanso.",
+    "inicio": 49.47,
+    "fim": 50.49
+  },
+  {
+    "palavra": "Sete",
+    "inicio": 50.87,
+    "fim": 51.15
+  },
+  {
+    "palavra": "pessoas",
+    "inicio": 51.15,
+    "fim": 51.59
+  },
+  {
+    "palavra": "já",
+    "inicio": 51.59,
+    "fim": 51.79
+  },
+  {
+    "palavra": "morreram.",
+    "inicio": 51.79,
+    "fim": 52.39
+  },
+  {
+    "palavra": "Helmut",
+    "inicio": 53.05,
+    "fim": 53.37
+  },
+  {
+    "palavra": "Simon,",
+    "inicio": 53.37,
+    "fim": 53.95
+  },
+  {
+    "palavra": "o",
+    "inicio": 53.95,
+    "fim": 54.13
+  },
+  {
+    "palavra": "homem",
+    "inicio": 54.13,
+    "fim": 54.33
+  },
+  {
+    "palavra": "que",
+    "inicio": 54.33,
+    "fim": 54.53
+  },
+  {
+    "palavra": "o",
+    "inicio": 54.53,
+    "fim": 54.59
+  },
+  {
+    "palavra": "descobriu,",
+    "inicio": 54.59,
+    "fim": 55.25
+  },
+  {
+    "palavra": "morreu",
+    "inicio": 55.25,
+    "fim": 55.93
+  },
+  {
+    "palavra": "em",
+    "inicio": 55.93,
+    "fim": 56.19
+  },
+  {
+    "palavra": "uma",
+    "inicio": 56.19,
+    "fim": 56.35
+  },
+  {
+    "palavra": "nevasca.",
+    "inicio": 56.35,
+    "fim": 57.09
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 57.57,
+    "fim": 57.77
+  },
+  {
+    "palavra": "foi",
+    "inicio": 57.77,
+    "fim": 57.91
+  },
+  {
+    "palavra": "encontrado",
+    "inicio": 57.91,
+    "fim": 58.39
+  },
+  {
+    "palavra": "exatamente",
+    "inicio": 58.39,
+    "fim": 59.05
+  },
+  {
+    "palavra": "na",
+    "inicio": 59.05,
+    "fim": 59.49
+  },
+  {
+    "palavra": "mesma",
+    "inicio": 59.49,
+    "fim": 59.87
+  },
+  {
+    "palavra": "posição",
+    "inicio": 59.87,
+    "fim": 60.33
+  },
+  {
+    "palavra": "que",
+    "inicio": 60.33,
+    "fim": 60.71
+  },
+  {
+    "palavra": "a",
+    "inicio": 60.71,
+    "fim": 60.91
+  },
+  {
+    "palavra": "múmia.",
+    "inicio": 60.91,
+    "fim": 61.29
+  },
+  {
+    "palavra": "O",
+    "inicio": 62.35,
+    "fim": 62.51
+  },
+  {
+    "palavra": "gelo",
+    "inicio": 62.51,
+    "fim": 62.81
+  },
+  {
+    "palavra": "guardou",
+    "inicio": 62.81,
+    "fim": 63.23
+  },
+  {
+    "palavra": "o",
+    "inicio": 63.23,
+    "fim": 63.33
+  },
+  {
+    "palavra": "corpo,",
+    "inicio": 63.33,
+    "fim": 63.87
+  },
+  {
+    "palavra": "mas",
+    "inicio": 63.87,
+    "fim": 64.29
+  },
+  {
+    "palavra": "não",
+    "inicio": 64.29,
+    "fim": 64.43
+  },
+  {
+    "palavra": "apagou",
+    "inicio": 64.43,
+    "fim": 64.79
+  },
+  {
+    "palavra": "o",
+    "inicio": 64.79,
+    "fim": 64.91
+  },
+  {
+    "palavra": "rastro",
+    "inicio": 64.91,
+    "fim": 65.17
+  },
+  {
+    "palavra": "de",
+    "inicio": 65.17,
+    "fim": 65.33
+  },
+  {
+    "palavra": "sangue.",
+    "inicio": 65.33,
+    "fim": 65.77
+  },
+  {
+    "palavra": "Quem",
+    "inicio": 66.57,
+    "fim": 66.77
+  },
+  {
+    "palavra": "eram",
+    "inicio": 66.77,
+    "fim": 67.05
+  },
+  {
+    "palavra": "os",
+    "inicio": 67.05,
+    "fim": 67.29
+  },
+  {
+    "palavra": "quatro",
+    "inicio": 67.29,
+    "fim": 67.65
+  },
+  {
+    "palavra": "homens",
+    "inicio": 67.65,
+    "fim": 68.09
+  },
+  {
+    "palavra": "que",
+    "inicio": 68.09,
+    "fim": 68.29
+  },
+  {
+    "palavra": "perseguiram",
+    "inicio": 68.29,
+    "fim": 68.81
+  },
+  {
+    "palavra": "Ötzi",
+    "inicio": 68.81,
+    "fim": 69.25
+  },
+  {
+    "palavra": "até",
+    "inicio": 69.25,
+    "fim": 69.49
+  },
+  {
+    "palavra": "o",
+    "inicio": 69.49,
+    "fim": 69.63
+  },
+  {
+    "palavra": "topo",
+    "inicio": 69.63,
+    "fim": 70.03
+  },
+  {
+    "palavra": "do",
+    "inicio": 70.03,
+    "fim": 70.15
+  },
+  {
+    "palavra": "mundo?",
+    "inicio": 70.15,
+    "fim": 70.51
+  }
+]

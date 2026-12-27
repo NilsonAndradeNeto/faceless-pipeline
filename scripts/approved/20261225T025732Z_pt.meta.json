@@ -1,0 +1,63 @@
+{
+  "id": "20261225T025732Z_pt",
+  "lang": "pt",
+  "tema": "Ötzi, o homem do gelo assassinado há 5.300 anos",
+  "titulo": "O mistério de Ötzi: o crime de 5 mil anos",
+  "hook": "Sete pessoas tocaram nessa múmia de cinco mil anos e todas morreram em acidentes estranhos.",
+  "descricao": "A descoberta de Ötzi revelou um assassinato brutal ocorrido há 5.300 anos e uma suposta maldição que persegue os envolvidos. Você acredita que foi apenas coincidência ou o gelo não deveria ter sido perturbado?",
+  "hashtags": [
+    "historia",
+    "misterio",
+    "arqueologia",
+    "mumiadogelo",
+    "crimesreais",
+    "curiosidades"
+  ],
+  "palavras": 171,
+  "caracteres": 950,
+  "notas_editor_antes": {
+    "gancho": 6,
+    "ritmo": 7,
+    "viradas": 8,
+    "climax": 7,
+    "final": 8
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [],
+    "confianca": "alta"
+  },
+  "versoes": {
+    "rascunho": "O gelo derreteu e revelou um rosto imóvel há cinco mil anos. O que parecia um acidente era a cena de um crime congelada. Ötzi tinha sessenta e uma tatuagens e um machado de cobre raro. Mas ele não morreu de frio. Uma ponta de flecha estava cravada fundo no seu ombro esquerdo. O cabo da arma foi arrancado por alguém ainda em vida. Nas suas ferramentas, os cientistas acharam sangue de quatro pessoas diferentes. Ele lutou contra um grupo e fugiu ferido para as alturas. Lá, ele expirou sozinho, abraçado pelo gelo eterno. Só que a morte dele parece ter cobrado um preço caro. Dizem que uma maldição persegue quem perturbou o seu descanso. Sete pessoas que tocaram na múmia morreram em acidentes estranhos. Helmut Simon, o homem que o descobriu, morreu em uma nevasca. Ele foi encontrado exatamente na mesma posição que a múmia. O gelo guardou o corpo, mas não apagou o rastro de sangue. Quem eram os quatro homens que perseguiram Ötzi até o topo do mundo?",
+    "editado": "Sete pessoas tocaram nessa múmia de cinco mil anos e todas morreram em acidentes estranhos. O que parecia um acidente no gelo era a cena de um crime congelada. Nas ferramentas de Ötzi, um homem com sessenta e uma tatuagens e um machado de cobre raro, cientistas acharam o sangue de quatro pessoas diferentes. Ele lutou contra um grupo e fugiu ferido para as alturas. Mas ele não morreu de frio. Uma ponta de flecha estava cravada fundo no seu ombro esquerdo. O cabo da arma foi arrancado por alguém com ele ainda em vida. Ele expirou sozinho, abraçado pelo gelo eterno. Só que a morte dele cobrou um preço caro. Dizem que uma maldição persegue quem perturbou o seu descanso. Sete pessoas já morreram. Helmut Simon, o homem que o descobriu, morreu em uma nevasca. Ele foi encontrado exatamente na mesma posição que a múmia. O gelo guardou o corpo, mas não apagou o rastro de sangue. Quem eram os quatro homens que perseguiram Ötzi até o topo do mundo?"
+  },
+  "fontes": [
+    {
+      "titulo": "Ötzi",
+      "url": "https://en.wikipedia.org/wiki/%C3%96tzi"
+    },
+    {
+      "titulo": "Ötzi",
+      "url": "https://pt.wikipedia.org/wiki/%C3%96tzi"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-27",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-27 18:26:47"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Otzi-Quinson.jpg — 120 (CC BY-SA 3.0)",
+    "ReconstructedOetziAxe.jpg — Bullenwächter (CC BY 3.0)",
+    "Ötzi the Iceman - Lithic assemblage.png — Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A. (CC BY-SA 4.0)",
+    "Ötzi‘s last days.png — Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A. (CC BY-SA 4.0)"
+  ],
+  "imagens_ia": 11,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261225T025732Z_pt.mp4",
+  "duracao_seg": 71.1
+}

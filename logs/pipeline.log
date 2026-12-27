@@ -1,103 +1,3 @@
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-22:13:27 [produzir] ERROR: Falha ao produzir 20261129T064408Z_pt (segue para o próximo)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
-    produzir(sid, ate="plano visual" if sem_imagens else None)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-22:13:27 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-22:13:31 [broll] INFO: Cena  1 (5.3s): ia        Imagine encontrar uma pedra que diz que há dois milhões ente
-22:13:34 [broll] INFO: Cena  2 (4.2s): ia        mas no segundo em que você a toca, o oceano tenta te matar.
-22:13:38 [broll] INFO: Cena  3 (5.1s): ia        Em 1795, Daniel McGinnis viu algo estranho em um carvalho na
-22:13:48 [broll] INFO: Cena  4 (5.3s): ia        Escócia e começou a cavar. O que ele encontrou desafia a lóg
-22:13:58 [broll] INFO: Cena  5 (4.0s): ia        A cada três metros, plataformas maciças de carvalho bloqueav
-22:14:36 [broll] INFO: Cena  6 (3.6s): ia        como se protegessem um segredo proibido.
-22:15:00 [broll] INFO: Cena  7 (5.4s): ia        Quando finalmente chegaram aos vinte e sete metros, acharam 
-22:15:16 [broll] INFO: Cena  8 (5.0s): ia        Mas era uma armadilha. Canais ocultos inundaram o poço com á
-22:15:42 [broll] INFO: Cena  9 (5.1s): ia        tornando o resgate impossível. Décadas de buscas desesperada
-22:15:52 [broll] INFO: Cena 10 (3.1s): ia        apenas elos de ouro e fibra de coco.
-22:16:28 [broll] INFO: Cena 11 (4.1s): ia        Mas o choque real veio a quarenta metros de profundidade.
-22:16:38 [broll] INFO: Cena 12 (3.9s): ia        Uma broca perfurou um domo de concreto e trouxe algo impossí
-22:16:49 [broll] INFO: Cena 13 (4.8s): ia        um minúsculo fragmento de pele de carneiro com letras escrit
-22:16:59 [broll] INFO: Cena 14 (5.0s): ia        Alguém criou um sistema complexo para esconder tesouros ou m
-22:17:11 [broll] INFO: Cena 15 (4.6s): ia        Quem teria tanto poder e medo para enterrar algo assim sob c
-22:17:20 [broll] INFO: Cena 16 (5.3s): ia        O que você acha que vale tanto esforço para nunca ser descob
-22:17:20 [video_builder] INFO: Cena 1/16 (imagem, 5.3s)
-22:17:20 [video_builder] INFO: Encoder: x264
-22:17:24 [video_builder] INFO: Cena 2/16 (imagem, 4.2s)
-22:17:27 [video_builder] INFO: Cena 3/16 (imagem, 5.1s)
-22:17:32 [video_builder] INFO: Cena 4/16 (imagem, 5.3s)
-22:17:36 [video_builder] INFO: Cena 5/16 (imagem, 4.0s)
-22:17:40 [video_builder] INFO: Cena 6/16 (imagem, 3.6s)
-22:17:43 [video_builder] INFO: Cena 7/16 (imagem, 5.4s)
-22:17:47 [video_builder] INFO: Cena 8/16 (imagem, 5.0s)
-22:17:51 [video_builder] INFO: Cena 9/16 (imagem, 5.1s)
-22:17:56 [video_builder] INFO: Cena 10/16 (imagem, 3.1s)
-22:17:58 [video_builder] INFO: Cena 11/16 (imagem, 4.1s)
-22:18:02 [video_builder] INFO: Cena 12/16 (imagem, 3.9s)
-22:18:05 [video_builder] INFO: Cena 13/16 (imagem, 4.8s)
-22:18:09 [video_builder] INFO: Cena 14/16 (imagem, 5.0s)
-22:18:13 [video_builder] INFO: Cena 15/16 (imagem, 4.6s)
-22:18:17 [video_builder] INFO: Cena 16/16 (imagem, 5.3s)
-22:18:21 [video_builder] INFO: Música: trilha_07.mp3
-22:19:03 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261125T040220Z_pt.mp4 (73.7s)
-22:19:03 [produzir] INFO: ✅ Pronto: O segredo mortal do Poço do Dinheiro
-22:19:03 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-22:19:18 [broll] INFO: Cena  7 (5.1s): ia        Ele caminhou até a última fileira, pediu um uísque e entrego
-22:19:41 [broll] WARNING: @cf/black-forest-labs/flux-2-klein-4b falhou (500): {"errors":[{"message":"AiError: AiError: Internal server error (acdccfac-b224-46ff-a3f3-6da81099796a)","code":3043}],"success":false,"result":{},"mess
-22:19:46 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-22:19:46 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-22:19:46 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-22:19:46 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-22:19:46 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-22:19:46 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
-22:19:46 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-08:20:55 [ciclo] INFO: — ciclo 30/11 08:20 —
-08:20:55 [ciclo] INFO: Fila PT vazia — gerando roteiro
-08:20:55 [researcher] INFO: Tema escolhido (pt): Os três faroleiros que sumiram das Ilhas Flannan
-08:20:56 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-08:20:56 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 164→284 tokens, US$0.0000, 1.3s
-08:20:57 [researcher] INFO: Fontes: Flannan Isles Lighthouse (en), Hébridas Exteriores (pt)
-08:20:57 [scriptwriter] INFO: Escrevendo roteiro: Os três faroleiros que sumiram das Ilhas Flannan
-08:22:28 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-08:22:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:22:42 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5254→431 tokens, US$0.0000, 14.9s
-08:22:42 [scriptwriter] INFO: Editando para retenção...
-08:22:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:22:57 [llm] INFO: gemini/gemini-3.5-flash [critica] 561→322 tokens, US$0.0000, 14.3s
 08:22:57 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
 08:22:57 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
 08:24:27 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
@@ -3998,3 +3898,103 @@ Traceback (most recent call last):
     frases = p.get("frases", [])
              ^^^^^
 AttributeError: 'list' object has no attribute 'get'
+18:19:46 [ciclo] INFO: — ciclo 27/12 18:19 —
+18:19:46 [ciclo] WARNING: 'O segredo de Ötzi: o assassinato de 5.300 anos' tem frase sem base na fonte — reescrevendo (1/2)
+18:19:46 [scriptwriter] INFO: Escrevendo roteiro: Ötzi, o homem do gelo assassinado há 5.300 anos
+18:21:17 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+18:21:29 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+18:21:29 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5044→373 tokens, US$0.0000, 12.1s
+18:21:29 [scriptwriter] INFO: Editando para retenção...
+18:21:57 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+18:21:57 [llm] INFO: gemini/gemini-3.5-flash [critica] 488→307 tokens, US$0.0000, 28.3s
+18:21:57 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 8}
+18:21:57 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+18:23:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+18:23:01 [llm] INFO: gemini/gemini-3.5-flash [provas] 4905→1073 tokens, US$0.0000, 64.2s
+18:23:01 [llm] WARNING: gemini devolveu JSON inválido (tentativa 1)
+18:23:01 [llm] WARNING: Desistindo de gemini/gemini-3.5-flash, tentando o próximo
+18:23:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+18:23:11 [llm] INFO: gemini/gemini-3-flash-preview [provas] 4905→936 tokens, US$0.0000, 9.9s
+18:23:11 [scriptwriter] INFO: Checagem 1: 15 frases, 0 com problema, 0 para conferir
+18:23:11 [scriptwriter] INFO: Roteiro salvo: 171 palavras, 950 caracteres, confiança alta
+18:23:11 [ciclo] INFO: Aprovado automaticamente: O mistério de Ötzi: o crime de 5 mil anos
+18:23:11 [ciclo] INFO: Vídeo PT de hoje: O mistério de Ötzi: o crime de 5 mil anos
+18:23:11 [ciclo] WARNING: Sem vídeo EN hoje
+18:23:11 [produzir] INFO: ▶ Produzindo: O mistério de Ötzi: o crime de 5 mil anos
+18:23:12 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 950 caracteres, restam só 712) — usando a voz do Gemini
+18:23:30 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 77.4s
+18:23:32 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+18:23:32 [tts] INFO: Legenda alinhada: 167 de 171 palavras batem com o Whisper
+18:23:32 [tts] WARNING: Cortando 6.7s de fala extra no início do áudio do Gemini
+18:23:32 [tts] INFO: Narração pronta (gemini): 70.5s, 171 palavras
+18:23:33 [visual_planner] INFO: 10 imagens reais disponíveis nos artigos-fonte
+18:23:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+18:23:34 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+18:23:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+18:23:47 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1218→1084 tokens, US$0.0000, 12.1s
+18:23:47 [visual_planner] INFO: 16 cenas (média 4.4s): 8 com imagem real, 8 com IA
+18:23:48 [broll] INFO: Cena  1 (5.6s): wikimedia Sete pessoas tocaram nessa múmia de cinco mil anos e todas m
+18:23:52 [broll] INFO: Cena  2 (5.2s): ia        em acidentes estranhos. O que parecia um acidente no gelo er
+18:23:53 [broll] INFO: Cena  3 (4.0s): wikimedia de um crime congelada. Nas ferramentas de Ötzi,
+18:23:55 [broll] INFO: Cena  4 (4.5s): wikimedia um homem com sessenta e uma tatuagens e um machado de cobre 
+18:23:57 [broll] INFO: Cena  5 (4.3s): ia        cientistas acharam o sangue de quatro pessoas diferentes.
+18:23:58 [broll] INFO: Cena  6 (4.0s): wikimedia Ele lutou contra um grupo e fugiu ferido para as alturas.
+18:24:01 [broll] INFO: Cena  7 (5.2s): ia        Mas ele não morreu de frio. Uma ponta de flecha estava crava
+18:24:04 [broll] INFO: Cena  8 (5.8s): ia        esquerdo. O cabo da arma foi arrancado por alguém com ele ai
+18:24:06 [broll] INFO: Cena  9 (4.8s): ia        Ele expirou sozinho, abraçado pelo gelo eterno.
+18:24:09 [broll] INFO: Cena 10 (3.1s): ia        Só que a morte dele cobrou um preço caro.
+18:24:13 [broll] INFO: Cena 11 (4.4s): ia        Dizem que uma maldição persegue quem perturbou o seu descans
+18:24:15 [broll] INFO: Cena 12 (3.1s): ia        Sete pessoas já morreram. Helmut Simon,
+18:24:17 [broll] INFO: Cena 13 (3.6s): ia        o homem que o descobriu, morreu em uma nevasca.
+18:24:19 [broll] INFO: Cena 14 (4.8s): wikimedia Ele foi encontrado exatamente na mesma posição que a múmia.
+18:24:22 [broll] INFO: Cena 15 (4.2s): ia        O gelo guardou o corpo, mas não apagou o rastro de sangue.
+18:24:22 [broll] INFO: Limite de download, aguardando 10s
+18:24:32 [broll] INFO: Limite de download, aguardando 10s
+18:24:42 [broll] INFO: Limite de download, aguardando 10s
+18:24:52 [broll] INFO: Limite de download, aguardando 10s
+18:25:02 [broll] WARNING: Cena 16: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/5/51/Archeoparc_-_), tentando a próxima
+18:25:05 [broll] INFO: Cena 16 (4.5s): ia        Quem eram os quatro homens que perseguiram Ötzi até o topo d
+18:25:05 [video_builder] INFO: Cena 1/16 (imagem, 5.6s)
+18:25:06 [video_builder] INFO: Encoder: x264
+18:25:09 [video_builder] INFO: Cena 2/16 (imagem, 5.2s)
+18:25:14 [video_builder] INFO: Cena 3/16 (imagem, 4.0s)
+18:25:17 [video_builder] INFO: Cena 4/16 (imagem, 4.5s)
+18:25:20 [video_builder] INFO: Cena 5/16 (imagem, 4.3s)
+18:25:24 [video_builder] INFO: Cena 6/16 (imagem, 4.0s)
+18:25:27 [video_builder] INFO: Cena 7/16 (imagem, 5.2s)
+18:25:32 [video_builder] INFO: Cena 8/16 (imagem, 5.8s)
+18:25:37 [video_builder] INFO: Cena 9/16 (imagem, 4.8s)
+18:25:42 [video_builder] INFO: Cena 10/16 (imagem, 3.1s)
+18:25:44 [video_builder] INFO: Cena 11/16 (imagem, 4.4s)
+18:25:48 [video_builder] INFO: Cena 12/16 (imagem, 3.1s)
+18:25:51 [video_builder] INFO: Cena 13/16 (imagem, 3.6s)
+18:25:55 [video_builder] INFO: Cena 14/16 (imagem, 4.8s)
+18:25:58 [video_builder] INFO: Cena 15/16 (imagem, 4.2s)
+18:26:02 [video_builder] INFO: Cena 16/16 (imagem, 4.5s)
+18:26:06 [video_builder] INFO: Música: trilha_01.mp3
+18:26:47 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261225T025732Z_pt.mp4 (71.1s)
+18:26:47 [produzir] INFO: ✅ Pronto: O mistério de Ötzi: o crime de 5 mil anos
+18:26:47 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+18:26:47 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
