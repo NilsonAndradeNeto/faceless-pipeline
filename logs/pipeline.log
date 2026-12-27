@@ -1,38 +1,3 @@
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-15:37:53 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-15:37:54 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-15:37:54 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-15:37:54 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-15:37:54 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-15:37:54 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-15:37:54 [produzir] INFO: Adiantado até 'plano visual': O sequestrador de avião que evaporou no ar
-15:37:54 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-15:37:54 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
-15:37:54 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-22:12:59 [ciclo] INFO: — ciclo 29/11 22:12 —
-22:12:59 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
-22:12:59 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1085 caracteres, restam só 771) — usando a voz do Gemini
-22:12:59 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-22:13:27 [produzir] ERROR: Falhou na etapa narração
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
 
 During handling of the above exception, another exception occurred:
 
@@ -3991,6 +3956,41 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 Traceback (most recent call last):
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
     escrever(ler_json(arq))
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
+    frases = p.get("frases", [])
+             ^^^^^
+AttributeError: 'list' object has no attribute 'get'
+13:52:38 [ciclo] INFO: — ciclo 27/12 13:52 —
+13:52:38 [ciclo] WARNING: 'O segredo de Ötzi: o assassinato de 5.300 anos' tem frase sem base na fonte — reescrevendo (1/2)
+13:52:38 [scriptwriter] INFO: Escrevendo roteiro: Ötzi, o homem do gelo assassinado há 5.300 anos
+13:53:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:53:02 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5044→396 tokens, US$0.0000, 23.9s
+13:53:02 [scriptwriter] INFO: Editando para retenção...
+13:53:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:53:33 [llm] INFO: gemini/gemini-3.5-flash [critica] 504→312 tokens, US$0.0000, 31.4s
+13:53:33 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 8}
+13:53:33 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+13:54:04 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+13:54:04 [llm] INFO: gemini/gemini-3.5-flash [provas] 4910→874 tokens, US$0.0000, 30.8s
+13:54:04 [ciclo] ERROR: Erro numa etapa do ciclo (as outras continuam)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 309, in ciclo
+    etapa()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 306, in <lambda>
+    lambda: definir_videos_do_dia(agora), avisos_telegram, produzir_aprovados, avisos_telegram,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 135, in definir_videos_do_dia
+    if situacao == "pendente" and not aprovar_automatico(arq, meta):
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 110, in aprovar_automatico
+    meta = refazer(meta)
+           ^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 94, in refazer
+    return escrever(ler_json(topico))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
     roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
