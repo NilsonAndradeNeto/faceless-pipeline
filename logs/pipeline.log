@@ -1,83 +1,3 @@
-03:45:57 [researcher] INFO: Fontes: Green children of Woolpit (en)
-03:45:57 [scriptwriter] INFO: Escrevendo roteiro: The Green Children of Woolpit
-03:46:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:46:13 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2860→339 tokens, US$0.0000, 15.9s
-03:46:13 [scriptwriter] INFO: Editando para retenção...
-03:46:29 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:46:29 [llm] INFO: gemini/gemini-3.5-flash [critica] 470→276 tokens, US$0.0000, 15.6s
-03:46:29 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 7}
-03:46:29 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-03:46:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-03:46:43 [llm] INFO: gemini/gemini-3.5-flash [provas] 2696→910 tokens, US$0.0000, 13.9s
-03:46:43 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261129T064557Z_en.json (tópico fica pendente)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
-    escrever(ler_json(arq))
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
-    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
-    frases = p.get("frases", [])
-             ^^^^^
-AttributeError: 'list' object has no attribute 'get'
-03:46:43 [produzir] INFO: ▶ Produzindo: O segredo mortal do Poço do Dinheiro
-03:46:43 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-03:46:43 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-03:46:44 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-03:46:44 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-03:46:44 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-03:46:44 [produzir] INFO: Adiantado até 'plano visual': O sequestrador de avião que evaporou no ar
-03:46:44 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-03:46:44 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
-03:46:44 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-15:37:26 [ciclo] INFO: — ciclo 29/11 15:37 —
-15:37:26 [ciclo] INFO: Aprovado automaticamente: Por que a tumba do primeiro imperador chinês é intocada
-15:37:26 [ciclo] INFO: Vídeo PT de hoje: Por que a tumba do primeiro imperador chinês é intocada
-15:37:26 [ciclo] WARNING: Sem vídeo EN hoje
-15:37:26 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
-15:37:27 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1085 caracteres, restam só 771) — usando a voz do Gemini
-15:37:27 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-15:37:53 [produzir] ERROR: Falhou na etapa narração
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-15:37:53 [produzir] ERROR: Falha ao produzir 20261129T064408Z_pt (segue para o próximo)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1085 caracteres, restam só 771
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
-    produzir(sid, ate="plano visual" if sem_imagens else None)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
     fn()
   File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
     etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
@@ -3998,3 +3918,83 @@ Traceback (most recent call last):
     raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
 21:28:49 [ciclo] INFO: Token do Instagram (EN) recusado: {"error":{"message":"Unsupported get request. Object with ID '17841465999982694' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph 
+03:57:42 [ciclo] INFO: — ciclo 27/12 03:57 —
+03:57:42 [ciclo] INFO: Fila PT vazia — gerando roteiro
+03:57:42 [scriptwriter] INFO: Escrevendo roteiro: Ötzi, o homem do gelo assassinado há 5.300 anos
+03:57:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:57:47 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:58:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:58:11 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5044→401 tokens, US$0.0000, 24.3s
+03:58:11 [scriptwriter] INFO: Editando para retenção...
+03:58:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:58:13 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:58:26 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:58:26 [llm] INFO: gemini/gemini-3-flash-preview [critica] 502→325 tokens, US$0.0000, 12.8s
+03:58:26 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 7}
+03:58:26 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+03:58:29 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:58:29 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:58:38 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:58:38 [llm] INFO: gemini/gemini-3-flash-preview [provas] 4923→920 tokens, US$0.0000, 8.8s
+03:58:38 [scriptwriter] INFO: Checagem 1: 15 frases, 1 com problema, 0 para conferir
+03:58:38 [scriptwriter] INFO: Corrigindo:
+- "Raios-x revelaram uma ponta de flecha cravada nas suas costas, arrancada com violência antes dele morrer." → contradiz: A fonte afirma que a ponta da flecha permanece cravada no ombro até hoje; apenas o cabo (shaft) foi removido.
+03:58:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:58:39 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:58:47 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:58:47 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 4801→271 tokens, US$0.0000, 8.0s
+03:58:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:58:49 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:58:58 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:58:58 [llm] INFO: gemini/gemini-3-flash-preview [provas] 4921→926 tokens, US$0.0000, 9.0s
+03:58:58 [scriptwriter] INFO: Checagem 2: 15 frases, 1 com problema, 0 para conferir
+03:58:58 [scriptwriter] INFO: Corrigindo:
+- "Ötzi lutou sozinho contra um grupo, defendendo-se até ter a mão cortada profundamente." → contradiz: A fonte afirma que ele poderia estar acompanhado de um ou dois companheiros, não necessariamente sozinho.
+03:59:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:59:00 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:59:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:59:08 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 4783→276 tokens, US$0.0000, 7.5s
+03:59:08 [scriptwriter] INFO: Roteiro salvo: 185 palavras, 1076 caracteres, confiança baixa
+03:59:08 [ciclo] INFO: Fila EN vazia — gerando roteiro
+03:59:08 [researcher] INFO: Tema escolhido (en): Rongorongo, the lost script of Easter Island
+03:59:08 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+03:59:08 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 162→305 tokens, US$0.0000, 0.8s
+03:59:09 [researcher] INFO: Fontes: Rongorongo (en)
+03:59:09 [scriptwriter] INFO: Escrevendo roteiro: Rongorongo, the lost script of Easter Island
+03:59:09 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:59:09 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:59:16 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:59:16 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 2955→323 tokens, US$0.0000, 7.2s
+03:59:16 [scriptwriter] INFO: Editando para retenção...
+04:00:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+04:00:15 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+04:00:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+04:00:24 [llm] INFO: gemini/gemini-3-flash-preview [critica] 471→291 tokens, US$0.0000, 8.8s
+04:00:24 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 5, 'viradas': 7, 'climax': 6, 'final': 7}
+04:00:24 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+04:00:25 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+04:00:25 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+04:00:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+04:00:34 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2802→699 tokens, US$0.0000, 8.9s
+04:00:34 [scriptwriter] INFO: Checagem 1: 11 frases, 1 com problema, 0 para conferir
+04:00:34 [scriptwriter] INFO: Corrigindo:
+- "Today, only twenty-six pieces of this lost language remain in museums, and not a single one is left on the island itself." → contradiz: O roteiro afirma que existem 26 peças, enquanto a fonte afirma que existem duas dúzias (24).
+04:00:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+04:00:34 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+04:00:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+04:00:39 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 2681→238 tokens, US$0.0000, 4.9s
+04:00:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+04:00:40 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+04:00:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+04:00:51 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2801→716 tokens, US$0.0000, 11.1s
+04:00:51 [scriptwriter] ERROR: Falha ao escrever roteiro de 20261227T065909Z_en.json (tópico fica pendente)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 216, in processar_pendentes
+    escrever(ler_json(arq))
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
+    frases = p.get("frases", [])
+             ^^^^^
+AttributeError: 'list' object has no attribute 'get'
