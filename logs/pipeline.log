@@ -1,90 +1,3 @@
-08:22:57 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
-08:22:57 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-08:24:27 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-08:24:36 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:24:36 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5136→931 tokens, US$0.0000, 9.0s
-08:24:36 [scriptwriter] INFO: Checagem 1: 12 frases, 0 com problema, 1 para conferir
-08:24:36 [scriptwriter] INFO: Roteiro salvo: 171 palavras, 1038 caracteres, confiança media
-08:24:36 [ciclo] INFO: Fila EN vazia — gerando roteiro
-08:24:36 [scriptwriter] INFO: Escrevendo roteiro: The Green Children of Woolpit
-08:24:56 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:24:56 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2860→346 tokens, US$0.0000, 20.0s
-08:24:56 [scriptwriter] INFO: Editando para retenção...
-08:25:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:25:15 [llm] INFO: gemini/gemini-3.5-flash [critica] 468→272 tokens, US$0.0000, 19.4s
-08:25:15 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 7}
-08:25:15 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-08:25:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:25:41 [llm] INFO: gemini/gemini-3.5-flash [provas] 2692→862 tokens, US$0.0000, 26.2s
-08:25:41 [scriptwriter] INFO: Checagem 1: 13 frases, 1 com problema, 1 para conferir
-08:25:41 [scriptwriter] INFO: Corrigindo:
-- "Two medieval chroniclers recorded her story as undeniable history." → contradiz: O roteiro afirma que a história foi registrada como um fato histórico inquestionável ('undeniable history'), mas a fonte indica que os escritos de William de Newburgh eram cercados de dúvidas ('hemmed around with doubts').
-08:27:12 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-08:27:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:27:20 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 2576→224 tokens, US$0.0000, 8.4s
-08:28:50 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
-08:29:10 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:29:10 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2696→1058 tokens, US$0.0000, 20.2s
-08:29:10 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 1 para conferir
-08:29:10 [scriptwriter] INFO: Roteiro salvo: 178 palavras, 1045 caracteres, confiança media
-08:29:10 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-08:29:11 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-08:29:11 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-08:29:11 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-08:29:11 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-08:29:11 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-08:29:11 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
-08:29:11 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
-08:29:12 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1085 caracteres, restam só 771) — usando a voz do Gemini
-08:29:33 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 86.4s
-08:29:36 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-08:29:36 [tts] INFO: Legenda alinhada: 161 de 176 palavras batem com o Whisper
-08:29:36 [tts] WARNING: Cortando 6.0s de fala extra no início do áudio do Gemini
-08:29:37 [tts] INFO: Narração pronta (gemini): 80.0s, 176 palavras
-08:29:39 [visual_planner] INFO: 25 imagens reais disponíveis nos artigos-fonte
-08:29:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-08:29:49 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-08:30:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-08:30:11 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1684→1103 tokens, US$0.0000, 22.2s
-08:30:11 [visual_planner] INFO: 17 cenas (média 4.7s): 0 com imagem real, 17 com IA
-08:30:11 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
-08:30:11 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-22:35:09 [ciclo] INFO: — ciclo 30/11 22:35 —
-22:35:09 [ciclo] INFO: Aprovado automaticamente: O mistério dos faroleiros das Ilhas Flannan
-22:35:09 [ciclo] INFO: Vídeo PT de hoje: O mistério dos faroleiros das Ilhas Flannan
-22:35:09 [ciclo] INFO: Aprovado automaticamente: The Green Children Who Emerged from Beneath the Earth
-22:35:09 [ciclo] INFO: Vídeo EN de hoje: The Green Children Who Emerged from Beneath the Earth
-22:35:09 [produzir] INFO: ▶ Produzindo: The Green Children Who Emerged from Beneath the Earth
-22:35:10 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1045 caracteres, restam só 771) — usando a voz do Gemini
-22:35:28 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 73.9s
-22:35:31 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
-22:35:31 [tts] INFO: Legenda alinhada: 174 de 178 palavras batem com o Whisper
-22:35:31 [tts] WARNING: Cortando 6.1s de fala extra no início do áudio do Gemini
-22:35:31 [tts] INFO: Narração pronta (gemini): 67.1s, 178 palavras
-22:35:31 [visual_planner] INFO: 2 imagens reais disponíveis nos artigos-fonte
-22:35:45 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:35:45 [llm] INFO: gemini/gemini-3.5-flash [visual] 801→1060 tokens, US$0.0000, 13.8s
-22:35:45 [visual_planner] INFO: 17 cenas (média 4.0s): 0 com imagem real, 17 com IA
-22:35:49 [broll] INFO: Cena  1 (5.4s): ia        Imagine pulling two crying, bright green children out of a d
-22:35:53 [broll] INFO: Cena  2 (4.6s): ia        England, only to realize they spoke an unknown language.
-22:35:57 [broll] INFO: Cena  3 (5.1s): ia        It was harvest time in the village of Woolpit when villagers
-22:36:08 [broll] INFO: Cena  4 (5.8s): ia        beside a deep trap. For days, they refused all food and bega
-22:36:18 [broll] INFO: Cena  5 (3.0s): ia        someone offered them raw broad beans.
-22:36:28 [broll] INFO: Cena  6 (3.3s): ia        They tore into the pods and ate them eagerly.
-22:36:39 [broll] INFO: Cena  7 (3.5s): ia        A local knight named Sir Richard de Calne took them in.
-22:36:49 [broll] INFO: Cena  8 (3.9s): ia        As they ate regular meals, their green color gradually faded
-22:36:58 [broll] INFO: Cena  9 (3.8s): ia        The boy fell sickly and died soon after baptism.
-22:37:10 [broll] INFO: Cena 10 (4.1s): ia        His sister survived, learned English, and adapted to village
-22:37:21 [broll] INFO: Cena 11 (2.6s): ia        Then, she finally explained where they came from.
-22:37:29 [broll] INFO: Cena 12 (5.0s): ia        She claimed their home was a land where the sun never shone—
-22:37:36 [broll] INFO: Cena 13 (2.9s): ia        of twilight where everything was green.
-22:37:47 [broll] INFO: Cena 14 (4.9s): ia        Following underground bells into a dark cave, they emerged i
-22:37:58 [broll] INFO: Cena 15 (4.4s): ia        Two medieval chroniclers recorded her story, though they wer
-22:38:08 [broll] INFO: Cena 16 (3.1s): ia        Do you believe they really crossed over from a world beneath
-22:38:16 [broll] INFO: Cena 17 (2.4s): ia        or is there another explanation?
-22:38:16 [video_builder] INFO: Cena 1/17 (imagem, 5.4s)
-22:38:17 [video_builder] INFO: Encoder: x264
-22:38:21 [video_builder] INFO: Cena 2/17 (imagem, 4.6s)
 22:38:25 [video_builder] INFO: Cena 3/17 (imagem, 5.1s)
 22:38:30 [video_builder] INFO: Cena 4/17 (imagem, 5.8s)
 22:38:35 [video_builder] INFO: Cena 5/17 (imagem, 3.0s)
@@ -3998,3 +3911,90 @@ Traceback (most recent call last):
     raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
 18:26:47 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+22:59:19 [ciclo] INFO: — ciclo 27/12 22:59 —
+22:59:19 [ciclo] INFO: Fila PT vazia — gerando roteiro
+22:59:19 [researcher] INFO: Tema escolhido (pt): De onde veio a lenda da Atlântida de Platão
+22:59:20 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:59:20 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 164→211 tokens, US$0.0000, 0.9s
+22:59:20 [researcher] INFO: Fontes: Atlantis (en), Atlântida (pt)
+22:59:20 [scriptwriter] INFO: Escrevendo roteiro: De onde veio a lenda da Atlântida de Platão
+22:59:22 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+22:59:22 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+22:59:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+22:59:33 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5417→381 tokens, US$0.0000, 10.4s
+22:59:33 [scriptwriter] INFO: Editando para retenção...
+23:01:03 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+23:01:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:01:12 [llm] INFO: gemini/gemini-3-flash-preview [critica] 509→335 tokens, US$0.0000, 9.1s
+23:01:12 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 5, 'viradas': 6, 'climax': 4, 'final': 7}
+23:01:12 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+23:01:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+23:01:13 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+23:01:23 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:01:23 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5312→1093 tokens, US$0.0000, 10.3s
+23:01:23 [scriptwriter] INFO: Checagem 1: 11 frases, 3 com problema, 0 para conferir
+23:01:23 [scriptwriter] INFO: Corrigindo:
+- "Platão não inventou a Atlântida; ele estava tentando nos avisar de algo que aconteceu nove mil anos antes dele." → contradiz: A fonte afirma que especialistas concordam que a história é fictícia e que Platão a criou como uma alegoria política, enquanto o roteiro afirma que ele não a inventou.
+- "O céu escureceu, a terra tremeu e o mar se ergueu com uma fúria sem precedentes." → sem_base: A fonte menciona terremotos e inundações, mas não faz menção ao céu escurecer ou a uma fúria sem precedentes.
+- "Muitos dizem que Platão criou essa história como uma lição política, mas registros egípcios citam invasores reais vindos do mar exatamente naquela época." → sem_base: A fonte diz que alguns estudiosos sugerem que Platão pode ter se inspirado em registros egípcios sobre os 'Povos do Mar', mas não confirma que esses registros validam a história de Atlântida ou o período de 9 mil anos.
+23:01:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:01:52 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5356→263 tokens, US$0.0000, 29.1s
+23:02:29 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:02:29 [llm] INFO: gemini/gemini-3.5-flash [provas] 5292→844 tokens, US$0.0000, 36.8s
+23:02:29 [scriptwriter] INFO: Checagem 2: 11 frases, 1 com problema, 2 para conferir
+23:02:29 [scriptwriter] INFO: Corrigindo:
+- "Esqueça a fantasia: os registros falavam de um império real de reis gêmeos e muros de oricalco que dominavam a Líbia e a Europa." → contradiz: O roteiro afirma tratar-se de um império real, enquanto as fontes afirmam que a ilha e a história têm natureza ficcional.
+23:02:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:02:51 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5177→253 tokens, US$0.0000, 22.1s
+23:02:51 [scriptwriter] INFO: Roteiro salvo: 164 palavras, 969 caracteres, confiança baixa
+23:02:51 [ciclo] INFO: Fila EN vazia — gerando roteiro
+23:02:51 [scriptwriter] INFO: Escrevendo roteiro: Rongorongo, the lost script of Easter Island
+23:03:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:03:12 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2955→320 tokens, US$0.0000, 20.7s
+23:03:12 [scriptwriter] INFO: Editando para retenção...
+23:03:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+23:03:13 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+23:03:38 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:03:38 [llm] INFO: gemini/gemini-3-flash-preview [critica] 458→284 tokens, US$0.0000, 25.3s
+23:03:38 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 8, 'final': 8}
+23:03:38 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+23:04:16 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:04:16 [llm] INFO: gemini/gemini-3.5-flash [provas] 2795→1014 tokens, US$0.0000, 38.2s
+23:04:16 [scriptwriter] INFO: Checagem 1: 14 frases, 3 com problema, 0 para conferir
+23:04:16 [scriptwriter] INFO: Corrigindo:
+- "Every single person who could read this script was wiped off the Earth, leaving a mystery no human alive can solve." → sem_base: As fontes indicam que nenhum glifo pode ser lido atualmente e citam o último rei alfabetizado, mas não mencionam que a população alfabetizada foi exterminada ('wiped off the Earth').
+- "They were writing their holy history on the wood of the very ships that brought their doom." → sem_base: As fontes mencionam o reuso de madeira de barcos ocidentais, mas não afirmam que esses navios trouxeram a ruína ('brought their doom') do povo.
+- "Slave raids and epidemics killed every single literate person." → sem_base: As fontes fornecidas não citam incursões escravagistas ('slave raids') nem epidemias como causa da morte dos alfabetizados.
+23:04:38 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:04:38 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2797→210 tokens, US$0.0000, 21.7s
+23:04:38 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+23:04:38 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+23:04:46 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+23:04:46 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2777→902 tokens, US$0.0000, 7.8s
+23:04:46 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 0 para conferir
+23:04:46 [scriptwriter] INFO: Roteiro salvo: 164 palavras, 967 caracteres, confiança alta
+23:04:46 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+23:04:46 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+23:04:46 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
