@@ -1,74 +1,3 @@
-22:38:30 [video_builder] INFO: Cena 4/17 (imagem, 5.8s)
-22:38:35 [video_builder] INFO: Cena 5/17 (imagem, 3.0s)
-22:38:38 [video_builder] INFO: Cena 6/17 (imagem, 3.3s)
-22:38:41 [video_builder] INFO: Cena 7/17 (imagem, 3.5s)
-22:38:44 [video_builder] INFO: Cena 8/17 (imagem, 3.9s)
-22:38:47 [video_builder] INFO: Cena 9/17 (imagem, 3.8s)
-22:38:51 [video_builder] INFO: Cena 10/17 (imagem, 4.1s)
-22:38:54 [video_builder] INFO: Cena 11/17 (imagem, 2.6s)
-22:38:57 [video_builder] INFO: Cena 12/17 (imagem, 5.0s)
-22:39:01 [video_builder] INFO: Cena 13/17 (imagem, 2.9s)
-22:39:04 [video_builder] INFO: Cena 14/17 (imagem, 4.9s)
-22:39:08 [video_builder] INFO: Cena 15/17 (imagem, 4.4s)
-22:39:12 [video_builder] INFO: Cena 16/17 (imagem, 3.1s)
-22:39:15 [video_builder] INFO: Cena 17/17 (imagem, 2.4s)
-22:39:18 [video_builder] INFO: Música: trilha_02.mp3
-22:40:01 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261129T064557Z_en.mp4 (67.7s)
-22:40:01 [produzir] INFO: ✅ Pronto: The Green Children Who Emerged from Beneath the Earth
-22:40:01 [produzir] INFO: ▶ Produzindo: O mistério dos faroleiros das Ilhas Flannan
-22:40:02 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 1038 caracteres, restam só 771) — usando a voz do Gemini
-22:40:02 [tts] WARNING: Gemini TTS falhou — gemini-3.8-flash-tts: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
-22:40:29 [produzir] ERROR: Falhou na etapa narração
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1038 caracteres, restam só 771
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
-22:40:29 [produzir] ERROR: Falha ao produzir 20261130T112057Z_pt (segue para o próximo)
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 190, in narrar
-    audio, alinhamento = elevenlabs(texto, meta["lang"])
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 44, in elevenlabs
-    raise CotaEsgotada(f"ElevenLabs: faltam {len(texto)} caracteres, restam só {restantes}")
-pipeline.tts.CotaEsgotada: ElevenLabs: faltam 1038 caracteres, restam só 771
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 119, in produzir_fila
-    produzir(sid, ate="plano visual" if sem_imagens else None)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 78, in produzir
-    fn()
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/produzir.py", line 68, in <lambda>
-    etapas = [("narração", lambda: None if ja_narrado else narrar(script_id)),
-                                                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 199, in narrar
-    gemini_tts(texto, meta["lang"], bruto)
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/tts.py", line 95, in gemini_tts
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-KeyError: 'content'
 22:40:29 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
 22:40:40 [broll] INFO: Cena  8 (2.7s): ia        de feltro: ele tinha uma bomba.
 22:40:52 [broll] INFO: Cena  9 (5.9s): ia        Sua exigência foi direta: duzentos mil dólares em notas de v
@@ -3998,3 +3927,74 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 23:04:46 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
 23:04:46 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
 06:34:33 [ciclo] INFO: — ciclo 28/12 06:34 —
+17:42:27 [ciclo] INFO: — ciclo 28/12 17:42 —
+17:42:27 [ciclo] WARNING: 'A Verdadeira Origem da Atlântida de Platão' tem frase sem base na fonte — reescrevendo (1/2)
+17:42:27 [scriptwriter] INFO: Escrevendo roteiro: De onde veio a lenda da Atlântida de Platão
+17:43:58 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+17:44:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:44:11 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5417→342 tokens, US$0.0000, 13.1s
+17:44:11 [scriptwriter] INFO: Editando para retenção...
+17:45:41 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+17:45:53 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:45:53 [llm] INFO: gemini/gemini-3-flash-preview [critica] 471→330 tokens, US$0.0000, 12.4s
+17:45:53 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 6, 'climax': 7, 'final': 7}
+17:45:53 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+17:46:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:46:49 [llm] INFO: gemini/gemini-3.5-flash [provas] 5307→1070 tokens, US$0.0000, 55.8s
+17:46:49 [scriptwriter] INFO: Checagem 1: 12 frases, 3 com problema, 0 para conferir
+17:46:49 [scriptwriter] INFO: Corrigindo:
+- "Imagine paredes que brilham como fogo puro por causa de um metal que não existe mais." → sem_base: As fontes citam o metal precioso oricalco cobrindo paredes, mas não mencionam que elas brilhavam como fogo puro nem que o metal deixou de existir.
+- "Seus reis dominavam os oceanos nove mil anos antes daquela época, vivendo em uma sociedade que beirava a perfeição absoluta." → contradiz: A fonte indica que a sociedade perfeita na alegoria de Platão era a antiga Atenas, enquanto Atlântida representava o oposto (a antítese) da sociedade perfeita.
+- "Muitos dizem que foi só uma metáfora sobre o Estado ideal, mas os detalhes geográficos de Platão são precisos demais para um simples conto de fadas." → contradiz: O roteiro diz que os detalhes geográficos são precisos demais, porém a fonte afirma expressamente que as indicações de localização dadas por Platão são vagas.
+17:47:04 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:47:04 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5334→268 tokens, US$0.0000, 15.1s
+17:48:10 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:48:10 [llm] INFO: gemini/gemini-3.5-flash [provas] 5297→903 tokens, US$0.0000, 66.1s
+17:48:10 [scriptwriter] INFO: Checagem 2: 12 frases, 2 com problema, 0 para conferir
+17:48:10 [scriptwriter] INFO: Corrigindo:
+- "Em trezentos e sessenta antes de Cristo, Platão revelou um segredo que a humanidade nunca conseguiu esquecer: a existência da Atlântida." → contradiz: As fontes afirmam que a Atlântida é uma ilha fictícia criada por Platão como alegoria, e não uma descoberta ou revelação de um segredo real.
+- "Ele não descreveu apenas uma ilha, mas um império imenso protegido por anéis de terra e portões maciços cobertos de bronze." → sem_base: As fontes descrevem anéis de terra e muros cobertos por latão, estanho e oricalco, mas não mencionam portões maciços cobertos de bronze.
+17:48:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+17:48:11 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+17:48:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:48:20 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 5264→271 tokens, US$0.0000, 9.2s
+17:48:20 [scriptwriter] INFO: Roteiro salvo: 174 palavras, 1040 caracteres, confiança baixa
+17:48:20 [ciclo] WARNING: 'O Segredo de Platão: A Origem da Atlântida' tem frase sem base na fonte — reescrevendo (2/2)
+17:48:20 [scriptwriter] INFO: Escrevendo roteiro: De onde veio a lenda da Atlântida de Platão
+17:48:21 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+17:48:21 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+17:48:49 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:48:49 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 5417→373 tokens, US$0.0000, 28.0s
+17:48:49 [scriptwriter] INFO: Editando para retenção...
+17:48:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+17:48:50 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+17:49:11 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:49:11 [llm] INFO: gemini/gemini-3-flash-preview [critica] 508→359 tokens, US$0.0000, 21.9s
+17:49:11 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 6, 'final': 8}
+17:49:11 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+17:50:41 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+17:50:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+17:50:51 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5336→981 tokens, US$0.0000, 9.4s
+17:50:51 [ciclo] ERROR: Erro numa etapa do ciclo (as outras continuam)
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 309, in ciclo
+    etapa()
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 306, in <lambda>
+    lambda: definir_videos_do_dia(agora), avisos_telegram, produzir_aprovados, avisos_telegram,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 135, in definir_videos_do_dia
+    if situacao == "pendente" and not aprovar_automatico(arq, meta):
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 110, in aprovar_automatico
+    meta = refazer(meta)
+           ^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 94, in refazer
+    return escrever(ler_json(topico))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 186, in escrever
+    roteiro, pendentes, atencao = checar_fatos(editado, fontes_txt, topico["lang"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/agents/scriptwriter.py", line 149, in checar_fatos
+    frases = p.get("frases", [])
+             ^^^^^
+AttributeError: 'list' object has no attribute 'get'
