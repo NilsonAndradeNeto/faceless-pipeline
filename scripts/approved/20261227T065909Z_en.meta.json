@@ -36,5 +36,23 @@
       "titulo": "Rongorongo",
       "url": "https://en.wikipedia.org/wiki/Rongorongo"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-29",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-29 14:59:36"
+  },
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Anaokeke.jpg — Unknown authorUnknown author (Public domain)",
+    "Rongo rongo expedición Haedo.jpg — Jefes rapanui - Rapanui chiefs (Public domain)",
+    "Rongorongo-sample-en.png — Jacques B.M. Guy (Public domain)"
+  ],
+  "imagens_ia": 12,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261227T065909Z_en.mp4",
+  "duracao_seg": 69.9
 }

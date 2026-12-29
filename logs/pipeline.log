@@ -1,101 +1,3 @@
-22:40:40 [broll] INFO: Cena  8 (2.7s): ia        de feltro: ele tinha uma bomba.
-22:40:52 [broll] INFO: Cena  9 (5.9s): ia        Sua exigência foi direta: duzentos mil dólares em notas de v
-22:41:02 [broll] WARNING: @cf/black-forest-labs/flux-2-klein-4b falhou (500): {"errors":[{"message":"AiError: AiError: Internal server error (9ec43818-aacd-4185-b5fa-53a8652ab00b)","code":3043}],"success":false,"result":{},"mess
-22:41:07 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-22:41:07 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-22:41:07 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-22:41:07 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-22:41:07 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-22:41:07 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
-22:41:07 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
-22:41:07 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
-22:41:07 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-22:41:07 [ciclo] ERROR: Falha ao publicar en youtube
-Traceback (most recent call last):
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
-    r = publicar(plataforma, ler_json(meta_arq), video)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
-    return publicar_youtube(meta, Path(video))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
-    yt = youtube_cliente(meta["lang"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
-    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
-    data = json.load(json_file)
-           ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
-    return loads(fp.read(),
-           ^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
-    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
-json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
-22:42:20 [ciclo] INFO: ✅ Publicado EN instagram: https://www.instagram.com/reel/DgY0qNNyTrE/
-22:42:20 [ciclo] INFO: Conta tiktok (EN) ainda não conectada
-15:57:51 [ciclo] INFO: — ciclo 01/12 15:57 —
-15:57:51 [ciclo] WARNING: Sem vídeo PT hoje
-15:57:51 [ciclo] WARNING: Sem vídeo EN hoje
-15:57:51 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-15:57:52 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-15:57:53 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-15:57:53 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-15:57:53 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-15:57:53 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-15:57:53 [produzir] INFO: Adiantado até 'plano visual': Kaspar Hauser: The Boy Who Appeared From Nowhere
-15:57:53 [produzir] INFO: ▶ Produzindo: Por que a tumba do primeiro imperador chinês é intocada
-15:57:53 [produzir] INFO: Adiantado até 'plano visual': Por que a tumba do primeiro imperador chinês é intocada
-15:57:53 [produzir] INFO: ▶ Produzindo: O mistério dos faroleiros das Ilhas Flannan
-15:57:54 [tts] INFO: ElevenLabs: voz George, 1038 caracteres (restam 10000)
-15:58:00 [tts] INFO: Narração pronta (elevenlabs): 73.4s, 171 palavras
-15:58:01 [visual_planner] INFO: 10 imagens reais disponíveis nos artigos-fonte
-15:58:06 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
-15:58:06 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
-15:58:20 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-15:58:20 [llm] INFO: gemini/gemini-3-flash-preview [visual] 1117→1182 tokens, US$0.0000, 13.9s
-15:58:20 [visual_planner] INFO: 17 cenas (média 4.4s): 3 com imagem real, 14 com IA
-15:58:20 [produzir] INFO: Adiantado até 'plano visual': O mistério dos faroleiros das Ilhas Flannan
-15:58:20 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-12:33:15 [ciclo] INFO: — ciclo 02/12 12:33 —
-12:33:15 [ciclo] WARNING: Sem vídeo PT hoje
-12:33:15 [ciclo] WARNING: Sem vídeo EN hoje
-12:33:15 [produzir] INFO: ▶ Produzindo: O sequestrador de avião que evaporou no ar
-12:33:27 [broll] INFO: Cena 10 (4.5s): ia        Em Seattle, Cooper libertou os passageiros e pegou a mochila
-12:33:36 [broll] INFO: Cena 11 (3.1s): ia        Em seguida, mandou o avião decolar para o México.
-12:33:36 [broll] INFO: Cena 12 (3.8s): wikimedia Só que, voando baixo, ele abriu a escada traseira.
-12:33:47 [broll] INFO: Cena 13 (6.0s): ia        Vestindo apenas um terno fino, ele saltou na escuridão total
-12:33:57 [broll] INFO: Cena 14 (5.0s): ia        Quando o avião pousou, acharam sua gravata preta, o alfinete
-12:33:57 [broll] INFO: Cena 15 (4.0s): wikimedia Anos depois, poucas notas surgiram enterradas na beira de um
-12:34:06 [broll] INFO: Cena 16 (2.9s): ia        O homem e a fortuna nunca foram vistos.
-12:34:15 [broll] INFO: Cena 17 (4.4s): ia        Para você, ele sobreviveu ao salto ou a floresta escondeu o 
-12:34:15 [video_builder] INFO: Cena 1/17 (imagem, 7.5s)
-12:34:16 [video_builder] INFO: Encoder: x264
-12:34:26 [video_builder] INFO: Cena 2/17 (imagem, 5.2s)
-12:34:32 [video_builder] INFO: Cena 3/17 (imagem, 5.7s)
-12:34:40 [video_builder] INFO: Cena 4/17 (imagem, 3.0s)
-12:34:44 [video_builder] INFO: Cena 5/17 (imagem, 3.8s)
-12:34:50 [video_builder] INFO: Cena 6/17 (imagem, 5.1s)
-12:34:58 [video_builder] INFO: Cena 7/17 (imagem, 5.1s)
-12:35:05 [video_builder] INFO: Cena 8/17 (imagem, 2.7s)
-12:35:09 [video_builder] INFO: Cena 9/17 (imagem, 5.9s)
-12:35:17 [video_builder] INFO: Cena 10/17 (imagem, 4.5s)
-12:35:23 [video_builder] INFO: Cena 11/17 (imagem, 3.1s)
-12:35:29 [video_builder] INFO: Cena 12/17 (imagem, 3.8s)
-12:35:34 [video_builder] INFO: Cena 13/17 (imagem, 6.0s)
-12:35:43 [video_builder] INFO: Cena 14/17 (imagem, 5.0s)
-12:35:50 [video_builder] INFO: Cena 15/17 (imagem, 4.0s)
-12:35:55 [video_builder] INFO: Cena 16/17 (imagem, 2.9s)
-12:36:00 [video_builder] INFO: Cena 17/17 (imagem, 4.4s)
-12:36:07 [video_builder] INFO: Música: trilha_02.mp3
-12:37:26 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261127T024332Z_pt.mp4 (77.6s)
-12:37:26 [produzir] INFO: ✅ Pronto: O sequestrador de avião que evaporou no ar
-12:37:26 [produzir] INFO: ▶ Produzindo: Kaspar Hauser: The Boy Who Appeared From Nowhere
-12:37:26 [broll] INFO: Limite de download, aguardando 10s
-12:37:36 [broll] INFO: Limite de download, aguardando 10s
-12:37:46 [broll] INFO: Limite de download, aguardando 10s
-12:37:56 [broll] INFO: Limite de download, aguardando 10s
 12:38:06 [broll] WARNING: Cena 15: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/3/33/StephanieB.jp), tentando a próxima
 12:38:14 [broll] INFO: Cena 15 (4.9s): ia        Modern DNA disproved royal blood, leaving one terrifying que
 12:38:22 [broll] INFO: Cena 16 (3.0s): ia        Did a desperate liar accidentally stab himself too deep,
@@ -3998,3 +3900,101 @@ Traceback (most recent call last):
              ^^^^^
 AttributeError: 'list' object has no attribute 'get'
 00:33:14 [ciclo] INFO: — ciclo 29/12 00:33 —
+14:48:51 [ciclo] INFO: — ciclo 29/12 14:48 —
+14:48:51 [ciclo] WARNING: 'O Segredo de Platão: A Origem da Atlântida' tem frase sem base na fonte — reescrevendo (1/2)
+14:48:51 [scriptwriter] INFO: Escrevendo roteiro: De onde veio a lenda da Atlântida de Platão
+14:49:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:49:32 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5417→388 tokens, US$0.0000, 41.4s
+14:49:32 [scriptwriter] INFO: Editando para retenção...
+14:50:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:50:31 [llm] INFO: gemini/gemini-3.5-flash [critica] 508→324 tokens, US$0.0000, 58.9s
+14:50:31 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 5, 'final': 6}
+14:50:31 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+14:50:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+14:50:32 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+14:50:41 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:50:41 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5301→876 tokens, US$0.0000, 8.4s
+14:50:41 [scriptwriter] INFO: Checagem 1: 11 frases, 0 com problema, 1 para conferir
+14:50:41 [scriptwriter] INFO: Roteiro salvo: 169 palavras, 999 caracteres, confiança media
+14:50:41 [ciclo] INFO: Aprovado automaticamente: A verdadeira origem da lenda de Atlântida
+14:50:41 [ciclo] INFO: Vídeo PT de hoje: A verdadeira origem da lenda de Atlântida
+14:50:41 [ciclo] INFO: Aprovado automaticamente: The Lost Script No Human Alive Can Read
+14:50:41 [ciclo] INFO: Vídeo EN de hoje: The Lost Script No Human Alive Can Read
+14:50:41 [produzir] INFO: ▶ Produzindo: The Lost Script No Human Alive Can Read
+14:50:41 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 967 caracteres, restam só 712) — usando a voz do Gemini
+14:50:59 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 75.9s
+14:51:01 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+14:51:01 [tts] INFO: Legenda alinhada: 163 de 164 palavras batem com o Whisper
+14:51:01 [tts] WARNING: Cortando 6.4s de fala extra no início do áudio do Gemini
+14:51:02 [tts] INFO: Narração pronta (gemini): 69.3s, 164 palavras
+14:51:02 [visual_planner] INFO: 11 imagens reais disponíveis nos artigos-fonte
+14:51:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+14:51:50 [llm] INFO: gemini/gemini-3.5-flash [visual] 1145→952 tokens, US$0.0000, 48.3s
+14:51:50 [visual_planner] INFO: 15 cenas (média 4.7s): 7 com imagem real, 8 com IA
+14:51:52 [broll] INFO: Cena  1 (5.4s): wikimedia None of these glyphs can actually be read today, leaving a m
+14:51:55 [broll] INFO: Cena  2 (5.1s): ia        alive can solve. This is Rongorongo.
+14:51:59 [broll] INFO: Cena  3 (4.8s): ia        To read it, you must flip the tablets upside down after ever
+14:52:05 [broll] INFO: Cena  4 (4.8s): ia        On Easter Island, scribes used shark teeth to carve these sy
+14:52:09 [broll] INFO: Cena  5 (4.3s): ia        King Nga'ara originally sketched them in soot using fish bon
+14:52:11 [broll] INFO: Cena  6 (5.1s): ia        while students practiced on banana leaves that rotted away c
+14:52:15 [broll] INFO: Cena  7 (3.6s): ia        But then, the island ran out of trees.
+14:52:18 [broll] INFO: Cena  8 (5.5s): ia        Imagine the desperation: scribes began carving their sacred 
+14:52:22 [broll] INFO: Cena  9 (3.1s): ia        and even broken oars from European ships.
+14:52:24 [broll] INFO: Cena 10 (4.6s): wikimedia They were writing their sacred history on the wood of Wester
+14:52:24 [broll] INFO: Limite de download, aguardando 10s
+14:52:34 [broll] INFO: Limite de download, aguardando 10s
+14:52:44 [broll] INFO: Limite de download, aguardando 10s
+14:52:54 [broll] INFO: Limite de download, aguardando 10s
+14:53:04 [broll] WARNING: Cena 11: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Rongorongo_B-), tentando a próxima
+14:53:07 [broll] INFO: Cena 11 (5.0s): ia        Then, tragedy struck. Today, these two dozen tablets are all
+14:53:07 [broll] INFO: Limite de download, aguardando 10s
+14:53:17 [broll] INFO: Limite de download, aguardando 10s
+14:53:27 [broll] INFO: Limite de download, aguardando 10s
+14:53:37 [broll] INFO: Limite de download, aguardando 10s
+14:53:47 [broll] WARNING: Cena 12: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/4/41/Rangitoki_fra), tentando a próxima
+14:53:51 [broll] INFO: Cena 12 (5.1s): ia        that remain of a lost civilization’s voice, yet we are compl
+14:53:52 [broll] INFO: Cena 13 (6.0s): wikimedia them. If this was created in isolation, it’s one of the rare
+14:53:52 [broll] INFO: Limite de download, aguardando 60s
+14:54:52 [broll] INFO: Limite de download, aguardando 60s
+14:55:52 [broll] INFO: Limite de download, aguardando 60s
+14:56:52 [broll] INFO: Limite de download, aguardando 60s
+14:57:52 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead ), tentando a próxima
+14:57:55 [broll] INFO: Cena 14 (5.4s): ia        Was it an ancient tradition, or a desperate final message fr
+14:57:58 [broll] INFO: Cena 15 (2.2s): ia        What do you think they were trying to save?
+14:57:58 [video_builder] INFO: Cena 1/15 (imagem, 5.4s)
+14:57:59 [video_builder] INFO: Encoder: x264
+14:58:03 [video_builder] INFO: Cena 2/15 (imagem, 5.1s)
+14:58:07 [video_builder] INFO: Cena 3/15 (imagem, 4.8s)
+14:58:10 [video_builder] INFO: Cena 4/15 (imagem, 4.8s)
+14:58:14 [video_builder] INFO: Cena 5/15 (imagem, 4.3s)
+14:58:18 [video_builder] INFO: Cena 6/15 (imagem, 5.1s)
+14:58:22 [video_builder] INFO: Cena 7/15 (imagem, 3.6s)
+14:58:25 [video_builder] INFO: Cena 8/15 (imagem, 5.5s)
+14:58:30 [video_builder] INFO: Cena 9/15 (imagem, 3.1s)
+14:58:32 [video_builder] INFO: Cena 10/15 (imagem, 4.6s)
+14:58:36 [video_builder] INFO: Cena 11/15 (imagem, 5.0s)
+14:58:40 [video_builder] INFO: Cena 12/15 (imagem, 5.1s)
+14:58:45 [video_builder] INFO: Cena 13/15 (imagem, 6.0s)
+14:58:49 [video_builder] INFO: Cena 14/15 (imagem, 5.4s)
+14:58:54 [video_builder] INFO: Cena 15/15 (imagem, 2.2s)
+14:58:56 [video_builder] INFO: Música: trilha_03.mp3
+14:59:36 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261227T065909Z_en.mp4 (69.9s)
+14:59:36 [produzir] INFO: ✅ Pronto: The Lost Script No Human Alive Can Read
+14:59:36 [produzir] INFO: ▶ Produzindo: A verdadeira origem da lenda de Atlântida
+14:59:36 [tts] WARNING: ElevenLabs indisponível (ElevenLabs: faltam 999 caracteres, restam só 712) — usando a voz do Gemini
+14:59:58 [tts] INFO: Gemini TTS: gemini-3.8-flash-tts, voz Charon, 86.9s
+15:00:00 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+15:00:00 [tts] INFO: Legenda alinhada: 169 de 169 palavras batem com o Whisper
+15:00:00 [tts] INFO: Narração pronta (gemini): 86.7s, 169 palavras
+15:00:01 [visual_planner] INFO: 24 imagens reais disponíveis nos artigos-fonte
+15:00:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+15:00:02 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+15:00:03 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+15:00:03 [llm] INFO: gemini/gemini-3-flash-preview no limite, trocando para gemini-3.8-flash
+15:00:08 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+15:00:08 [llm] INFO: gemini/gemini-3.8-flash no limite, trocando para gemini-3.7-flash
+15:00:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+15:00:12 [llm] WARNING: gemini falhou (tentativa 1/1): Error code: 503
+15:00:12 [llm] WARNING: Desistindo de gemini/gemini-3.7-flash, tentando o próximo
+15:00:12 [produzir] WARNING: Cota do Gemini no limite — retoma quando liberar
+15:00:12 [ciclo] INFO: Gemini no limite — produção retoma no próximo ciclo

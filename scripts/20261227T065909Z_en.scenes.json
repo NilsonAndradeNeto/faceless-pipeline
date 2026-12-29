@@ -1,0 +1,314 @@
+[
+  {
+    "n": 1,
+    "texto": "None of these glyphs can actually be read today, leaving a mystery no human",
+    "inicio": 0.0,
+    "fim": 5.41,
+    "duracao": 5.41,
+    "visual": {
+      "real": {
+        "nome": "Rongorongo-sample-en.png",
+        "descricao": "Rongorongo pictographic signs and what they may represent. The captions in the right-most column are merely descriptive.",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Rongorongo-sample-en.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Jacques B.M. Guy"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Closeup of an ancient weathered wooden tablet carved with mysterious Rongorongo glyphs, resting on dark basalt stone, moody atmospheric shadows, soft golden candlelight illumination, mysterious historical artifact style., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Rongorongo-sample-en.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/795c9b8d5a80a383.jpg",
+      "credito": "Rongorongo-sample-en.png — Jacques B.M. Guy (Public domain)"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "alive can solve. This is Rongorongo.",
+    "inicio": 5.41,
+    "fim": 10.53,
+    "duracao": 5.12,
+    "visual": {
+      "real": {
+        "nome": "Rongorongo G-r Small Santiago (raw).jpg",
+        "descricao": "Recto of rongorongo Tablet G (Small Santiago), one of 26 rongorongo tablets that may be authentic.",
+        "licenca": "Fair use",
+        "url": "https://upload.wikimedia.org/wikipedia/en/4/46/Rongorongo_G-r_Small_Santiago_%28raw%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "unknown"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Macro view of intricate Rapa Nui glyphs carved into aged dark wood grain, soft dusting of volcanic ash around the edge, intense cinematic mystery lighting, vertical composition., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/71a20b500838e43c.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "To read it, you must flip the tablets upside down after every line.",
+    "inicio": 10.53,
+    "fim": 15.37,
+    "duracao": 4.84,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Hands of an ancient Polynesian scholar holding a rectangular wooden tablet, rotating it upside down over a woven palm mat, warm oil lamp light casting long dramatic shadows., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/667008396f84a8bc.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "On Easter Island, scribes used shark teeth to carve these symbols.",
+    "inicio": 15.37,
+    "fim": 20.17,
+    "duracao": 4.8,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Close up of a Rapanui craftsman's hands using a sharp triangular shark tooth tool, meticulously incising small pictographic symbols into a smooth piece of dark timber., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/021b4111ef3af7f3.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "King Nga'ara originally sketched them in soot using fish bones,",
+    "inicio": 20.17,
+    "fim": 24.49,
+    "duracao": 4.32,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Ancient Rapanui chief dipping a delicate fish bone needle into black soot ink, carefully outlining symbolic glyphs onto a flat piece of smooth wood inside a dim stone dwelling., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e0dae901e6dbee7b.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "while students practiced on banana leaves that rotted away centuries ago.",
+    "inicio": 24.49,
+    "fim": 29.57,
+    "duracao": 5.08,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Fresh green banana leaf lying on damp tropical soil, faint carved petroglyph symbols visible on its surface, decaying edges turning brown, soft rainy atmosphere in an ancient grove., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7de8c5f872ef6656.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "But then, the island ran out of trees.",
+    "inicio": 29.57,
+    "fim": 33.15,
+    "duracao": 3.58,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Wide landscape of barren grassy Rapa Nui hills under a stormy gloomy sky, a solitary weathered tree stump on a cliff overlooking the vast ocean, dusty winds blowing., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/cb8895ee50c04bfb.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "Imagine the desperation: scribes began carving their sacred language onto driftwood",
+    "inicio": 33.15,
+    "fim": 38.61,
+    "duracao": 5.46,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Gnarly saltwater worn piece of driftwood washed ashore on a black sand beach, detailed with newly carved Rongorongo symbols, ocean waves crashing softly in the background., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7d76f5d9d43b568a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "and even broken oars from European ships.",
+    "inicio": 38.61,
+    "fim": 41.73,
+    "duracao": 3.12,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Shattered wooden oar from an eighteenth century European vessel lying on coastal rocks, delicate ancient Rapanui glyphs freshly engraved along its splintered shaft, dramatic sunset ocean horizon., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/24616958f08c4b7d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "They were writing their sacred history on the wood of Western ships.",
+    "inicio": 41.73,
+    "fim": 46.29,
+    "duracao": 4.56,
+    "visual": {
+      "real": {
+        "nome": "Rongo rongo expedición Haedo.jpg",
+        "descricao": "This is the first known document in which rongo-rongo symbols are shown. This symbols were drafted by 3 Rapanui chiefs to sign the anexion of the Easter Island ",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rongo_rongo_expedici%C3%B3n_Haedo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Jefes rapanui - Rapanui chiefs"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Historic eighteenth century parchment document laid out on a wooden table, handwritten European cursive text accompanied by crude Rongorongo glyph signatures, illuminated by warm lantern light., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rongo_rongo_expedici%C3%B3n_Haedo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/df495ad7eb856727.jpg",
+      "credito": "Rongo rongo expedición Haedo.jpg — Jefes rapanui - Rapanui chiefs (Public domain)"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Then, tragedy struck. Today, these two dozen tablets are all",
+    "inicio": 46.29,
+    "fim": 51.29,
+    "duracao": 5.0,
+    "visual": {
+      "real": {
+        "nome": "Rongorongo B-v Aruku-Kurenga (end).jpg",
+        "descricao": "On the left side of the rongo-rongo tablet B Aruku-Kurenga.",
+        "licenca": "CC BY-SA 3.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Rongorongo_B-v_Aruku-Kurenga_%28end%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Photograph from the Trocadero Museum (for GFDL, cite source above as old copyrig"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Row of rare museum glass display cases holding ancient dark wooden Rapanui tablets, illuminated by soft dim spotlights in a quiet museum hall, mysterious historical mood., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/35144fee3ba8ec69.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "that remain of a lost civilization’s voice, yet we are completely deaf to",
+    "inicio": 51.29,
+    "fim": 56.37,
+    "duracao": 5.08,
+    "visual": {
+      "real": {
+        "nome": "Rangitoki fragment.png",
+        "descricao": "Rongorongo sequence, ink on bark cloth, dating to 1869",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rangitoki_fragment.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "AnonymousUnknown author"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Old faded bark cloth covered in delicate black ink Rongorongo sequence, lying flat under dim museum light, dusty atmosphere hinting at lost forgotten language of Rapa Nui., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b4e98b2c8f35d383.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "them. If this was created in isolation, it’s one of the rarest achievements in history.",
+    "inicio": 56.37,
+    "fim": 62.35,
+    "duracao": 5.98,
+    "visual": {
+      "real": {
+        "nome": "Anaokeke.jpg",
+        "descricao": "Petroglyphs on the wall of cave Ana o Keke, Easter Island, which resemble rongorongo.",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Anaokeke.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Unknown authorUnknown author"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Ancient stone cave interior wall covered in carved petroglyphs, sunlight streaming through cave entrance illuminating the weathered rock carvings, mysterious remote Easter Island cave setting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Anaokeke.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/439effa00a98c0a4.jpg",
+      "credito": "Anaokeke.jpg — Unknown authorUnknown author (Public domain)"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "Was it an ancient tradition, or a desperate final message from a doomed culture?",
+    "inicio": 62.35,
+    "fim": 67.75,
+    "duracao": 5.4,
+    "visual": {
+      "real": {
+        "nome": "Rongorongo rubbing of line 1 of Santiago staff.png",
+        "descricao": "Rongorongo rubbing of line 1 of Santiago staff (rongorongo text I)",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Rongorongo_rubbing_of_line_1_of_Santiago_staff.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Barthel"
+      },
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Paper rubbing of ancient Rongorongo text laid beside a carved wooden staff, flickering candlelight casting long dramatic shadows across the cryptic symbols, dark atmospheric shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8368ef6129328820.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "What do you think they were trying to save?",
+    "inicio": 67.75,
+    "fim": 69.94999999999999,
+    "duracao": 2.2,
+    "visual": {
+      "real": null,
+      "ia": "Easter Island (Rapa Nui), 18th-19th Century, period-accurate clothing and technology. Cinematic closeup of a single wooden Rongorongo tablet resting on a cliff edge at dusk, colossal Moai statue silhouettes faintly visible against a dark orange evening sky., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/f8c845b484e76bf3.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

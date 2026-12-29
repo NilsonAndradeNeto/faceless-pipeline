@@ -1,0 +1,57 @@
+{
+  "id": "20261228T015920Z_pt",
+  "lang": "pt",
+  "tema": "De onde veio a lenda da Atlântida de Platão",
+  "titulo": "A verdadeira origem da lenda de Atlântida",
+  "hook": "Em um único dia e uma única noite, terremotos violentos engoliram um império inteiro no oceano.",
+  "descricao": "Platão criou Atlântida apenas como uma metáfora filosófica ou usou fatos reais para a história? Deixe sua opinião nos comentários.",
+  "hashtags": [
+    "atlantida",
+    "platao",
+    "historia",
+    "misterios",
+    "filosofia",
+    "greciaantiga",
+    "curiosidadeshistoria"
+  ],
+  "palavras": 169,
+  "caracteres": 999,
+  "notas_editor_antes": {
+    "gancho": 5,
+    "ritmo": 6,
+    "viradas": 6,
+    "climax": 5,
+    "final": 6
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [
+      "Eles dominavam povos e queriam escravizar toda a Europa."
+    ],
+    "confianca": "media"
+  },
+  "versoes": {
+    "rascunho": "Platão inventou a maior lenda do mundo para vencer um debate. E o segredo por trás dessa ilha destruída ainda engana milhões. Em trezentos e sessenta antes de Cristo, o filósofo escreveu uma história. Ele citou um sábio chamado Sólon, que viajou ao antigo Egito. Lá, sacerdotes teriam revelado um segredo guardado em pilares. Havia uma ilha gigantesca além dos Pilares de Hércules. Um império rico, protegido por paredes brancas, vermelhas e pretas. Eles dominavam povos e queriam escravizar toda a Europa. Mas a arrogância daquela nação cobrou seu preço. A antiga Atenas lutou sozinha e venceu os invasores. Só que a verdadeira tragédia veio logo depois. Em um único dia e noite, terremotos violentos engoliram a ilha inteira. Restou apenas um banco de lama impenetrável no oceano. Platão criou o mito só para alertar sobre o orgulho humano. Para ele, era apenas uma lição de filosofia política. Mas o mundo preferiu acreditar que a cidade perdida era real. Você acha que Atlântida existiu ou foi só uma invenção de Platão?",
+    "editado": "Em um único dia e uma única noite, terremotos violentos engoliram um império inteiro no oceano. O segredo por trás dessa ilha destruída ainda engana milhões. O filósofo Platão citou o sábio Sólon, que viajou ao antigo Egito. Lá, sacerdotes revelaram um segredo guardado em pilares: além dos Pilares de Hércules, existia uma ilha gigantesca e muito rica, protegida por paredes brancas, vermelhas e pretas. Eles dominavam povos e queriam escravizar toda a Europa. A arrogância cobrou seu preço quando a antiga Atenas lutou sozinha e venceu os invasores. Só que a verdadeira tragédia veio logo depois: a terra tremeu e a ilha afundou, restando apenas um banco de lama impenetrável no oceano. O mundo preferiu acreditar que essa cidade perdida era real. Mas a maior virada é que Platão inventou a maior lenda do mundo só para vencer um debate e alertar sobre o orgulho humano. Para o filósofo, era apenas uma lição de filosofia política. Você acha que Atlântida existiu ou foi só uma invenção de Platão?"
+  },
+  "fontes": [
+    {
+      "titulo": "Atlantis",
+      "url": "https://en.wikipedia.org/wiki/Atlantis"
+    },
+    {
+      "titulo": "Atlântida",
+      "url": "https://pt.wikipedia.org/wiki/Atl%C3%A2ntida"
+    }
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-29",
+  "producao": {
+    "etapa": "aguardando cota do Gemini (qualidade em primeiro — retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.1,
+    "atualizado": "2026-12-29 15:00:12"
+  },
+  "voz": "gemini"
+}
