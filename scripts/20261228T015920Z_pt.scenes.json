@@ -1,0 +1,314 @@
+[
+  {
+    "n": 1,
+    "texto": "Em um",
+    "inicio": 0.0,
+    "fim": 6.04,
+    "duracao": 6.04,
+    "visual": {
+      "real": {
+        "nome": "Atlantic Ocean surface.jpg",
+        "descricao": "",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Atlantic_Ocean_surface.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "?"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Cinematic wide shot of the dark, churning Atlantic Ocean under a stormy sky, ancient Greek trireme silhouette battling massive waves in the distance, 9:16 aspect ratio, dramatic moody lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7714b898fb39c32f.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "único dia e uma única noite,",
+    "inicio": 6.04,
+    "fim": 9.26,
+    "duracao": 3.22,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A massive ancient hourglass on a weathered stone pedestal, sand running out quickly, background showing a transition from a bright Mediterranean sun to a blood-red moon, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0da97e89d19fea66.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "terremotos violentos engoliram um império inteiro no oceano.",
+    "inicio": 9.26,
+    "fim": 14.14,
+    "duracao": 4.88,
+    "visual": {
+      "real": {
+        "nome": "N.Roerich \"Gibel Atlantidy\".jpg",
+        "descricao": "Н.К.Рерих \"Гибель Атлантиды\". Международный Центр-Музей имени Н.К.Рериха, Москва.",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/N.Roerich_%22Gibel_Atlantidy%22.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Nicholas Roerich"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Massive tectonic cracks splitting a grand city of white marble, huge waves crashing over ornate columns and statues, chaotic debris floating in the water, cinematic disaster style, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c5555ad1f37956fe.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "O segredo por trás dessa ilha destruída ainda engana milhões.",
+    "inicio": 14.14,
+    "fim": 19.16,
+    "duracao": 5.02,
+    "visual": {
+      "real": {
+        "nome": "Atlantis Kircher Mundus subterraneus 1678.jpg",
+        "descricao": "fiktive Karte mit Atlantis",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Atlantis_Kircher_Mundus_subterraneus_1678.jpg/1280px-Atlantis_Kircher_Mundus_subterraneus_1678.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Athanasius Kircher"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A dusty wooden table with an old, yellowed map of the Atlantic, a magnifying glass resting on a mysterious island marked in red, candlelit atmosphere, mysterious vibes, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Atlantis_Kircher_Mundus_subterraneus_1678.jpg/1280px-Atlantis_Kircher_Mundus_subterraneus_1678.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/989a696af835fc4c.jpg",
+      "credito": "Atlantis Kircher Mundus subterraneus 1678.jpg — Athanasius Kircher (Public domain)"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "O filósofo Platão citou o sábio Sólon,",
+    "inicio": 19.16,
+    "fim": 22.48,
+    "duracao": 3.32,
+    "visual": {
+      "real": {
+        "nome": "Plato Timaeus.jpg",
+        "descricao": "",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Plato_Timaeus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "?"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. An elderly Greek man in a white chiton, sitting in a sunlit courtyard, writing on a papyrus scroll with a reed pen, marble busts of thinkers in the background, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Plato_Timaeus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/000fe85122f67125.jpg",
+      "credito": "Plato Timaeus.jpg — ? (Public domain)"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "que viajou ao antigo Egito.",
+    "inicio": 22.48,
+    "fim": 25.18,
+    "duracao": 2.7,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A Greek traveler in a simple tunic standing before the massive stone entrance of an Egyptian temple in Sais, towering hieroglyph-covered pillars, golden desert light, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c5ef2162b8a97e5a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "Lá, sacerdotes revelaram um segredo guardado em pilares:",
+    "inicio": 25.18,
+    "fim": 29.82,
+    "duracao": 4.64,
+    "visual": {
+      "real": {
+        "nome": "POxy1084 Hellanicus Atlantis.png",
+        "descricao": "P.Oxy. VIII 1084 containing a fragment of Atlantis by Hellanicus of Lesbos;",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/POxy1084_Hellanicus_Atlantis.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Unknown authorUnknown author"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. An Egyptian priest in linen robes pointing to ancient hieroglyphs carved into a massive granite pillar, flickering torchlight illuminating the mysterious symbols in a dark temple chamber, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "além dos Pilares de Hércules, existia uma ilha gigantesca e muito rica,",
+    "inicio": 29.82,
+    "fim": 35.24,
+    "duracao": 5.42,
+    "visual": {
+      "real": {
+        "nome": "Atlantis map 1882 crop.jpg",
+        "descricao": "Map of the Atlantean Empire, from Ignatius Donelly's Atlantis: the Antediluvian World, 1882.",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Atlantis_map_1882_crop.jpg/1280px-Atlantis_map_1882_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Ignatius Donnelly; cropped by Beyond My Ken (talk) 22:14, 28 September 2010 (UTC"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A view through two massive rock formations looking out towards a lush, green, mountainous island in the distance, golden sunset reflecting on the calm sea, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "protegida por paredes brancas, vermelhas e pretas.",
+    "inicio": 35.24,
+    "fim": 40.14,
+    "duracao": 4.9,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Close-up of a massive concentric city wall built with alternating layers of polished white marble, red volcanic stone, and black basalt, imposing bronze gates, architectural detail, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "Eles dominavam povos e queriam escravizar toda a Europa.",
+    "inicio": 40.14,
+    "fim": 44.82,
+    "duracao": 4.68,
+    "visual": {
+      "real": {
+        "nome": "Map of Atlantis.jpg",
+        "descricao": "Map of Atlantis according to William Scott-Elliott.",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Map_of_Atlantis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "William Scott-Elliott (d 1930)"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A fleet of advanced ancient warships with dark sails approaching a Mediterranean coastline, soldiers with ornate bronze armor and tridents standing on the decks, aggressive stance, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "A arrogância cobrou seu preço quando a antiga Atenas lutou sozinha e venceu",
+    "inicio": 44.82,
+    "fim": 50.32,
+    "duracao": 5.5,
+    "visual": {
+      "real": {
+        "nome": "Parthenon from west.jpg",
+        "descricao": "Parthenon from west",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parthenon_from_west.jpg/1280px-Parthenon_from_west.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "User:Mountain"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Ancient Athenian hoplites in a phalanx formation on a hill, bronze shields gleaming, overlooking a battlefield where invaders are retreating towards the sea, heroic atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "os invasores. Só que a verdadeira tragédia veio logo depois:",
+    "inicio": 50.32,
+    "fim": 55.74,
+    "duracao": 5.42,
+    "visual": {
+      "real": {
+        "nome": "Terror Antiquus by L.Bakst (1908).jpg",
+        "descricao": "Ancient horror",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Terror_Antiquus_by_L.Bakst_%281908%29.jpg/1280px-Terror_Antiquus_by_L.Bakst_%281908%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Léon Bakst"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A sudden dark shadow falling over a prosperous city, birds flying away in panic, a low-angle shot of a massive wall of water rising on the horizon, impending doom, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "a terra tremeu e a ilha afundou, restando apenas um banco de lama impenetrável",
+    "inicio": 55.74,
+    "fim": 61.44,
+    "duracao": 5.7,
+    "visual": {
+      "real": {
+        "nome": "Crop of ISS067-E-153820 Santorini caldera.jpg",
+        "descricao": "Cropped photo of the Santorini caldera, taken June 25, 2022 during Expedition 67 of the International Space Station.",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Crop_of_ISS067-E-153820_Santorini_caldera.jpg/1280px-Crop_of_ISS067-E-153820_Santorini_caldera.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "NASA"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A dark, murky sea surface covered in thick grey volcanic ash and floating pumice, bubbles rising from the depths, the silhouette of a submerged temple visible underwater, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "no oceano. O mundo preferiu acreditar que essa cidade perdida era real.",
+    "inicio": 61.44,
+    "fim": 67.38,
+    "duracao": 5.94,
+    "visual": {
+      "real": {
+        "nome": "Nemo Aronax Atlantis (91182398).jpg",
+        "descricao": "Nemo Aronax Atlantis",
+        "licenca": "Public domain",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nemo_Aronax_Atlantis_%2891182398%29.jpg/1280px-Nemo_Aronax_Atlantis_%2891182398%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Alphonse de Neuville"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A collection of 19th-century books about Atlantis piled on a desk, a brass compass resting on top, a window in the background showing a rainy London street, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "Mas a maior virada é que Platão inventou a maior lenda do mundo só para vencer",
+    "inicio": 67.38,
+    "fim": 72.72,
+    "duracao": 5.34,
+    "visual": {
+      "real": {
+        "nome": "Plato-illustration.png",
+        "descricao": "Ilustração de Platão",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Plato-illustration.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Smith, William, 1813-1893"
+      },
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Plato standing in the Academy of Athens, gesturing towards students, a stone slab behind him with a sketch of a concentric city, teaching a lesson, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "um debate e alertar sobre o orgulho humano.",
+    "inicio": 72.72,
+    "fim": 76.66,
+    "duracao": 3.94,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A cracked marble statue of a king's head lying in the sand, half-buried, with the ruins of a once-great city in the blurred background, symbolic of fallen pride, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "Para o filósofo, era apenas uma lição de filosofia política.",
+    "inicio": 76.66,
+    "fim": 81.76,
+    "duracao": 5.1,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A close-up of an ancient Greek papyrus scroll with philosophical text, resting on a marble table next to a small oil lamp, the atmosphere of a quiet study in the Academy, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 18,
+    "texto": "Você acha que Atlântida existiu ou foi só uma invenção de Platão?",
+    "inicio": 81.76,
+    "fim": 87.33999999999999,
+    "duracao": 5.58,
+    "visual": {
+      "real": null,
+      "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A dramatic split-screen composition: one side showing a mythical underwater city, the other side showing a desolate, empty seabed with a single shattered Greek amphora, mysterious atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  }
+]

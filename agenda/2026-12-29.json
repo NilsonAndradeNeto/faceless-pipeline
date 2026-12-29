@@ -4,12 +4,28 @@
     "script": "20261228T015920Z_pt",
     "titulo": "A verdadeira origem da lenda de Atlântida",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "instagram": {
+        "estado": "vídeo ainda não ficou pronto"
+      },
+      "tiktok": {
+        "estado": "vídeo ainda não ficou pronto"
+      }
+    }
   },
   "en": {
     "script": "20261227T065909Z_en",
     "titulo": "The Lost Script No Human Alive Can Read",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      }
+    }
   }
 }

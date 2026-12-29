@@ -47,11 +47,11 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-29",
   "producao": {
-    "etapa": "aguardando cota do Gemini (qualidade em primeiro — retoma sozinho)",
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.1,
-    "atualizado": "2026-12-29 15:00:12"
+    "progresso": 0.32,
+    "atualizado": "2026-12-29 20:25:03"
   },
   "voz": "gemini"
 }
