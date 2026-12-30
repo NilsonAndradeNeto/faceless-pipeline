@@ -146,6 +146,13 @@
         "autor": "Unknown authorUnknown author"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. An Egyptian priest in linen robes pointing to ancient hieroglyphs carved into a massive granite pillar, flickering torchlight illuminating the mysterious symbols in a dark temple chamber, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/POxy1084_Hellanicus_Atlantis.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/a9e64ed6e87a9312.jpg",
+      "credito": "POxy1084 Hellanicus Atlantis.png — Unknown authorUnknown author (Public domain)"
     }
   },
   {
@@ -163,6 +170,13 @@
         "autor": "Ignatius Donnelly; cropped by Beyond My Ken (talk) 22:14, 28 September 2010 (UTC"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A view through two massive rock formations looking out towards a lush, green, mountainous island in the distance, golden sunset reflecting on the calm sea, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Atlantis_map_1882_crop.jpg/1280px-Atlantis_map_1882_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1fb6add0b01abd03.jpg",
+      "credito": "Atlantis map 1882 crop.jpg — Ignatius Donnelly; cropped by Beyond My Ken (talk) 22:14, 28 September 2010 (UTC (Public domain)"
     }
   },
   {
@@ -174,6 +188,13 @@
     "visual": {
       "real": null,
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Close-up of a massive concentric city wall built with alternating layers of polished white marble, red volcanic stone, and black basalt, imposing bronze gates, architectural detail, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ab63ad20395d04f4.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -191,6 +212,13 @@
         "autor": "William Scott-Elliott (d 1930)"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A fleet of advanced ancient warships with dark sails approaching a Mediterranean coastline, soldiers with ornate bronze armor and tridents standing on the decks, aggressive stance, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Map_of_Atlantis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/dd0f87c90909cd72.jpg",
+      "credito": "Map of Atlantis.jpg — William Scott-Elliott (d 1930) (Public domain)"
     }
   },
   {
@@ -208,6 +236,13 @@
         "autor": "User:Mountain"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Ancient Athenian hoplites in a phalanx formation on a hill, bronze shields gleaming, overlooking a battlefield where invaders are retreating towards the sea, heroic atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parthenon_from_west.jpg/1280px-Parthenon_from_west.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/9c6dca81956ddcda.jpg",
+      "credito": "Parthenon from west.jpg — User:Mountain (Public domain)"
     }
   },
   {
@@ -225,6 +260,13 @@
         "autor": "Léon Bakst"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A sudden dark shadow falling over a prosperous city, birds flying away in panic, a low-angle shot of a massive wall of water rising on the horizon, impending doom, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Terror_Antiquus_by_L.Bakst_%281908%29.jpg/1280px-Terror_Antiquus_by_L.Bakst_%281908%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/769c3a9e2c2e9966.jpg",
+      "credito": "Terror Antiquus by L.Bakst (1908).jpg — Léon Bakst (Public domain)"
     }
   },
   {
@@ -242,6 +284,13 @@
         "autor": "NASA"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A dark, murky sea surface covered in thick grey volcanic ash and floating pumice, bubbles rising from the depths, the silhouette of a submerged temple visible underwater, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Crop_of_ISS067-E-153820_Santorini_caldera.jpg/1280px-Crop_of_ISS067-E-153820_Santorini_caldera.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/cf9a241c4b952181.jpg",
+      "credito": "Crop of ISS067-E-153820 Santorini caldera.jpg — NASA (Public domain)"
     }
   },
   {
@@ -259,6 +308,13 @@
         "autor": "Alphonse de Neuville"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A collection of 19th-century books about Atlantis piled on a desk, a brass compass resting on top, a window in the background showing a rainy London street, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nemo_Aronax_Atlantis_%2891182398%29.jpg/1280px-Nemo_Aronax_Atlantis_%2891182398%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/461e61c3e655304b.jpg",
+      "credito": "Nemo Aronax Atlantis (91182398).jpg — Alphonse de Neuville (Public domain)"
     }
   },
   {
@@ -276,6 +332,13 @@
         "autor": "Smith, William, 1813-1893"
       },
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. Plato standing in the Academy of Athens, gesturing towards students, a stone slab behind him with a sketch of a concentric city, teaching a lesson, cinematic lighting, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Plato-illustration.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/655aae297cfcc75c.jpg",
+      "credito": "Plato-illustration.png — Smith, William, 1813-1893 (Public domain)"
     }
   },
   {
@@ -287,6 +350,13 @@
     "visual": {
       "real": null,
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A cracked marble statue of a king's head lying in the sand, half-buried, with the ruins of a once-great city in the blurred background, symbolic of fallen pride, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7d1124c3756ab231.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -298,6 +368,13 @@
     "visual": {
       "real": null,
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A close-up of an ancient Greek papyrus scroll with philosophical text, resting on a marble table next to a small oil lamp, the atmosphere of a quiet study in the Academy, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/dcbc9db6d24461eb.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -309,6 +386,13 @@
     "visual": {
       "real": null,
       "ia": "Ancient Greece and Egypt, 4th Century BC, period-accurate clothing and technology. A dramatic split-screen composition: one side showing a mythical underwater city, the other side showing a desolate, empty seabed with a single shattered Greek amphora, mysterious atmosphere, 9:16 aspect ratio., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/7a6705d94280ac6f.jpg",
+      "credito": "imagem gerada por IA"
     }
   }
 ]

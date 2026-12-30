@@ -1,41 +1,3 @@
-             ^^^^^
-AttributeError: 'list' object has no attribute 'get'
-06:36:29 [ciclo] INFO: Fila EN vazia — gerando roteiro
-06:36:29 [researcher] INFO: Tema escolhido (en): The Amber Room that vanished in World War II
-06:36:30 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-06:36:30 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 160→170 tokens, US$0.0000, 0.6s
-06:36:30 [researcher] INFO: Fontes: Amber Room (en)
-06:36:30 [scriptwriter] INFO: Escrevendo roteiro: The Amber Room that vanished in World War II
-06:36:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:36:43 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2851→361 tokens, US$0.0000, 13.1s
-06:36:43 [scriptwriter] INFO: Editando para retenção...
-06:37:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:37:07 [llm] INFO: gemini/gemini-3.5-flash [critica] 474→305 tokens, US$0.0000, 23.5s
-06:37:07 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6.5, 'ritmo': 7.0, 'viradas': 7.5, 'climax': 7.0, 'final': 6.5}
-06:37:07 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-06:37:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:37:32 [llm] INFO: gemini/gemini-3.5-flash [provas] 2703→1234 tokens, US$0.0000, 24.8s
-06:37:32 [scriptwriter] INFO: Checagem 1: 17 frases, 3 com problema, 0 para conferir
-06:37:32 [scriptwriter] INFO: Corrigindo:
-- "Six tons of solid amber and gold vanished in thirty-six hours—and the state forced their own investigator to lie about it." → contradiz: A sala não desapareceu em 36 horas; nesse prazo ela foi apenas desmontada pelos soldados alemães e depois levada para Königsberg, onde ficou exposta.
-- "In nineteen forty-five, Allied bombs and Soviet artillery turned the castle to rubble." → contradiz: Os bombardeios aliados à cidade de Königsberg ocorreram em agosto de 1944, e não em 1945.
-- "Then, leaked Soviet documents revealed the truth." → sem_base: As fontes citam documentos arquivísticos oficiais russos consultados em investigações, mas não mencionam que eles foram 'vazados' (leaked).
-06:37:43 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:37:43 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2695→243 tokens, US$0.0000, 11.7s
-06:38:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-06:38:02 [llm] INFO: gemini/gemini-3.5-flash [provas] 2703→1133 tokens, US$0.0000, 18.8s
-06:38:02 [scriptwriter] INFO: Checagem 2: 17 frases, 0 com problema, 0 para conferir
-06:38:02 [scriptwriter] INFO: Roteiro salvo: 182 palavras, 1135 caracteres, confiança alta
-15:52:28 [ciclo] INFO: — ciclo 04/12 15:52 —
-15:52:28 [ciclo] WARNING: Sem vídeo PT hoje
-15:52:28 [ciclo] INFO: Aprovado automaticamente: The $500M Eighth Wonder That Vanished
-15:52:28 [ciclo] INFO: Vídeo EN de hoje: The $500M Eighth Wonder That Vanished
-15:52:28 [produzir] INFO: ▶ Produzindo: The $500M Eighth Wonder That Vanished
-15:52:29 [tts] INFO: ElevenLabs: voz George, 1135 caracteres (restam 8962)
-15:52:36 [tts] INFO: Narração pronta (elevenlabs): 74.6s, 182 palavras
-15:52:36 [visual_planner] INFO: 12 imagens reais disponíveis nos artigos-fonte
-15:53:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-15:53:32 [llm] INFO: gemini/gemini-3.5-flash [visual] 1264→1293 tokens, US$0.0000, 55.7s
 15:53:32 [visual_planner] INFO: 18 cenas (média 4.2s): 3 com imagem real, 15 com IA
 15:53:35 [broll] INFO: Cena  1 (5.2s): ia        Six tons of solid amber and gold were stripped in thirty-six
 15:53:40 [broll] INFO: Cena  2 (4.5s): ia        their own investigator to lie about it. Back in seventeen si
@@ -3998,3 +3960,41 @@ AttributeError: 'list' object has no attribute 'get'
 14:32:33 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
 14:32:33 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
 14:32:33 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+20:27:04 [ciclo] INFO: — ciclo 30/12 20:27 —
+20:27:04 [produzir] INFO: ▶ Produzindo: A verdadeira origem da lenda de Atlântida
+20:27:07 [broll] INFO: Cena  7 (4.6s): wikimedia Lá, sacerdotes revelaram um segredo guardado em pilares:
+20:27:09 [broll] INFO: Cena  8 (5.4s): wikimedia além dos Pilares de Hércules, existia uma ilha gigantesca e 
+20:27:12 [broll] INFO: Cena  9 (4.9s): ia        protegida por paredes brancas, vermelhas e pretas.
+20:27:14 [broll] INFO: Cena 10 (4.7s): wikimedia Eles dominavam povos e queriam escravizar toda a Europa.
+20:27:16 [broll] INFO: Cena 11 (5.5s): wikimedia A arrogância cobrou seu preço quando a antiga Atenas lutou s
+20:27:18 [broll] INFO: Cena 12 (5.4s): wikimedia os invasores. Só que a verdadeira tragédia veio logo depois:
+20:27:19 [broll] INFO: Cena 13 (5.7s): wikimedia a terra tremeu e a ilha afundou, restando apenas um banco de
+20:27:21 [broll] INFO: Cena 14 (5.9s): wikimedia no oceano. O mundo preferiu acreditar que essa cidade perdid
+20:27:21 [broll] INFO: Limite de download, aguardando 10s
+20:27:32 [broll] INFO: Limite de download, aguardando 10s
+20:27:43 [broll] INFO: Cena 15 (5.3s): wikimedia Mas a maior virada é que Platão inventou a maior lenda do mu
+20:27:49 [broll] INFO: Cena 16 (3.9s): ia        um debate e alertar sobre o orgulho humano.
+20:27:55 [broll] INFO: Cena 17 (5.1s): ia        Para o filósofo, era apenas uma lição de filosofia política.
+20:27:59 [broll] INFO: Cena 18 (5.6s): ia        Você acha que Atlântida existiu ou foi só uma invenção de Pl
+20:27:59 [video_builder] INFO: Cena 1/18 (imagem, 6.0s)
+20:28:00 [video_builder] INFO: Encoder: x264
+20:28:05 [video_builder] INFO: Cena 2/18 (imagem, 3.2s)
+20:28:08 [video_builder] INFO: Cena 3/18 (imagem, 4.9s)
+20:28:13 [video_builder] INFO: Cena 4/18 (imagem, 5.0s)
+20:28:18 [video_builder] INFO: Cena 5/18 (imagem, 3.3s)
+20:28:21 [video_builder] INFO: Cena 6/18 (imagem, 2.7s)
+20:28:24 [video_builder] INFO: Cena 7/18 (imagem, 4.6s)
+20:28:28 [video_builder] INFO: Cena 8/18 (imagem, 5.4s)
+20:28:32 [video_builder] INFO: Cena 9/18 (imagem, 4.9s)
+20:28:37 [video_builder] INFO: Cena 10/18 (imagem, 4.7s)
+20:28:41 [video_builder] INFO: Cena 11/18 (imagem, 5.5s)
+20:28:46 [video_builder] INFO: Cena 12/18 (imagem, 5.4s)
+20:28:50 [video_builder] INFO: Cena 13/18 (imagem, 5.7s)
+20:28:55 [video_builder] INFO: Cena 14/18 (imagem, 5.9s)
+20:29:01 [video_builder] INFO: Cena 15/18 (imagem, 5.3s)
+20:29:05 [video_builder] INFO: Cena 16/18 (imagem, 3.9s)
+20:29:08 [video_builder] INFO: Cena 17/18 (imagem, 5.1s)
+20:29:12 [video_builder] INFO: Cena 18/18 (imagem, 5.6s)
+20:29:18 [video_builder] INFO: Música: trilha_02.mp3
+20:30:13 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261228T015920Z_pt.mp4 (87.3s)
+20:30:13 [produzir] INFO: ✅ Pronto: A verdadeira origem da lenda de Atlântida

@@ -47,11 +47,26 @@
   "aprovacao": "automatica",
   "data_post": "2026-12-29",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.32,
-    "atualizado": "2026-12-30 14:32:33"
+    "progresso": 1.0,
+    "atualizado": "2026-12-30 20:30:13"
   },
-  "voz": "gemini"
+  "voz": "gemini",
+  "creditos_imagens": [
+    "Atlantis Kircher Mundus subterraneus 1678.jpg — Athanasius Kircher (Public domain)",
+    "Atlantis map 1882 crop.jpg — Ignatius Donnelly; cropped by Beyond My Ken (talk) 22:14, 28 September 2010 (UTC (Public domain)",
+    "Crop of ISS067-E-153820 Santorini caldera.jpg — NASA (Public domain)",
+    "Map of Atlantis.jpg — William Scott-Elliott (d 1930) (Public domain)",
+    "Nemo Aronax Atlantis (91182398).jpg — Alphonse de Neuville (Public domain)",
+    "POxy1084 Hellanicus Atlantis.png — Unknown authorUnknown author (Public domain)",
+    "Parthenon from west.jpg — User:Mountain (Public domain)",
+    "Plato Timaeus.jpg — ? (Public domain)",
+    "Plato-illustration.png — Smith, William, 1813-1893 (Public domain)",
+    "Terror Antiquus by L.Bakst (1908).jpg — Léon Bakst (Public domain)"
+  ],
+  "imagens_ia": 8,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261228T015920Z_pt.mp4",
+  "duracao_seg": 87.3
 }
