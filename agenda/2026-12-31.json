@@ -4,12 +4,30 @@
     "script": "20261230T054452Z_pt",
     "titulo": "O código de 3.000 anos que ninguém consegue ler",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      },
+      "instagram": {
+        "estado": "conta não conectada"
+      },
+      "tiktok": {
+        "estado": "conta não conectada"
+      }
+    }
   },
   "en": {
     "script": "20261230T054557Z_en",
     "titulo": "The 1967 Bridge Disaster and the Red-Eyed Creature",
     "aprovacao": "automatica",
-    "posts": {}
+    "posts": {
+      "youtube": {
+        "estado": "erro",
+        "erro": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+        "tentativas": 1
+      }
+    }
   }
 }
