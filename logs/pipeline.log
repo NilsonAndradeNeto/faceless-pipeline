@@ -1,53 +1,3 @@
-15:53:32 [visual_planner] INFO: 18 cenas (média 4.2s): 3 com imagem real, 15 com IA
-15:53:35 [broll] INFO: Cena  1 (5.2s): ia        Six tons of solid amber and gold were stripped in thirty-six
-15:53:40 [broll] INFO: Cena  2 (4.5s): ia        their own investigator to lie about it. Back in seventeen si
-15:53:40 [broll] INFO: Limite de download, aguardando 10s
-15:53:50 [broll] INFO: Limite de download, aguardando 10s
-15:54:00 [broll] INFO: Limite de download, aguardando 10s
-15:54:10 [broll] INFO: Limite de download, aguardando 10s
-15:54:20 [broll] WARNING: Cena 3: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Andrey_Zeest_), tentando a próxima
-15:54:24 [broll] INFO: Cena  3 (3.9s): ia        Russia received a room lined with Baltic amber and gold leaf
-15:54:32 [broll] INFO: Cena  4 (5.2s): ia        Under candlelight, it glowed like a living sun, called the E
-15:54:42 [broll] INFO: Cena  5 (3.7s): ia        But in nineteen forty-one, Nazi forces invaded.
-15:54:50 [broll] INFO: Cena  6 (3.9s): ia        Curators tried hiding the glowing walls under cheap wallpape
-15:54:58 [broll] INFO: Cena  7 (4.9s): ia        It failed. In thirty-six hours, soldiers stripped the room b
-15:55:00 [broll] INFO: Cena  8 (4.5s): wikimedia crated six tons of treasure, and shipped it to Königsberg Ca
-15:55:08 [broll] INFO: Cena  9 (6.0s): ia        Allied bombs in nineteen forty-four and Soviet artillery tur
-15:55:16 [broll] INFO: Cena 10 (2.8s): ia        When the fire died, the crates were gone.
-15:55:26 [broll] INFO: Cena 11 (3.7s): ia        Witnesses swore the room sank on a torpedoed ship.
-15:55:36 [broll] INFO: Cena 12 (2.7s): ia        Others searched forgotten silver mines.
-15:55:46 [broll] INFO: Cena 13 (3.6s): ia        Then, official Soviet documents revealed the truth.
-15:55:56 [broll] INFO: Cena 14 (4.6s): ia        Their own chief investigator concluded the room burned in ni
-15:56:05 [broll] INFO: Cena 15 (4.1s): ia        The state forced him to lie and kept searching for propagand
-15:56:07 [broll] INFO: Cena 16 (5.2s): wikimedia Years later, one stolen stone mosaic surfaced inside a soldi
-15:56:16 [broll] INFO: Cena 17 (4.8s): ia        Was the Amber Room destroyed in the fire, or does it still s
-15:56:26 [broll] INFO: Cena 18 (2.1s): ia        Comment your theory below.
-15:56:27 [video_builder] INFO: Cena 1/18 (imagem, 5.2s)
-15:56:27 [video_builder] INFO: Encoder: x264
-15:56:33 [video_builder] INFO: Cena 2/18 (imagem, 4.5s)
-15:56:38 [video_builder] INFO: Cena 3/18 (imagem, 3.9s)
-15:56:42 [video_builder] INFO: Cena 4/18 (imagem, 5.2s)
-15:56:49 [video_builder] INFO: Cena 5/18 (imagem, 3.7s)
-15:56:54 [video_builder] INFO: Cena 6/18 (imagem, 3.9s)
-15:56:59 [video_builder] INFO: Cena 7/18 (imagem, 4.9s)
-15:57:05 [video_builder] INFO: Cena 8/18 (imagem, 4.5s)
-15:57:11 [video_builder] INFO: Cena 9/18 (imagem, 6.0s)
-15:57:17 [video_builder] INFO: Cena 10/18 (imagem, 2.8s)
-15:57:21 [video_builder] INFO: Cena 11/18 (imagem, 3.7s)
-15:57:26 [video_builder] INFO: Cena 12/18 (imagem, 2.7s)
-15:57:29 [video_builder] INFO: Cena 13/18 (imagem, 3.6s)
-15:57:34 [video_builder] INFO: Cena 14/18 (imagem, 4.6s)
-15:57:39 [video_builder] INFO: Cena 15/18 (imagem, 4.1s)
-15:57:44 [video_builder] INFO: Cena 16/18 (imagem, 5.2s)
-15:57:50 [video_builder] INFO: Cena 17/18 (imagem, 4.8s)
-15:57:56 [video_builder] INFO: Cena 18/18 (imagem, 2.1s)
-15:57:59 [video_builder] INFO: Música: trilha_04.mp3
-15:59:03 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261204T093630Z_en.mp4 (75.2s)
-15:59:03 [produzir] INFO: ✅ Pronto: The $500M Eighth Wonder That Vanished
-22:39:05 [ciclo] INFO: — ciclo 04/12 22:39 —
-22:39:05 [ciclo] INFO: Fila PT vazia — gerando roteiro
-22:39:05 [scriptwriter] INFO: Escrevendo roteiro: Quem era o Homem da Máscara de Ferro
-22:39:27 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
 22:39:27 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 3487→406 tokens, US$0.0000, 22.2s
 22:39:27 [scriptwriter] INFO: Editando para retenção...
 22:39:52 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
@@ -3998,3 +3948,53 @@ AttributeError: 'list' object has no attribute 'get'
 20:29:18 [video_builder] INFO: Música: trilha_02.mp3
 20:30:13 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261228T015920Z_pt.mp4 (87.3s)
 20:30:13 [produzir] INFO: ✅ Pronto: A verdadeira origem da lenda de Atlântida
+02:46:19 [ciclo] INFO: — ciclo 31/12 02:46 —
+02:46:19 [ciclo] INFO: Fila PT vazia — gerando roteiro
+02:46:19 [scriptwriter] INFO: Escrevendo roteiro: O Disco de Festo, a escrita que não tem tradução
+02:46:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:46:51 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 6021→391 tokens, US$0.0000, 31.8s
+02:46:51 [scriptwriter] INFO: Editando para retenção...
+02:47:25 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:47:25 [llm] INFO: gemini/gemini-3.5-flash [critica] 504→336 tokens, US$0.0000, 33.7s
+02:47:25 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 6, 'viradas': 6, 'climax': 6, 'final': 7}
+02:47:25 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+02:48:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:48:31 [llm] INFO: gemini/gemini-3.5-flash [provas] 5917→860 tokens, US$0.0000, 66.3s
+02:48:31 [scriptwriter] INFO: Checagem 1: 12 frases, 2 com problema, 0 para conferir
+02:48:31 [scriptwriter] INFO: Corrigindo:
+- "Só que o criador usou essa técnica uma única vez e desapareceu." → sem_base: As fontes não fornecem informações sobre o criador do disco, quantas vezes a técnica foi utilizada por ele ou se ele desapareceu.
+- "Nenhum outro objeto com esses mesmos carimbos jamais foi encontrado na Terra." → sem_base: As fontes classificam o disco como um achado único, mas não afirmam categoricamente a ausência de outros objetos com os mesmos carimbos em toda a Terra.
+02:48:35 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+02:48:35 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+02:50:05 [llm] INFO: gemini/gemini-3-flash-preview travou, trocando para gemini-3.8-flash
+02:51:35 [llm] INFO: gemini/gemini-3.8-flash travou, trocando para gemini-3.7-flash
+02:53:01 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:53:01 [llm] INFO: gemini/gemini-3.7-flash [correcao] 5841→248 tokens, US$0.0000, 86.2s
+02:53:07 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+02:53:07 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+02:53:15 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:53:15 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5885→829 tokens, US$0.0000, 8.3s
+02:53:15 [scriptwriter] INFO: Checagem 2: 10 frases, 0 com problema, 0 para conferir
+02:53:15 [scriptwriter] INFO: Roteiro salvo: 149 palavras, 919 caracteres, confiança alta
+02:53:15 [ciclo] INFO: Fila EN vazia — gerando roteiro
+02:53:15 [scriptwriter] INFO: Escrevendo roteiro: The Mothman sightings and the Silver Bridge collapse
+02:53:42 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:53:42 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2996→359 tokens, US$0.0000, 26.8s
+02:53:42 [scriptwriter] INFO: Editando para retenção...
+02:54:00 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:54:00 [llm] INFO: gemini/gemini-3.5-flash [critica] 483→283 tokens, US$0.0000, 17.9s
+02:54:00 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 7, 'climax': 8, 'final': 8}
+02:54:00 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+02:54:23 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:54:23 [llm] INFO: gemini/gemini-3.5-flash [provas] 2836→1082 tokens, US$0.0000, 22.6s
+02:54:23 [scriptwriter] INFO: Checagem 1: 13 frases, 3 com problema, 0 para conferir
+02:54:23 [scriptwriter] INFO: Corrigindo:
+- "Two nights later, a nearby contractor heard strange buzzing from his television." → contradiz: O roteiro afirma que o avistamento do empreiteiro ocorreu duas noites depois e nas proximidades, mas a fonte afirma que ocorreu na mesma noite (dia 15) e que ele morava a 100 milhas (160 km) ao norte.
+- "His German Shepherd ran toward the lights and vanished into the dark." → sem_base: A fonte cita o desaparecimento do cão German Shepherd (Bandit), mas não relata que ele correu em direção às luzes ou que desapareceu na escuridão naquele momento.
+- "After that tragedy, the creature vanished forever." → sem_base: A fonte afirma que o colapso da ponte marcou o fim das matérias de jornal sobre o Mothman, mas não que a criatura desapareceu para sempre.
+02:54:44 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:54:44 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2848→236 tokens, US$0.0000, 21.3s
+02:55:34 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+02:55:34 [llm] INFO: gemini/gemini-3.5-flash [provas] 2845→1240 tokens, US$0.0000, 50.2s
+02:55:34 [scriptwriter] INFO: Checagem 2: 13 frases, 0 com problema, 1 para conferir
+02:55:34 [scriptwriter] INFO: Roteiro salvo: 184 palavras, 1142 caracteres, confiança media

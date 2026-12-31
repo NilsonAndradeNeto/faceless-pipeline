@@ -1,0 +1,44 @@
+{
+  "id": "20261230T054452Z_pt",
+  "lang": "pt",
+  "tema": "O Disco de Festo, a escrita que não tem tradução",
+  "titulo": "O código de 3.000 anos que ninguém consegue ler",
+  "hook": "Alguém inventou a imprensa milênios antes de Gutenberg e desapareceu sem deixar vestígios.",
+  "descricao": "Descoberto nas ruínas de Creta em 1908, o Disco de Festo é um dos maiores mistérios da arqueologia mundial. Na sua opinião, o que essa mensagem esconde?",
+  "hashtags": [
+    "historia",
+    "arqueologia",
+    "misterios",
+    "curiosidades",
+    "grecia",
+    "fatosdesconhecidos"
+  ],
+  "palavras": 149,
+  "caracteres": 919,
+  "notas_editor_antes": {
+    "gancho": 5,
+    "ritmo": 6,
+    "viradas": 6,
+    "climax": 6,
+    "final": 7
+  },
+  "checagem": {
+    "sem_comprovacao": [],
+    "conferir": [],
+    "confianca": "alta"
+  },
+  "versoes": {
+    "rascunho": "Em 1908, um arqueólogo desceu a um porão coberto de cinzas e ossos. Ali na terra preta, ele achou algo que desafia a história da escrita. Luigi Pernier escavava o palácio de Festo, na ilha de Creta. Entre ruínas antigas, encontrou um disco de argila queimada com dezesseis centímetros. As duas faces mostravam uma espiral com quarenta e cinco símbolos. Cabeças com plumas, escudos, barcos e animais. Só que os pesquisadores logo perceberam um detalhe perturbador. Aqueles sinais não foram feitos à mão com um estilete. Cada figura foi gravada usando carimbos individuais, pressionados na argila mole. Era o princípio da imprensa, inventado milênios antes de Gutenberg. Só que o criador fez isso uma única vez e desapareceu. Nenhum outro objeto com esses mesmos carimbos jamais foi encontrado na Terra. São duzentos e quarenta e dois símbolos formando sessenta e uma palavras mudas. O disco guarda um idioma desconhecido que resiste ao tempo. Na sua opinião, o disco guarda uma oração sagrada ou um segredo proibido?",
+    "editado": "Alguém inventou a imprensa milênios antes de Gutenberg e desapareceu sem deixar vestígios. Em 1908, o arqueólogo Luigi Pernier escavava o palácio de Festo, na ilha de Creta, quando desceu a um porão coberto de cinzas e ossos. Na terra preta, ele achou um disco de argila queimada de dezesseis centímetros que desafia a história da escrita. Suas duas faces mostravam uma espiral com quarenta e cinco símbolos: cabeças com plumas, escudos, barcos e animais. Mas os pesquisadores logo perceberam algo perturbador. Aqueles sinais não foram feitos à mão com estilete. Cada figura foi gravada com carimbos individuais pressionados na argila mole. Era a tecnologia da imprensa, nascida milênios antes do seu tempo. Só que o criador usou essa técnica uma única vez e desapareceu. Nenhum outro objeto com esses mesmos carimbos jamais foi encontrado na Terra. O disco reúne duzentos e quarenta e dois símbolos, formando sessenta e uma palavras mudas em um idioma desconhecido que resiste ao tempo. Na sua opinião, o disco guarda uma oração sagrada ou um segredo proibido?"
+  },
+  "fontes": [
+    {
+      "titulo": "Phaistos Disc",
+      "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+    },
+    {
+      "titulo": "Disco de Festo",
+      "url": "https://pt.wikipedia.org/wiki/Disco_de_Festo"
+    }
+  ]
+}
