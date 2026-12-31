@@ -1,0 +1,296 @@
+[
+  {
+    "n": 1,
+    "texto": "A seven-foot creature with glowing red eyes matched their car at one hundred miles an hour--and",
+    "inicio": 0.0,
+    "fim": 5.909,
+    "duracao": 5.909,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. A 1960s vintage muscle car speeding along a pitch-black West Virginia country road at night, glowing red eyes visible in the rear-view mirror, dark winged silhouette hovering alongside the vehicle., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0b408cb68c0feb85.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "that was only the beginning. In November nineteen sixty-six,",
+    "inicio": 5.909,
+    "fim": 9.996,
+    "duracao": 4.087,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Close-up of a vintage 1966 desk calendar showing November, illuminated by a warm retro desk lamp next to a black rotary telephone, eerie cinematic atmospheric lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4a1e64a5d0f66b9d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "two couples drove past an old West Virginia munitions plant when a dirty-gray figure stepped",
+    "inicio": 9.996,
+    "fim": 15.29,
+    "duracao": 5.294,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Dilapidated World War II TNT munitions facility in Point Pleasant at night, dense fog creeping over overgrown concrete bunkers, headlights of a classic 1960s car shining into the dark., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/81cd7256a180ffbb.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "out. Linda Scarberry slammed the gas pedal to one hundred,",
+    "inicio": 15.29,
+    "fim": 19.424,
+    "duracao": 4.134,
+    "visual": {
+      "real": {
+        "nome": "Mothman Roger Scarberry Sketch.jpg",
+        "descricao": "Roger Scarberry's sketch of Mothman, drawn on November 18, 1966, three days after his, his wife Linda, and their two friends Steve and Mary Mallette's encounter",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Mothman_Roger_Scarberry_Sketch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Roger Scarberry"
+      },
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Close-up of hands gripping a 1960s car steering wheel, speedometer needle pegged at one hundred miles per hour, blurred nighttime highway visible through the windshield in dark suspenseful tones., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c51728b175b1d856.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "but it unfolded its massive white wings and pursued them with a screeching cry.",
+    "inicio": 19.424,
+    "fim": 24.451,
+    "duracao": 5.027,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Low-angle shot of a monstrous shadowy creature unfolding giant white feathered wings against a stormy dark night sky, eerie red eyes glowing, overhead ominous stance above a country road., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ed2fd784e1ab6f02.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "That same night, a contractor living one hundred miles north heard strange buzzing from his television.",
+    "inicio": 24.451,
+    "fim": 30.302,
+    "duracao": 5.851,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. A 1960s living room in dim lighting, glowing retro cathode-ray television playing static noise with buzzing visual distortion, dark shadows cast across vintage wallpaper and furniture., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c163a2b0e7a93803.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "He aimed a flashlight into a dark field, and two eyes burned back like red bicycle reflectors.",
+    "inicio": 30.302,
+    "fim": 36.153,
+    "duracao": 5.851,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. A bright flashlight beam cutting through tall grass in a pitch-black rural field at night, illuminating two intense glowing red luminescent eyes in the distant dark forest line., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d45c1462f962a779.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "He even blamed the creature for the disappearance of his German Shepherd.",
+    "inicio": 36.153,
+    "fim": 40.019,
+    "duracao": 3.866,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. An empty wooden doghouse sitting in a misty backyard at dusk, a discarded leather dog leash lying on damp grass, dark mysterious pine woods in the background., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/17cc2b09c2c3bc89.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "For a full year, terrifying reports multiplied around town,",
+    "inicio": 40.019,
+    "fim": 43.921,
+    "duracao": 3.902,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Overhead view of vintage 1960s local newspapers scattered across a dark wooden table, headlines reporting mysterious sightings, moody dim lighting, magnifying glass resting beside them., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c4200c715f71d961.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "but experts insisted it was just a wandering sandhill crane.",
+    "inicio": 43.921,
+    "fim": 48.112,
+    "duracao": 4.191,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Detailed vintage scientific illustration of a sandhill crane in an open ornithology book, illuminated by a classic desk lamp surrounded by handwritten field notes and vintage research tools., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/aa818fc3dcc8fa9a.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Then came December fifteenth, nineteen sixty-seven.",
+    "inicio": 48.112,
+    "fim": 51.688,
+    "duracao": 3.576,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. A frost-covered vintage calendar page showing December fifteenth nineteen sixty-seven hanging on a damp concrete wall, cold winter blue lighting, gloomy suspenseful atmosphere in retro style., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/45173f216665fea7.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "That afternoon, a witness spotted the seven-foot creature near the Silver Bridge.",
+    "inicio": 51.688,
+    "fim": 56.471,
+    "duracao": 4.783,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Atmospheric shot of the Silver Bridge over the Ohio River on a gloomy winter afternoon, silhouette of a mysterious seven-foot winged creature perched atop the high steel suspension cables., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/bb2cd888b25c7275.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "Hours later, the steel bridge collapsed, killing forty-six people.",
+    "inicio": 56.471,
+    "fim": 60.686,
+    "duracao": 4.215,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Dramatic disaster scene of the collapsed Silver Bridge submerged in icy dark river water, twisted steel trusses jutting out, rescue boat searchlights glowing in twilight fog., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3ee2f4ebcc493a1c.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "After that tragedy, newspaper reports of the creature came to an end.",
+    "inicio": 60.686,
+    "fim": 64.842,
+    "duracao": 4.156,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. A vintage 1967 newspaper lying in a wet puddle on a deserted asphalt street, rain droplets falling, dark somber colors, reflecting faint streetlights after a tragedy., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4f6d2fbb73c1ee09.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "Was the Mothman trying to warn them of catastrophe?",
+    "inicio": 64.842,
+    "fim": 67.849,
+    "duracao": 3.007,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. A glowing red supernatural silhouette standing ominously on a cliff overlooking a misty valley town at dusk, dramatic red fog, haunting symbolic warning composition., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/5e9585a44e23ae4d.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "Or did it bring the disaster with it?",
+    "inicio": 67.849,
+    "fim": 70.225,
+    "duracao": 2.376,
+    "visual": {
+      "real": null,
+      "ia": "Point Pleasant, West Virginia, 1966-1967, period-accurate clothing and technology. Dark cinematic shot of shattered metal debris and broken chains lying in dark river water, ominous black feathers floating on the surface, moody red light highlights., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/64becb259e6b2e92.jpg",
+      "credito": "imagem gerada por IA"
+    }
+  }
+]

@@ -1,0 +1,747 @@
+[
+  {
+    "palavra": "Alguém",
+    "inicio": 0.058,
+    "fim": 0.372
+  },
+  {
+    "palavra": "inventou",
+    "inicio": 0.43,
+    "fim": 0.917
+  },
+  {
+    "palavra": "a",
+    "inicio": 0.964,
+    "fim": 0.987
+  },
+  {
+    "palavra": "imprensa",
+    "inicio": 1.022,
+    "fim": 1.509
+  },
+  {
+    "palavra": "milênios",
+    "inicio": 1.567,
+    "fim": 2.02
+  },
+  {
+    "palavra": "antes",
+    "inicio": 2.067,
+    "fim": 2.357
+  },
+  {
+    "palavra": "de",
+    "inicio": 2.392,
+    "fim": 2.45
+  },
+  {
+    "palavra": "Gutenberg",
+    "inicio": 2.508,
+    "fim": 3.146
+  },
+  {
+    "palavra": "e",
+    "inicio": 3.262,
+    "fim": 3.425
+  },
+  {
+    "palavra": "desapareceu",
+    "inicio": 3.483,
+    "fim": 4.238
+  },
+  {
+    "palavra": "sem",
+    "inicio": 4.284,
+    "fim": 4.389
+  },
+  {
+    "palavra": "deixar",
+    "inicio": 4.447,
+    "fim": 4.783
+  },
+  {
+    "palavra": "vestígios.",
+    "inicio": 4.841,
+    "fim": 5.7
+  },
+  {
+    "palavra": "Em",
+    "inicio": 6.362,
+    "fim": 6.513
+  },
+  {
+    "palavra": "1908,",
+    "inicio": 6.56,
+    "fim": 7.721
+  },
+  {
+    "palavra": "o",
+    "inicio": 7.883,
+    "fim": 7.964
+  },
+  {
+    "palavra": "arqueólogo",
+    "inicio": 8.011,
+    "fim": 8.545
+  },
+  {
+    "palavra": "Luigi",
+    "inicio": 8.58,
+    "fim": 8.975
+  },
+  {
+    "palavra": "Pernier",
+    "inicio": 9.033,
+    "fim": 9.555
+  },
+  {
+    "palavra": "escavava",
+    "inicio": 9.718,
+    "fim": 10.461
+  },
+  {
+    "palavra": "o",
+    "inicio": 10.519,
+    "fim": 10.553
+  },
+  {
+    "palavra": "palácio",
+    "inicio": 10.612,
+    "fim": 11.041
+  },
+  {
+    "palavra": "de",
+    "inicio": 11.088,
+    "fim": 11.146
+  },
+  {
+    "palavra": "Festo,",
+    "inicio": 11.227,
+    "fim": 11.807
+  },
+  {
+    "palavra": "na",
+    "inicio": 11.947,
+    "fim": 12.063
+  },
+  {
+    "palavra": "ilha",
+    "inicio": 12.121,
+    "fim": 12.295
+  },
+  {
+    "palavra": "de",
+    "inicio": 12.341,
+    "fim": 12.411
+  },
+  {
+    "palavra": "Creta,",
+    "inicio": 12.469,
+    "fim": 13.131
+  },
+  {
+    "palavra": "quando",
+    "inicio": 13.27,
+    "fim": 13.514
+  },
+  {
+    "palavra": "desceu",
+    "inicio": 13.572,
+    "fim": 13.99
+  },
+  {
+    "palavra": "a",
+    "inicio": 14.048,
+    "fim": 14.071
+  },
+  {
+    "palavra": "um",
+    "inicio": 14.106,
+    "fim": 14.164
+  },
+  {
+    "palavra": "porão",
+    "inicio": 14.234,
+    "fim": 14.559
+  },
+  {
+    "palavra": "coberto",
+    "inicio": 14.594,
+    "fim": 15.093
+  },
+  {
+    "palavra": "de",
+    "inicio": 15.151,
+    "fim": 15.232
+  },
+  {
+    "palavra": "cinzas",
+    "inicio": 15.29,
+    "fim": 15.708
+  },
+  {
+    "palavra": "e",
+    "inicio": 15.755,
+    "fim": 15.79
+  },
+  {
+    "palavra": "ossos.",
+    "inicio": 15.871,
+    "fim": 16.475
+  },
+  {
+    "palavra": "Na",
+    "inicio": 16.893,
+    "fim": 17.02
+  },
+  {
+    "palavra": "terra",
+    "inicio": 17.078,
+    "fim": 17.31
+  },
+  {
+    "palavra": "preta,",
+    "inicio": 17.38,
+    "fim": 17.879
+  },
+  {
+    "palavra": "ele",
+    "inicio": 17.995,
+    "fim": 18.169
+  },
+  {
+    "palavra": "achou",
+    "inicio": 18.204,
+    "fim": 18.425
+  },
+  {
+    "palavra": "um",
+    "inicio": 18.46,
+    "fim": 18.529
+  },
+  {
+    "palavra": "disco",
+    "inicio": 18.599,
+    "fim": 18.889
+  },
+  {
+    "palavra": "de",
+    "inicio": 18.947,
+    "fim": 18.994
+  },
+  {
+    "palavra": "argila",
+    "inicio": 19.029,
+    "fim": 19.388
+  },
+  {
+    "palavra": "queimada",
+    "inicio": 19.435,
+    "fim": 20.015
+  },
+  {
+    "palavra": "de",
+    "inicio": 20.155,
+    "fim": 20.271
+  },
+  {
+    "palavra": "dezesseis",
+    "inicio": 20.341,
+    "fim": 20.863
+  },
+  {
+    "palavra": "centímetros",
+    "inicio": 20.886,
+    "fim": 21.629
+  },
+  {
+    "palavra": "que",
+    "inicio": 21.792,
+    "fim": 21.908
+  },
+  {
+    "palavra": "desafia",
+    "inicio": 21.954,
+    "fim": 22.512
+  },
+  {
+    "palavra": "a",
+    "inicio": 22.546,
+    "fim": 22.604
+  },
+  {
+    "palavra": "história",
+    "inicio": 22.628,
+    "fim": 22.988
+  },
+  {
+    "palavra": "da",
+    "inicio": 23.034,
+    "fim": 23.104
+  },
+  {
+    "palavra": "escrita.",
+    "inicio": 23.139,
+    "fim": 23.847
+  },
+  {
+    "palavra": "Suas",
+    "inicio": 24.16,
+    "fim": 24.497
+  },
+  {
+    "palavra": "duas",
+    "inicio": 24.543,
+    "fim": 24.787
+  },
+  {
+    "palavra": "faces",
+    "inicio": 24.868,
+    "fim": 25.321
+  },
+  {
+    "palavra": "mostravam",
+    "inicio": 25.484,
+    "fim": 26.076
+  },
+  {
+    "palavra": "uma",
+    "inicio": 26.111,
+    "fim": 26.273
+  },
+  {
+    "palavra": "espiral",
+    "inicio": 26.32,
+    "fim": 26.749
+  },
+  {
+    "palavra": "com",
+    "inicio": 26.807,
+    "fim": 26.923
+  },
+  {
+    "palavra": "quarenta",
+    "inicio": 26.981,
+    "fim": 27.376
+  },
+  {
+    "palavra": "e",
+    "inicio": 27.411,
+    "fim": 27.446
+  },
+  {
+    "palavra": "cinco",
+    "inicio": 27.481,
+    "fim": 27.794
+  },
+  {
+    "palavra": "símbolos:",
+    "inicio": 27.852,
+    "fim": 28.514
+  },
+  {
+    "palavra": "cabeças",
+    "inicio": 29.002,
+    "fim": 29.559
+  },
+  {
+    "palavra": "com",
+    "inicio": 29.617,
+    "fim": 29.756
+  },
+  {
+    "palavra": "plumas,",
+    "inicio": 29.803,
+    "fim": 30.348
+  },
+  {
+    "palavra": "escudos,",
+    "inicio": 30.43,
+    "fim": 31.277
+  },
+  {
+    "palavra": "barcos",
+    "inicio": 31.474,
+    "fim": 31.974
+  },
+  {
+    "palavra": "e",
+    "inicio": 32.043,
+    "fim": 32.067
+  },
+  {
+    "palavra": "animais.",
+    "inicio": 32.113,
+    "fim": 32.833
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 33.251,
+    "fim": 33.448
+  },
+  {
+    "palavra": "os",
+    "inicio": 33.518,
+    "fim": 33.599
+  },
+  {
+    "palavra": "pesquisadores",
+    "inicio": 33.657,
+    "fim": 34.516
+  },
+  {
+    "palavra": "logo",
+    "inicio": 34.679,
+    "fim": 34.958
+  },
+  {
+    "palavra": "perceberam",
+    "inicio": 35.004,
+    "fim": 35.585
+  },
+  {
+    "palavra": "algo",
+    "inicio": 35.666,
+    "fim": 35.852
+  },
+  {
+    "palavra": "perturbador.",
+    "inicio": 35.898,
+    "fim": 36.896
+  },
+  {
+    "palavra": "Aqueles",
+    "inicio": 37.256,
+    "fim": 37.651
+  },
+  {
+    "palavra": "sinais",
+    "inicio": 37.674,
+    "fim": 38.15
+  },
+  {
+    "palavra": "não",
+    "inicio": 38.29,
+    "fim": 38.441
+  },
+  {
+    "palavra": "foram",
+    "inicio": 38.475,
+    "fim": 38.684
+  },
+  {
+    "palavra": "feitos",
+    "inicio": 38.754,
+    "fim": 39.079
+  },
+  {
+    "palavra": "à",
+    "inicio": 39.16,
+    "fim": 39.184
+  },
+  {
+    "palavra": "mão",
+    "inicio": 39.253,
+    "fim": 39.462
+  },
+  {
+    "palavra": "com",
+    "inicio": 39.509,
+    "fim": 39.636
+  },
+  {
+    "palavra": "estilete.",
+    "inicio": 39.706,
+    "fim": 40.496
+  },
+  {
+    "palavra": "Cada",
+    "inicio": 40.983,
+    "fim": 41.273
+  },
+  {
+    "palavra": "figura",
+    "inicio": 41.32,
+    "fim": 41.726
+  },
+  {
+    "palavra": "foi",
+    "inicio": 41.773,
+    "fim": 41.889
+  },
+  {
+    "palavra": "gravada",
+    "inicio": 41.912,
+    "fim": 42.376
+  },
+  {
+    "palavra": "com",
+    "inicio": 42.411,
+    "fim": 42.527
+  },
+  {
+    "palavra": "carimbos",
+    "inicio": 42.574,
+    "fim": 43.015
+  },
+  {
+    "palavra": "individuais",
+    "inicio": 43.073,
+    "fim": 43.828
+  },
+  {
+    "palavra": "pressionados",
+    "inicio": 44.06,
+    "fim": 44.78
+  },
+  {
+    "palavra": "na",
+    "inicio": 44.838,
+    "fim": 44.919
+  },
+  {
+    "palavra": "argila",
+    "inicio": 44.942,
+    "fim": 45.314
+  },
+  {
+    "palavra": "mole.",
+    "inicio": 45.372,
+    "fim": 45.883
+  },
+  {
+    "palavra": "Era",
+    "inicio": 46.37,
+    "fim": 46.602
+  },
+  {
+    "palavra": "a",
+    "inicio": 46.637,
+    "fim": 46.66
+  },
+  {
+    "palavra": "tecnologia",
+    "inicio": 46.73,
+    "fim": 47.462
+  },
+  {
+    "palavra": "da",
+    "inicio": 47.508,
+    "fim": 47.578
+  },
+  {
+    "palavra": "imprensa,",
+    "inicio": 47.636,
+    "fim": 48.379
+  },
+  {
+    "palavra": "nascida",
+    "inicio": 48.518,
+    "fim": 48.971
+  },
+  {
+    "palavra": "milênios",
+    "inicio": 49.017,
+    "fim": 49.505
+  },
+  {
+    "palavra": "antes",
+    "inicio": 49.563,
+    "fim": 49.83
+  },
+  {
+    "palavra": "do",
+    "inicio": 49.865,
+    "fim": 49.934
+  },
+  {
+    "palavra": "seu",
+    "inicio": 49.993,
+    "fim": 50.143
+  },
+  {
+    "palavra": "tempo.",
+    "inicio": 50.201,
+    "fim": 50.747
+  },
+  {
+    "palavra": "O",
+    "inicio": 51.107,
+    "fim": 51.2
+  },
+  {
+    "palavra": "disco",
+    "inicio": 51.281,
+    "fim": 51.606
+  },
+  {
+    "palavra": "reúne",
+    "inicio": 51.664,
+    "fim": 51.955
+  },
+  {
+    "palavra": "duzentos",
+    "inicio": 52.013,
+    "fim": 52.465
+  },
+  {
+    "palavra": "e",
+    "inicio": 52.512,
+    "fim": 52.535
+  },
+  {
+    "palavra": "quarenta",
+    "inicio": 52.57,
+    "fim": 52.953
+  },
+  {
+    "palavra": "e",
+    "inicio": 52.988,
+    "fim": 53.023
+  },
+  {
+    "palavra": "dois",
+    "inicio": 53.058,
+    "fim": 53.278
+  },
+  {
+    "palavra": "símbolos,",
+    "inicio": 53.301,
+    "fim": 53.928
+  },
+  {
+    "palavra": "formando",
+    "inicio": 54.068,
+    "fim": 54.509
+  },
+  {
+    "palavra": "sessenta",
+    "inicio": 54.555,
+    "fim": 55.043
+  },
+  {
+    "palavra": "e",
+    "inicio": 55.089,
+    "fim": 55.124
+  },
+  {
+    "palavra": "uma",
+    "inicio": 55.147,
+    "fim": 55.287
+  },
+  {
+    "palavra": "palavras",
+    "inicio": 55.321,
+    "fim": 55.751
+  },
+  {
+    "palavra": "mudas",
+    "inicio": 55.821,
+    "fim": 56.169
+  },
+  {
+    "palavra": "em",
+    "inicio": 56.285,
+    "fim": 56.378
+  },
+  {
+    "palavra": "um",
+    "inicio": 56.459,
+    "fim": 56.517
+  },
+  {
+    "palavra": "idioma",
+    "inicio": 56.564,
+    "fim": 56.958
+  },
+  {
+    "palavra": "desconhecido",
+    "inicio": 57.005,
+    "fim": 57.794
+  },
+  {
+    "palavra": "que",
+    "inicio": 57.887,
+    "fim": 57.992
+  },
+  {
+    "palavra": "resiste",
+    "inicio": 58.05,
+    "fim": 58.514
+  },
+  {
+    "palavra": "ao",
+    "inicio": 58.549,
+    "fim": 58.619
+  },
+  {
+    "palavra": "tempo.",
+    "inicio": 58.665,
+    "fim": 59.164
+  },
+  {
+    "palavra": "Na",
+    "inicio": 59.745,
+    "fim": 59.884
+  },
+  {
+    "palavra": "sua",
+    "inicio": 59.942,
+    "fim": 60.105
+  },
+  {
+    "palavra": "opinião,",
+    "inicio": 60.128,
+    "fim": 60.743
+  },
+  {
+    "palavra": "o",
+    "inicio": 60.859,
+    "fim": 60.941
+  },
+  {
+    "palavra": "disco",
+    "inicio": 60.999,
+    "fim": 61.301
+  },
+  {
+    "palavra": "guarda",
+    "inicio": 61.347,
+    "fim": 61.661
+  },
+  {
+    "palavra": "uma",
+    "inicio": 61.684,
+    "fim": 61.8
+  },
+  {
+    "palavra": "oração",
+    "inicio": 61.846,
+    "fim": 62.241
+  },
+  {
+    "palavra": "sagrada",
+    "inicio": 62.276,
+    "fim": 62.822
+  },
+  {
+    "palavra": "ou",
+    "inicio": 62.903,
+    "fim": 62.972
+  },
+  {
+    "palavra": "um",
+    "inicio": 63.042,
+    "fim": 63.1
+  },
+  {
+    "palavra": "segredo",
+    "inicio": 63.17,
+    "fim": 63.576
+  },
+  {
+    "palavra": "proibido?",
+    "inicio": 63.623,
+    "fim": 64.319
+  }
+]

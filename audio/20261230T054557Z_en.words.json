@@ -1,0 +1,922 @@
+[
+  {
+    "palavra": "A",
+    "inicio": 0.046,
+    "fim": 0.093
+  },
+  {
+    "palavra": "seven-foot",
+    "inicio": 0.174,
+    "fim": 0.708
+  },
+  {
+    "palavra": "creature",
+    "inicio": 0.766,
+    "fim": 1.184
+  },
+  {
+    "palavra": "with",
+    "inicio": 1.231,
+    "fim": 1.393
+  },
+  {
+    "palavra": "glowing",
+    "inicio": 1.44,
+    "fim": 1.788
+  },
+  {
+    "palavra": "red",
+    "inicio": 1.869,
+    "fim": 2.043
+  },
+  {
+    "palavra": "eyes",
+    "inicio": 2.101,
+    "fim": 2.415
+  },
+  {
+    "palavra": "matched",
+    "inicio": 2.647,
+    "fim": 2.995
+  },
+  {
+    "palavra": "their",
+    "inicio": 3.03,
+    "fim": 3.204
+  },
+  {
+    "palavra": "car",
+    "inicio": 3.274,
+    "fim": 3.564
+  },
+  {
+    "palavra": "at",
+    "inicio": 3.634,
+    "fim": 3.727
+  },
+  {
+    "palavra": "one",
+    "inicio": 3.785,
+    "fim": 3.947
+  },
+  {
+    "palavra": "hundred",
+    "inicio": 3.982,
+    "fim": 4.249
+  },
+  {
+    "palavra": "miles",
+    "inicio": 4.296,
+    "fim": 4.563
+  },
+  {
+    "palavra": "an",
+    "inicio": 4.598,
+    "fim": 4.667
+  },
+  {
+    "palavra": "hour--and",
+    "inicio": 4.702,
+    "fim": 5.863
+  },
+  {
+    "palavra": "that",
+    "inicio": 5.909,
+    "fim": 6.026
+  },
+  {
+    "palavra": "was",
+    "inicio": 6.072,
+    "fim": 6.177
+  },
+  {
+    "palavra": "only",
+    "inicio": 6.235,
+    "fim": 6.444
+  },
+  {
+    "palavra": "the",
+    "inicio": 6.49,
+    "fim": 6.56
+  },
+  {
+    "palavra": "beginning.",
+    "inicio": 6.606,
+    "fim": 7.21
+  },
+  {
+    "palavra": "In",
+    "inicio": 7.988,
+    "fim": 8.139
+  },
+  {
+    "palavra": "November",
+    "inicio": 8.197,
+    "fim": 8.591
+  },
+  {
+    "palavra": "nineteen",
+    "inicio": 8.661,
+    "fim": 8.998
+  },
+  {
+    "palavra": "sixty-six,",
+    "inicio": 9.056,
+    "fim": 9.88
+  },
+  {
+    "palavra": "two",
+    "inicio": 9.996,
+    "fim": 10.17
+  },
+  {
+    "palavra": "couples",
+    "inicio": 10.24,
+    "fim": 10.577
+  },
+  {
+    "palavra": "drove",
+    "inicio": 10.623,
+    "fim": 10.902
+  },
+  {
+    "palavra": "past",
+    "inicio": 10.948,
+    "fim": 11.262
+  },
+  {
+    "palavra": "an",
+    "inicio": 11.297,
+    "fim": 11.366
+  },
+  {
+    "palavra": "old",
+    "inicio": 11.447,
+    "fim": 11.68
+  },
+  {
+    "palavra": "West",
+    "inicio": 11.749,
+    "fim": 11.981
+  },
+  {
+    "palavra": "Virginia",
+    "inicio": 12.04,
+    "fim": 12.457
+  },
+  {
+    "palavra": "munitions",
+    "inicio": 12.516,
+    "fim": 12.992
+  },
+  {
+    "palavra": "plant",
+    "inicio": 13.038,
+    "fim": 13.375
+  },
+  {
+    "palavra": "when",
+    "inicio": 13.688,
+    "fim": 13.874
+  },
+  {
+    "palavra": "a",
+    "inicio": 13.909,
+    "fim": 13.932
+  },
+  {
+    "palavra": "dirty-gray",
+    "inicio": 13.99,
+    "fim": 14.547
+  },
+  {
+    "palavra": "figure",
+    "inicio": 14.617,
+    "fim": 14.884
+  },
+  {
+    "palavra": "stepped",
+    "inicio": 14.919,
+    "fim": 15.244
+  },
+  {
+    "palavra": "out.",
+    "inicio": 15.29,
+    "fim": 15.697
+  },
+  {
+    "palavra": "Linda",
+    "inicio": 16.277,
+    "fim": 16.591
+  },
+  {
+    "palavra": "Scarberry",
+    "inicio": 16.637,
+    "fim": 17.148
+  },
+  {
+    "palavra": "slammed",
+    "inicio": 17.218,
+    "fim": 17.589
+  },
+  {
+    "palavra": "the",
+    "inicio": 17.612,
+    "fim": 17.682
+  },
+  {
+    "palavra": "gas",
+    "inicio": 17.717,
+    "fim": 17.937
+  },
+  {
+    "palavra": "pedal",
+    "inicio": 18.007,
+    "fim": 18.251
+  },
+  {
+    "palavra": "to",
+    "inicio": 18.309,
+    "fim": 18.379
+  },
+  {
+    "palavra": "one",
+    "inicio": 18.46,
+    "fim": 18.634
+  },
+  {
+    "palavra": "hundred,",
+    "inicio": 18.68,
+    "fim": 19.191
+  },
+  {
+    "palavra": "but",
+    "inicio": 19.424,
+    "fim": 19.563
+  },
+  {
+    "palavra": "it",
+    "inicio": 19.609,
+    "fim": 19.667
+  },
+  {
+    "palavra": "unfolded",
+    "inicio": 19.725,
+    "fim": 20.236
+  },
+  {
+    "palavra": "its",
+    "inicio": 20.283,
+    "fim": 20.41
+  },
+  {
+    "palavra": "massive",
+    "inicio": 20.48,
+    "fim": 20.863
+  },
+  {
+    "palavra": "white",
+    "inicio": 20.898,
+    "fim": 21.142
+  },
+  {
+    "palavra": "wings",
+    "inicio": 21.188,
+    "fim": 21.56
+  },
+  {
+    "palavra": "and",
+    "inicio": 21.722,
+    "fim": 21.885
+  },
+  {
+    "palavra": "pursued",
+    "inicio": 21.954,
+    "fim": 22.361
+  },
+  {
+    "palavra": "them",
+    "inicio": 22.384,
+    "fim": 22.5
+  },
+  {
+    "palavra": "with",
+    "inicio": 22.547,
+    "fim": 22.674
+  },
+  {
+    "palavra": "a",
+    "inicio": 22.709,
+    "fim": 22.732
+  },
+  {
+    "palavra": "screeching",
+    "inicio": 22.802,
+    "fim": 23.243
+  },
+  {
+    "palavra": "cry.",
+    "inicio": 23.324,
+    "fim": 23.87
+  },
+  {
+    "palavra": "That",
+    "inicio": 24.451,
+    "fim": 24.671
+  },
+  {
+    "palavra": "same",
+    "inicio": 24.741,
+    "fim": 24.985
+  },
+  {
+    "palavra": "night,",
+    "inicio": 25.031,
+    "fim": 25.287
+  },
+  {
+    "palavra": "a",
+    "inicio": 25.31,
+    "fim": 25.345
+  },
+  {
+    "palavra": "contractor",
+    "inicio": 25.414,
+    "fim": 25.925
+  },
+  {
+    "palavra": "living",
+    "inicio": 25.972,
+    "fim": 26.192
+  },
+  {
+    "palavra": "one",
+    "inicio": 26.262,
+    "fim": 26.436
+  },
+  {
+    "palavra": "hundred",
+    "inicio": 26.471,
+    "fim": 26.749
+  },
+  {
+    "palavra": "miles",
+    "inicio": 26.807,
+    "fim": 27.121
+  },
+  {
+    "palavra": "north",
+    "inicio": 27.202,
+    "fim": 27.492
+  },
+  {
+    "palavra": "heard",
+    "inicio": 27.759,
+    "fim": 28.003
+  },
+  {
+    "palavra": "strange",
+    "inicio": 28.061,
+    "fim": 28.467
+  },
+  {
+    "palavra": "buzzing",
+    "inicio": 28.525,
+    "fim": 28.85
+  },
+  {
+    "palavra": "from",
+    "inicio": 28.908,
+    "fim": 29.036
+  },
+  {
+    "palavra": "his",
+    "inicio": 29.083,
+    "fim": 29.175
+  },
+  {
+    "palavra": "television.",
+    "inicio": 29.222,
+    "fim": 29.884
+  },
+  {
+    "palavra": "He",
+    "inicio": 30.302,
+    "fim": 30.418
+  },
+  {
+    "palavra": "aimed",
+    "inicio": 30.487,
+    "fim": 30.72
+  },
+  {
+    "palavra": "a",
+    "inicio": 30.754,
+    "fim": 30.778
+  },
+  {
+    "palavra": "flashlight",
+    "inicio": 30.836,
+    "fim": 31.358
+  },
+  {
+    "palavra": "into",
+    "inicio": 31.393,
+    "fim": 31.544
+  },
+  {
+    "palavra": "a",
+    "inicio": 31.625,
+    "fim": 31.648
+  },
+  {
+    "palavra": "dark",
+    "inicio": 31.706,
+    "fim": 31.973
+  },
+  {
+    "palavra": "field,",
+    "inicio": 32.043,
+    "fim": 32.531
+  },
+  {
+    "palavra": "and",
+    "inicio": 32.624,
+    "fim": 32.751
+  },
+  {
+    "palavra": "two",
+    "inicio": 32.809,
+    "fim": 32.972
+  },
+  {
+    "palavra": "eyes",
+    "inicio": 33.053,
+    "fim": 33.309
+  },
+  {
+    "palavra": "burned",
+    "inicio": 33.378,
+    "fim": 33.692
+  },
+  {
+    "palavra": "back",
+    "inicio": 33.738,
+    "fim": 33.947
+  },
+  {
+    "palavra": "like",
+    "inicio": 34.028,
+    "fim": 34.203
+  },
+  {
+    "palavra": "red",
+    "inicio": 34.272,
+    "fim": 34.446
+  },
+  {
+    "palavra": "bicycle",
+    "inicio": 34.504,
+    "fim": 34.969
+  },
+  {
+    "palavra": "reflectors.",
+    "inicio": 35.015,
+    "fim": 35.735
+  },
+  {
+    "palavra": "He",
+    "inicio": 36.153,
+    "fim": 36.269
+  },
+  {
+    "palavra": "even",
+    "inicio": 36.35,
+    "fim": 36.606
+  },
+  {
+    "palavra": "blamed",
+    "inicio": 36.664,
+    "fim": 36.943
+  },
+  {
+    "palavra": "the",
+    "inicio": 36.966,
+    "fim": 37.035
+  },
+  {
+    "palavra": "creature",
+    "inicio": 37.07,
+    "fim": 37.43
+  },
+  {
+    "palavra": "for",
+    "inicio": 37.465,
+    "fim": 37.558
+  },
+  {
+    "palavra": "the",
+    "inicio": 37.593,
+    "fim": 37.662
+  },
+  {
+    "palavra": "disappearance",
+    "inicio": 37.697,
+    "fim": 38.312
+  },
+  {
+    "palavra": "of",
+    "inicio": 38.336,
+    "fim": 38.394
+  },
+  {
+    "palavra": "his",
+    "inicio": 38.44,
+    "fim": 38.521
+  },
+  {
+    "palavra": "German",
+    "inicio": 38.58,
+    "fim": 38.916
+  },
+  {
+    "palavra": "Shepherd.",
+    "inicio": 38.974,
+    "fim": 39.532
+  },
+  {
+    "palavra": "For",
+    "inicio": 40.019,
+    "fim": 40.182
+  },
+  {
+    "palavra": "a",
+    "inicio": 40.228,
+    "fim": 40.251
+  },
+  {
+    "palavra": "full",
+    "inicio": 40.309,
+    "fim": 40.518
+  },
+  {
+    "palavra": "year,",
+    "inicio": 40.6,
+    "fim": 40.96
+  },
+  {
+    "palavra": "terrifying",
+    "inicio": 41.053,
+    "fim": 41.645
+  },
+  {
+    "palavra": "reports",
+    "inicio": 41.715,
+    "fim": 42.133
+  },
+  {
+    "palavra": "multiplied",
+    "inicio": 42.202,
+    "fim": 42.76
+  },
+  {
+    "palavra": "around",
+    "inicio": 42.794,
+    "fim": 43.05
+  },
+  {
+    "palavra": "town,",
+    "inicio": 43.108,
+    "fim": 43.607
+  },
+  {
+    "palavra": "but",
+    "inicio": 43.921,
+    "fim": 44.071
+  },
+  {
+    "palavra": "experts",
+    "inicio": 44.13,
+    "fim": 44.571
+  },
+  {
+    "palavra": "insisted",
+    "inicio": 44.617,
+    "fim": 45.14
+  },
+  {
+    "palavra": "it",
+    "inicio": 45.209,
+    "fim": 45.291
+  },
+  {
+    "palavra": "was",
+    "inicio": 45.325,
+    "fim": 45.418
+  },
+  {
+    "palavra": "just",
+    "inicio": 45.465,
+    "fim": 45.627
+  },
+  {
+    "palavra": "a",
+    "inicio": 45.662,
+    "fim": 45.697
+  },
+  {
+    "palavra": "wandering",
+    "inicio": 45.767,
+    "fim": 46.231
+  },
+  {
+    "palavra": "sandhill",
+    "inicio": 46.312,
+    "fim": 46.788
+  },
+  {
+    "palavra": "crane.",
+    "inicio": 46.869,
+    "fim": 47.45
+  },
+  {
+    "palavra": "Then",
+    "inicio": 48.112,
+    "fim": 48.344
+  },
+  {
+    "palavra": "came",
+    "inicio": 48.425,
+    "fim": 48.692
+  },
+  {
+    "palavra": "December",
+    "inicio": 48.739,
+    "fim": 49.122
+  },
+  {
+    "palavra": "fifteenth,",
+    "inicio": 49.18,
+    "fim": 49.795
+  },
+  {
+    "palavra": "nineteen",
+    "inicio": 49.911,
+    "fim": 50.283
+  },
+  {
+    "palavra": "sixty-seven.",
+    "inicio": 50.341,
+    "fim": 51.27
+  },
+  {
+    "palavra": "That",
+    "inicio": 51.688,
+    "fim": 51.92
+  },
+  {
+    "palavra": "afternoon,",
+    "inicio": 51.966,
+    "fim": 52.628
+  },
+  {
+    "palavra": "a",
+    "inicio": 52.686,
+    "fim": 52.767
+  },
+  {
+    "palavra": "witness",
+    "inicio": 52.837,
+    "fim": 53.174
+  },
+  {
+    "palavra": "spotted",
+    "inicio": 53.197,
+    "fim": 53.568
+  },
+  {
+    "palavra": "the",
+    "inicio": 53.615,
+    "fim": 53.685
+  },
+  {
+    "palavra": "seven-foot",
+    "inicio": 53.731,
+    "fim": 54.242
+  },
+  {
+    "palavra": "creature",
+    "inicio": 54.3,
+    "fim": 54.706
+  },
+  {
+    "palavra": "near",
+    "inicio": 54.787,
+    "fim": 55.008
+  },
+  {
+    "palavra": "the",
+    "inicio": 55.066,
+    "fim": 55.136
+  },
+  {
+    "palavra": "Silver",
+    "inicio": 55.183,
+    "fim": 55.473
+  },
+  {
+    "palavra": "Bridge.",
+    "inicio": 55.531,
+    "fim": 56.053
+  },
+  {
+    "palavra": "Hours",
+    "inicio": 56.471,
+    "fim": 56.796
+  },
+  {
+    "palavra": "later,",
+    "inicio": 56.854,
+    "fim": 57.261
+  },
+  {
+    "palavra": "the",
+    "inicio": 57.331,
+    "fim": 57.423
+  },
+  {
+    "palavra": "steel",
+    "inicio": 57.481,
+    "fim": 57.772
+  },
+  {
+    "palavra": "bridge",
+    "inicio": 57.841,
+    "fim": 58.132
+  },
+  {
+    "palavra": "collapsed,",
+    "inicio": 58.178,
+    "fim": 58.77
+  },
+  {
+    "palavra": "killing",
+    "inicio": 58.863,
+    "fim": 59.153
+  },
+  {
+    "palavra": "forty-six",
+    "inicio": 59.235,
+    "fim": 59.827
+  },
+  {
+    "palavra": "people.",
+    "inicio": 59.885,
+    "fim": 60.372
+  },
+  {
+    "palavra": "After",
+    "inicio": 60.686,
+    "fim": 60.988
+  },
+  {
+    "palavra": "that",
+    "inicio": 61.034,
+    "fim": 61.173
+  },
+  {
+    "palavra": "tragedy,",
+    "inicio": 61.22,
+    "fim": 61.824
+  },
+  {
+    "palavra": "newspaper",
+    "inicio": 61.963,
+    "fim": 62.439
+  },
+  {
+    "palavra": "reports",
+    "inicio": 62.497,
+    "fim": 62.88
+  },
+  {
+    "palavra": "of",
+    "inicio": 62.915,
+    "fim": 62.961
+  },
+  {
+    "palavra": "the",
+    "inicio": 63.008,
+    "fim": 63.077
+  },
+  {
+    "palavra": "creature",
+    "inicio": 63.124,
+    "fim": 63.461
+  },
+  {
+    "palavra": "came",
+    "inicio": 63.507,
+    "fim": 63.728
+  },
+  {
+    "palavra": "to",
+    "inicio": 63.762,
+    "fim": 63.832
+  },
+  {
+    "palavra": "an",
+    "inicio": 63.902,
+    "fim": 63.96
+  },
+  {
+    "palavra": "end.",
+    "inicio": 64.018,
+    "fim": 64.424
+  },
+  {
+    "palavra": "Was",
+    "inicio": 64.842,
+    "fim": 65.005
+  },
+  {
+    "palavra": "the",
+    "inicio": 65.051,
+    "fim": 65.121
+  },
+  {
+    "palavra": "Mothman",
+    "inicio": 65.167,
+    "fim": 65.643
+  },
+  {
+    "palavra": "trying",
+    "inicio": 65.701,
+    "fim": 65.933
+  },
+  {
+    "palavra": "to",
+    "inicio": 65.98,
+    "fim": 66.038
+  },
+  {
+    "palavra": "warn",
+    "inicio": 66.108,
+    "fim": 66.363
+  },
+  {
+    "palavra": "them",
+    "inicio": 66.398,
+    "fim": 66.514
+  },
+  {
+    "palavra": "of",
+    "inicio": 66.56,
+    "fim": 66.618
+  },
+  {
+    "palavra": "catastrophe?",
+    "inicio": 66.677,
+    "fim": 67.489
+  },
+  {
+    "palavra": "Or",
+    "inicio": 67.849,
+    "fim": 67.977
+  },
+  {
+    "palavra": "did",
+    "inicio": 68.023,
+    "fim": 68.139
+  },
+  {
+    "palavra": "it",
+    "inicio": 68.186,
+    "fim": 68.244
+  },
+  {
+    "palavra": "bring",
+    "inicio": 68.279,
+    "fim": 68.476
+  },
+  {
+    "palavra": "the",
+    "inicio": 68.523,
+    "fim": 68.592
+  },
+  {
+    "palavra": "disaster",
+    "inicio": 68.639,
+    "fim": 69.126
+  },
+  {
+    "palavra": "with",
+    "inicio": 69.173,
+    "fim": 69.335
+  },
+  {
+    "palavra": "it?",
+    "inicio": 69.382,
+    "fim": 69.625
+  }
+]

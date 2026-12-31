@@ -39,5 +39,19 @@
       "titulo": "Mothman",
       "url": "https://en.wikipedia.org/wiki/Mothman"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-31",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-31 14:56:48"
+  },
+  "voz": "elevenlabs",
+  "creditos_imagens": [],
+  "imagens_ia": 16,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261230T054557Z_en.mp4",
+  "duracao_seg": 70.2
 }

@@ -1,3 +1,15 @@
 {
-  "data": "2026-12-31"
+  "data": "2026-12-31",
+  "pt": {
+    "script": "20261230T054452Z_pt",
+    "titulo": "O código de 3.000 anos que ninguém consegue ler",
+    "aprovacao": "automatica",
+    "posts": {}
+  },
+  "en": {
+    "script": "20261230T054557Z_en",
+    "titulo": "The 1967 Bridge Disaster and the Red-Eyed Creature",
+    "aprovacao": "automatica",
+    "posts": {}
+  }
 }

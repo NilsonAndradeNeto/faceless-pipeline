@@ -40,5 +40,27 @@
       "titulo": "Disco de Festo",
       "url": "https://pt.wikipedia.org/wiki/Disco_de_Festo"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2026-12-31",
+  "producao": {
+    "etapa": "pronto",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 1.0,
+    "atualizado": "2026-12-31 14:51:25"
+  },
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Discos Phaitos Umzeichnung.png — D. Herdemerten, Derivat-Arbeit Perhelion. (CC BY-SA 3.0 de)",
+    "Marine ritual triton. Phaistos, 3600–3000 BC, AMH, 144493.jpg — Zde (CC BY-SA 4.0)",
+    "Phaistos 01.jpg — Olaf Tausch (CC BY-SA 3.0)",
+    "Phaistos Disc — Side A.jpg — Gleb Simonov (Public domain)",
+    "Phaistos Disc — Side B.jpg — Gleb Simonov (Public domain)",
+    "PhaistosDiskTranscribed.png — ? (PD)",
+    "Δίσκος της Φαιστού πλευρά B 6381.JPG — C messier (CC BY-SA 4.0)"
+  ],
+  "imagens_ia": 6,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261230T054452Z_pt.mp4",
+  "duracao_seg": 64.9
 }
