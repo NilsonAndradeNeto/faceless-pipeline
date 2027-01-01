@@ -1,56 +1,3 @@
-22:37:18 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
-22:37:22 [broll] INFO: Cena  1 (3.3s): ia        Se você falasse qualquer coisa além de pedir sua comida,
-22:37:26 [broll] INFO: Cena  2 (2.8s): ia        seria executado no mesmo instante.
-22:37:29 [broll] INFO: Cena  3 (5.3s): ia        Em julho de 1669, o rei da França assinou uma ordem secreta
-22:37:38 [broll] INFO: Cena  4 (2.4s): ia        para apagar um prisioneiro do mundo.
-22:37:38 [broll] INFO: Limite de download, aguardando 10s
-22:37:48 [broll] INFO: Limite de download, aguardando 10s
-22:37:58 [broll] INFO: Limite de download, aguardando 10s
-22:38:08 [broll] INFO: Limite de download, aguardando 10s
-22:38:19 [broll] WARNING: Cena 5: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/2/28/Citadelle_de_), tentando a próxima
-22:38:28 [broll] INFO: Cena  5 (4.3s): ia        Trancado na fortaleza de Pignerol sob a guarda de Saint-Mars
-22:38:39 [broll] INFO: Cena  6 (4.3s): ia        ele vivia atrás de portas duplas contra ouvidos curiosos.
-22:38:49 [broll] INFO: Cena  7 (3.6s): ia        Mas esse cárcere guardava uma contradição bizarra:
-22:38:59 [broll] INFO: Cena  8 (4.8s): ia        o homem mais secreto do reino trabalhava servindo outros pre
-22:39:09 [broll] INFO: Cena  9 (4.0s): ia        Nas poucas saídas, cobriam sua cabeça com veludo negro.
-22:39:10 [broll] INFO: Cena 10 (5.4s): wikimedia Com o tempo, a lenda transformou o pano em ferro, dizendo at
-22:39:17 [broll] INFO: Cena 11 (5.9s): ia        de Luís Catorze. Só que as cartas oficiais revelam algo muit
-22:39:26 [broll] INFO: Cena 12 (5.2s): ia        Ele foi preso sob o nome de Eustache Dauger e classificado a
-22:39:26 [broll] INFO: Limite de download, aguardando 10s
-22:39:36 [broll] INFO: Limite de download, aguardando 10s
-22:39:46 [broll] INFO: Limite de download, aguardando 10s
-22:39:56 [broll] INFO: Limite de download, aguardando 10s
-22:40:06 [broll] WARNING: Cena 13: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Lerins-iron_m), tentando a próxima
-22:40:13 [broll] INFO: Cena 13 (5.5s): ia        valet. Ele foi trancado por trinta e quatro anos na escuridã
-22:40:13 [broll] INFO: Limite de download, aguardando 10s
-22:40:23 [broll] INFO: Limite de download, aguardando 60s
-22:41:23 [broll] INFO: Limite de download, aguardando 60s
-22:42:23 [broll] INFO: Limite de download, aguardando 60s
-22:43:23 [broll] WARNING: Cena 14: erro numa fonte (429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead ), tentando a próxima
-22:43:31 [broll] INFO: Cena 14 (5.3s): ia        e pelo que viu. Esse segredo afundou no túmulo na Bastilha s
-22:43:38 [broll] WARNING: @cf/black-forest-labs/flux-2-klein-4b falhou (500): {"errors":[{"message":"AiError: AiError: Output moderation failed: the moderation service is unavailable. (9dc9eeff-063f-463a-880f-bced59ce95e8)","cod
-22:43:43 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-22:43:43 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-22:43:43 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-22:43:43 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-22:43:43 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
-22:43:43 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
-22:43:43 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-07:07:05 [ciclo] INFO: — ciclo 06/12 07:07 —
-07:07:05 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
-07:07:05 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-07:07:05 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-07:07:05 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-07:07:05 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-07:07:05 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
-07:07:05 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
-07:07:05 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-16:08:02 [ciclo] INFO: — ciclo 06/12 16:08 —
-16:08:02 [ciclo] INFO: Aprovado automaticamente: O mistério do garoto que surgiu do nada em 1828
-16:08:02 [ciclo] INFO: Vídeo PT de hoje: O mistério do garoto que surgiu do nada em 1828
-16:08:02 [ciclo] INFO: Aprovado automaticamente: The 34-Year Secret King Louis XIV Tried to Erase
-16:08:02 [ciclo] INFO: Vídeo EN de hoje: The 34-Year Secret King Louis XIV Tried to Erase
-16:08:02 [produzir] INFO: ▶ Produzindo: O mistério do garoto que surgiu do nada em 1828
 16:08:02 [tts] INFO: ElevenLabs: voz George, 1009 caracteres (restam 5756)
 16:08:09 [tts] INFO: Narração pronta (elevenlabs): 72.0s, 178 palavras
 16:08:09 [visual_planner] INFO: 9 imagens reais disponíveis nos artigos-fonte
@@ -3998,3 +3945,56 @@ Traceback (most recent call last):
   File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
     raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
 json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+03:07:09 [ciclo] INFO: — ciclo 01/01 03:07 —
+03:07:09 [ciclo] INFO: Fila PT vazia — gerando roteiro
+03:07:09 [researcher] INFO: Tema escolhido (pt): O caso de Hinterkaifeck, o crime sem solução da Baviera
+03:07:09 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+03:07:09 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 166→153 tokens, US$0.0000, 0.8s
+03:07:11 [researcher] INFO: Fontes: Hinterkaifeck murders (en), Hinterkaifeck (pt)
+03:07:11 [scriptwriter] INFO: Escrevendo roteiro: O caso de Hinterkaifeck, o crime sem solução da Baviera
+03:07:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:07:50 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5494→415 tokens, US$0.0000, 39.3s
+03:07:50 [scriptwriter] INFO: Editando para retenção...
+03:07:54 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:07:54 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:08:14 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:08:14 [llm] INFO: gemini/gemini-3-flash-preview [critica] 513→349 tokens, US$0.0000, 20.5s
+03:08:14 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 7, 'viradas': 8, 'climax': 7, 'final': 7}
+03:08:14 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+03:08:55 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:08:55 [llm] INFO: gemini/gemini-3.5-flash [provas] 5401→1115 tokens, US$0.0000, 40.4s
+03:08:55 [scriptwriter] INFO: Checagem 1: 15 frases, 1 com problema, 0 para conferir
+03:08:55 [scriptwriter] INFO: Corrigindo:
+- "Por quatro dias, a fumaça continuou saindo da chaminé." → contradiz: As fontes indicam que a fumaça foi vista durante o final de semana e que o assassino permaneceu na fazenda por três dias, não quatro.
+03:10:25 [llm] INFO: gemini/gemini-3.5-flash travou, trocando para gemini-3-flash-preview
+03:10:33 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:10:33 [llm] INFO: gemini/gemini-3-flash-preview [correcao] 5272→299 tokens, US$0.0000, 8.2s
+03:10:50 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:10:50 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:10:59 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:10:59 [llm] INFO: gemini/gemini-3-flash-preview [provas] 5403→1105 tokens, US$0.0000, 9.4s
+03:10:59 [scriptwriter] INFO: Checagem 2: 15 frases, 0 com problema, 1 para conferir
+03:10:59 [scriptwriter] INFO: Roteiro salvo: 183 palavras, 1099 caracteres, confiança media
+03:10:59 [ciclo] INFO: Fila EN vazia — gerando roteiro
+03:10:59 [researcher] INFO: Tema escolhido (en): The Lake Bodom murders in Finland
+03:11:00 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+03:11:00 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 158→222 tokens, US$0.0000, 0.6s
+03:11:00 [researcher] INFO: Fontes: Lake Bodom murders (en)
+03:11:00 [scriptwriter] INFO: Escrevendo roteiro: The Lake Bodom murders in Finland
+03:12:09 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:12:09 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:12:24 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:12:24 [llm] INFO: gemini/gemini-3-flash-preview [roteiro] 3000→341 tokens, US$0.0000, 15.7s
+03:12:24 [scriptwriter] INFO: Editando para retenção...
+03:12:28 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:12:28 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:12:38 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:12:38 [llm] INFO: gemini/gemini-3-flash-preview [critica] 487→303 tokens, US$0.0000, 9.4s
+03:12:38 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 7, 'ritmo': 6, 'viradas': 7, 'climax': 6, 'final': 7}
+03:12:38 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
+03:14:02 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+03:14:02 [llm] INFO: gemini/gemini-3.5-flash no limite, trocando para gemini-3-flash-preview
+03:14:12 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+03:14:12 [llm] INFO: gemini/gemini-3-flash-preview [provas] 2862→983 tokens, US$0.0000, 9.4s
+03:14:12 [scriptwriter] INFO: Checagem 1: 14 frases, 0 com problema, 0 para conferir
+03:14:12 [scriptwriter] INFO: Roteiro salvo: 188 palavras, 1096 caracteres, confiança alta
