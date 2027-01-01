@@ -1,0 +1,917 @@
+[
+  {
+    "palavra": "Imagine",
+    "inicio": 0.046,
+    "fim": 0.499
+  },
+  {
+    "palavra": "encontrar",
+    "inicio": 0.522,
+    "fim": 0.975
+  },
+  {
+    "palavra": "pegadas",
+    "inicio": 1.022,
+    "fim": 1.521
+  },
+  {
+    "palavra": "na",
+    "inicio": 1.567,
+    "fim": 1.637
+  },
+  {
+    "palavra": "neve",
+    "inicio": 1.718,
+    "fim": 2.09
+  },
+  {
+    "palavra": "que",
+    "inicio": 2.229,
+    "fim": 2.322
+  },
+  {
+    "palavra": "levam",
+    "inicio": 2.368,
+    "fim": 2.601
+  },
+  {
+    "palavra": "direto",
+    "inicio": 2.659,
+    "fim": 3.03
+  },
+  {
+    "palavra": "para",
+    "inicio": 3.077,
+    "fim": 3.251
+  },
+  {
+    "palavra": "sua",
+    "inicio": 3.297,
+    "fim": 3.483
+  },
+  {
+    "palavra": "casa,",
+    "inicio": 3.541,
+    "fim": 4.052
+  },
+  {
+    "palavra": "mas",
+    "inicio": 4.168,
+    "fim": 4.319
+  },
+  {
+    "palavra": "nenhuma",
+    "inicio": 4.377,
+    "fim": 4.702
+  },
+  {
+    "palavra": "delas",
+    "inicio": 4.748,
+    "fim": 5.062
+  },
+  {
+    "palavra": "sai.",
+    "inicio": 5.097,
+    "fim": 5.561
+  },
+  {
+    "palavra": "O",
+    "inicio": 6.049,
+    "fim": 6.118
+  },
+  {
+    "palavra": "fazendeiro",
+    "inicio": 6.211,
+    "fim": 6.734
+  },
+  {
+    "palavra": "Andreas",
+    "inicio": 6.769,
+    "fim": 7.279
+  },
+  {
+    "palavra": "viu",
+    "inicio": 7.396,
+    "fim": 7.616
+  },
+  {
+    "palavra": "os",
+    "inicio": 7.639,
+    "fim": 7.721
+  },
+  {
+    "palavra": "rastros,",
+    "inicio": 7.802,
+    "fim": 8.533
+  },
+  {
+    "palavra": "sem",
+    "inicio": 8.696,
+    "fim": 8.87
+  },
+  {
+    "palavra": "saber",
+    "inicio": 8.928,
+    "fim": 9.276
+  },
+  {
+    "palavra": "que",
+    "inicio": 9.334,
+    "fim": 9.404
+  },
+  {
+    "palavra": "o",
+    "inicio": 9.439,
+    "fim": 9.462
+  },
+  {
+    "palavra": "perigo",
+    "inicio": 9.497,
+    "fim": 9.822
+  },
+  {
+    "palavra": "já",
+    "inicio": 9.868,
+    "fim": 9.95
+  },
+  {
+    "palavra": "dormia",
+    "inicio": 10.008,
+    "fim": 10.403
+  },
+  {
+    "palavra": "no",
+    "inicio": 10.437,
+    "fim": 10.519
+  },
+  {
+    "palavra": "seu",
+    "inicio": 10.565,
+    "fim": 10.704
+  },
+  {
+    "palavra": "sótão.",
+    "inicio": 10.762,
+    "fim": 11.308
+  },
+  {
+    "palavra": "Naquela",
+    "inicio": 11.889,
+    "fim": 12.283
+  },
+  {
+    "palavra": "sexta-feira,",
+    "inicio": 12.33,
+    "fim": 13.119
+  },
+  {
+    "palavra": "a",
+    "inicio": 13.212,
+    "fim": 13.282
+  },
+  {
+    "palavra": "empregada",
+    "inicio": 13.317,
+    "fim": 13.886
+  },
+  {
+    "palavra": "Maria",
+    "inicio": 13.932,
+    "fim": 14.234
+  },
+  {
+    "palavra": "Baumgartner",
+    "inicio": 14.28,
+    "fim": 15.082
+  },
+  {
+    "palavra": "tinha",
+    "inicio": 15.244,
+    "fim": 15.534
+  },
+  {
+    "palavra": "acabado",
+    "inicio": 15.569,
+    "fim": 16.069
+  },
+  {
+    "palavra": "de",
+    "inicio": 16.127,
+    "fim": 16.185
+  },
+  {
+    "palavra": "chegar",
+    "inicio": 16.231,
+    "fim": 16.603
+  },
+  {
+    "palavra": "quando",
+    "inicio": 16.672,
+    "fim": 16.916
+  },
+  {
+    "palavra": "o",
+    "inicio": 16.939,
+    "fim": 16.997
+  },
+  {
+    "palavra": "horror",
+    "inicio": 17.09,
+    "fim": 17.392
+  },
+  {
+    "palavra": "começou.",
+    "inicio": 17.438,
+    "fim": 18.112
+  },
+  {
+    "palavra": "Quatro",
+    "inicio": 18.599,
+    "fim": 18.994
+  },
+  {
+    "palavra": "pessoas",
+    "inicio": 19.029,
+    "fim": 19.517
+  },
+  {
+    "palavra": "foram",
+    "inicio": 19.575,
+    "fim": 19.819
+  },
+  {
+    "palavra": "atraídas",
+    "inicio": 19.877,
+    "fim": 20.387
+  },
+  {
+    "palavra": "ao",
+    "inicio": 20.445,
+    "fim": 20.515
+  },
+  {
+    "palavra": "celeiro,",
+    "inicio": 20.538,
+    "fim": 21.154
+  },
+  {
+    "palavra": "uma",
+    "inicio": 21.316,
+    "fim": 21.548
+  },
+  {
+    "palavra": "por",
+    "inicio": 21.583,
+    "fim": 21.723
+  },
+  {
+    "palavra": "uma,",
+    "inicio": 21.781,
+    "fim": 22.106
+  },
+  {
+    "palavra": "e",
+    "inicio": 22.187,
+    "fim": 22.303
+  },
+  {
+    "palavra": "executadas",
+    "inicio": 22.361,
+    "fim": 23.023
+  },
+  {
+    "palavra": "com",
+    "inicio": 23.081,
+    "fim": 23.197
+  },
+  {
+    "palavra": "golpes",
+    "inicio": 23.255,
+    "fim": 23.592
+  },
+  {
+    "palavra": "secos",
+    "inicio": 23.627,
+    "fim": 23.963
+  },
+  {
+    "palavra": "de",
+    "inicio": 24.021,
+    "fim": 24.068
+  },
+  {
+    "palavra": "enxada.",
+    "inicio": 24.114,
+    "fim": 24.834
+  },
+  {
+    "palavra": "Depois,",
+    "inicio": 25.148,
+    "fim": 25.705
+  },
+  {
+    "palavra": "o",
+    "inicio": 25.798,
+    "fim": 25.867
+  },
+  {
+    "palavra": "monstro",
+    "inicio": 25.937,
+    "fim": 26.297
+  },
+  {
+    "palavra": "caminhou",
+    "inicio": 26.332,
+    "fim": 26.703
+  },
+  {
+    "palavra": "até",
+    "inicio": 26.761,
+    "fim": 26.912
+  },
+  {
+    "palavra": "a",
+    "inicio": 26.947,
+    "fim": 26.97
+  },
+  {
+    "palavra": "casa.",
+    "inicio": 27.028,
+    "fim": 27.539
+  },
+  {
+    "palavra": "Maria",
+    "inicio": 27.771,
+    "fim": 28.096
+  },
+  {
+    "palavra": "foi",
+    "inicio": 28.154,
+    "fim": 28.282
+  },
+  {
+    "palavra": "morta",
+    "inicio": 28.329,
+    "fim": 28.63
+  },
+  {
+    "palavra": "na",
+    "inicio": 28.677,
+    "fim": 28.747
+  },
+  {
+    "palavra": "cama.",
+    "inicio": 28.816,
+    "fim": 29.327
+  },
+  {
+    "palavra": "O",
+    "inicio": 29.745,
+    "fim": 29.815
+  },
+  {
+    "palavra": "pequeno",
+    "inicio": 29.908,
+    "fim": 30.244
+  },
+  {
+    "palavra": "Josef,",
+    "inicio": 30.302,
+    "fim": 30.709
+  },
+  {
+    "palavra": "de",
+    "inicio": 30.79,
+    "fim": 30.883
+  },
+  {
+    "palavra": "apenas",
+    "inicio": 30.929,
+    "fim": 31.278
+  },
+  {
+    "palavra": "dois",
+    "inicio": 31.336,
+    "fim": 31.568
+  },
+  {
+    "palavra": "anos,",
+    "inicio": 31.661,
+    "fim": 32.056
+  },
+  {
+    "palavra": "foi",
+    "inicio": 32.172,
+    "fim": 32.357
+  },
+  {
+    "palavra": "silenciado",
+    "inicio": 32.381,
+    "fim": 33.124
+  },
+  {
+    "palavra": "no",
+    "inicio": 33.182,
+    "fim": 33.251
+  },
+  {
+    "palavra": "berço.",
+    "inicio": 33.309,
+    "fim": 33.902
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 34.482,
+    "fim": 34.656
+  },
+  {
+    "palavra": "o",
+    "inicio": 34.714,
+    "fim": 34.738
+  },
+  {
+    "palavra": "verdadeiro",
+    "inicio": 34.784,
+    "fim": 35.318
+  },
+  {
+    "palavra": "pesadelo",
+    "inicio": 35.353,
+    "fim": 36.003
+  },
+  {
+    "palavra": "começou",
+    "inicio": 36.119,
+    "fim": 36.607
+  },
+  {
+    "palavra": "após",
+    "inicio": 36.653,
+    "fim": 36.92
+  },
+  {
+    "palavra": "as",
+    "inicio": 36.99,
+    "fim": 37.083
+  },
+  {
+    "palavra": "mortes.",
+    "inicio": 37.152,
+    "fim": 37.837
+  },
+  {
+    "palavra": "Durante",
+    "inicio": 38.255,
+    "fim": 38.627
+  },
+  {
+    "palavra": "o",
+    "inicio": 38.65,
+    "fim": 38.673
+  },
+  {
+    "palavra": "final",
+    "inicio": 38.72,
+    "fim": 38.987
+  },
+  {
+    "palavra": "de",
+    "inicio": 39.033,
+    "fim": 39.103
+  },
+  {
+    "palavra": "semana,",
+    "inicio": 39.149,
+    "fim": 39.741
+  },
+  {
+    "palavra": "a",
+    "inicio": 39.858,
+    "fim": 39.916
+  },
+  {
+    "palavra": "fumaça",
+    "inicio": 39.985,
+    "fim": 40.415
+  },
+  {
+    "palavra": "continuou",
+    "inicio": 40.461,
+    "fim": 40.914
+  },
+  {
+    "palavra": "saindo",
+    "inicio": 40.984,
+    "fim": 41.355
+  },
+  {
+    "palavra": "da",
+    "inicio": 41.402,
+    "fim": 41.483
+  },
+  {
+    "palavra": "chaminé.",
+    "inicio": 41.529,
+    "fim": 42.156
+  },
+  {
+    "palavra": "Vizinhos",
+    "inicio": 42.737,
+    "fim": 43.248
+  },
+  {
+    "palavra": "achavam",
+    "inicio": 43.317,
+    "fim": 43.677
+  },
+  {
+    "palavra": "que",
+    "inicio": 43.724,
+    "fim": 43.805
+  },
+  {
+    "palavra": "a",
+    "inicio": 43.84,
+    "fim": 43.863
+  },
+  {
+    "palavra": "vida",
+    "inicio": 43.909,
+    "fim": 44.165
+  },
+  {
+    "palavra": "seguia",
+    "inicio": 44.211,
+    "fim": 44.525
+  },
+  {
+    "palavra": "normal,",
+    "inicio": 44.571,
+    "fim": 45.175
+  },
+  {
+    "palavra": "enquanto",
+    "inicio": 45.337,
+    "fim": 45.767
+  },
+  {
+    "palavra": "o",
+    "inicio": 45.79,
+    "fim": 45.813
+  },
+  {
+    "palavra": "assassino",
+    "inicio": 45.883,
+    "fim": 46.522
+  },
+  {
+    "palavra": "morava",
+    "inicio": 46.638,
+    "fim": 47.067
+  },
+  {
+    "palavra": "tranquilamente",
+    "inicio": 47.125,
+    "fim": 47.938
+  },
+  {
+    "palavra": "com",
+    "inicio": 47.996,
+    "fim": 48.112
+  },
+  {
+    "palavra": "os",
+    "inicio": 48.159,
+    "fim": 48.205
+  },
+  {
+    "palavra": "seis",
+    "inicio": 48.24,
+    "fim": 48.437
+  },
+  {
+    "palavra": "cadáveres.",
+    "inicio": 48.484,
+    "fim": 49.262
+  },
+  {
+    "palavra": "Ele",
+    "inicio": 49.622,
+    "fim": 49.854
+  },
+  {
+    "palavra": "comeu",
+    "inicio": 49.9,
+    "fim": 50.214
+  },
+  {
+    "palavra": "o",
+    "inicio": 50.26,
+    "fim": 50.283
+  },
+  {
+    "palavra": "pão",
+    "inicio": 50.341,
+    "fim": 50.504
+  },
+  {
+    "palavra": "da",
+    "inicio": 50.539,
+    "fim": 50.608
+  },
+  {
+    "palavra": "cozinha,",
+    "inicio": 50.667,
+    "fim": 51.317
+  },
+  {
+    "palavra": "preparou",
+    "inicio": 51.398,
+    "fim": 51.886
+  },
+  {
+    "palavra": "carne",
+    "inicio": 51.955,
+    "fim": 52.35
+  },
+  {
+    "palavra": "da",
+    "inicio": 52.408,
+    "fim": 52.478
+  },
+  {
+    "palavra": "despensa",
+    "inicio": 52.536,
+    "fim": 53.128
+  },
+  {
+    "palavra": "e,",
+    "inicio": 53.267,
+    "fim": 53.43
+  },
+  {
+    "palavra": "bizarramente,",
+    "inicio": 53.453,
+    "fim": 54.208
+  },
+  {
+    "palavra": "alimentou",
+    "inicio": 54.254,
+    "fim": 54.788
+  },
+  {
+    "palavra": "o",
+    "inicio": 54.835,
+    "fim": 54.858
+  },
+  {
+    "palavra": "gado",
+    "inicio": 54.927,
+    "fim": 55.252
+  },
+  {
+    "palavra": "todos",
+    "inicio": 55.345,
+    "fim": 55.659
+  },
+  {
+    "palavra": "os",
+    "inicio": 55.717,
+    "fim": 55.81
+  },
+  {
+    "palavra": "dias.",
+    "inicio": 55.868,
+    "fim": 56.425
+  },
+  {
+    "palavra": "No",
+    "inicio": 56.843,
+    "fim": 57.006
+  },
+  {
+    "palavra": "celeiro,",
+    "inicio": 57.04,
+    "fim": 57.586
+  },
+  {
+    "palavra": "a",
+    "inicio": 57.633,
+    "fim": 57.691
+  },
+  {
+    "palavra": "pequena",
+    "inicio": 57.749,
+    "fim": 58.085
+  },
+  {
+    "palavra": "Cäzilia",
+    "inicio": 58.132,
+    "fim": 58.619
+  },
+  {
+    "palavra": "não",
+    "inicio": 58.677,
+    "fim": 58.817
+  },
+  {
+    "palavra": "morreu",
+    "inicio": 58.84,
+    "fim": 59.153
+  },
+  {
+    "palavra": "de",
+    "inicio": 59.188,
+    "fim": 59.258
+  },
+  {
+    "palavra": "imediato;",
+    "inicio": 59.304,
+    "fim": 60.094
+  },
+  {
+    "palavra": "ela",
+    "inicio": 60.454,
+    "fim": 60.663
+  },
+  {
+    "palavra": "agonizou",
+    "inicio": 60.686,
+    "fim": 61.174
+  },
+  {
+    "palavra": "por",
+    "inicio": 61.22,
+    "fim": 61.359
+  },
+  {
+    "palavra": "horas,",
+    "inicio": 61.394,
+    "fim": 61.917
+  },
+  {
+    "palavra": "arrancando",
+    "inicio": 62.056,
+    "fim": 62.637
+  },
+  {
+    "palavra": "o",
+    "inicio": 62.66,
+    "fim": 62.683
+  },
+  {
+    "palavra": "próprio",
+    "inicio": 62.741,
+    "fim": 63.078
+  },
+  {
+    "palavra": "cabelo",
+    "inicio": 63.113,
+    "fim": 63.496
+  },
+  {
+    "palavra": "na",
+    "inicio": 63.542,
+    "fim": 63.624
+  },
+  {
+    "palavra": "palha.",
+    "inicio": 63.682,
+    "fim": 64.262
+  },
+  {
+    "palavra": "No",
+    "inicio": 64.924,
+    "fim": 65.052
+  },
+  {
+    "palavra": "final,",
+    "inicio": 65.098,
+    "fim": 65.539
+  },
+  {
+    "palavra": "fortunas",
+    "inicio": 65.655,
+    "fim": 66.166
+  },
+  {
+    "palavra": "em",
+    "inicio": 66.236,
+    "fim": 66.294
+  },
+  {
+    "palavra": "dinheiro",
+    "inicio": 66.34,
+    "fim": 66.723
+  },
+  {
+    "palavra": "foram",
+    "inicio": 66.77,
+    "fim": 66.967
+  },
+  {
+    "palavra": "encontradas",
+    "inicio": 67.025,
+    "fim": 67.664
+  },
+  {
+    "palavra": "intocadas.",
+    "inicio": 67.722,
+    "fim": 68.604
+  },
+  {
+    "palavra": "Se",
+    "inicio": 69.022,
+    "fim": 69.15
+  },
+  {
+    "palavra": "o",
+    "inicio": 69.185,
+    "fim": 69.208
+  },
+  {
+    "palavra": "motivo",
+    "inicio": 69.231,
+    "fim": 69.649
+  },
+  {
+    "palavra": "não",
+    "inicio": 69.684,
+    "fim": 69.8
+  },
+  {
+    "palavra": "era",
+    "inicio": 69.835,
+    "fim": 69.997
+  },
+  {
+    "palavra": "roubo,",
+    "inicio": 70.055,
+    "fim": 70.566
+  },
+  {
+    "palavra": "o",
+    "inicio": 70.648,
+    "fim": 70.706
+  },
+  {
+    "palavra": "que",
+    "inicio": 70.764,
+    "fim": 70.845
+  },
+  {
+    "palavra": "segurou",
+    "inicio": 70.915,
+    "fim": 71.309
+  },
+  {
+    "palavra": "esse",
+    "inicio": 71.367,
+    "fim": 71.507
+  },
+  {
+    "palavra": "monstro",
+    "inicio": 71.576,
+    "fim": 71.936
+  },
+  {
+    "palavra": "lá?",
+    "inicio": 71.983,
+    "fim": 72.319
+  },
+  {
+    "palavra": "Você",
+    "inicio": 72.737,
+    "fim": 72.981
+  },
+  {
+    "palavra": "teria",
+    "inicio": 73.051,
+    "fim": 73.318
+  },
+  {
+    "palavra": "coragem",
+    "inicio": 73.376,
+    "fim": 73.852
+  },
+  {
+    "palavra": "de",
+    "inicio": 73.898,
+    "fim": 73.956
+  },
+  {
+    "palavra": "dormir",
+    "inicio": 74.014,
+    "fim": 74.363
+  },
+  {
+    "palavra": "nesse",
+    "inicio": 74.409,
+    "fim": 74.63
+  },
+  {
+    "palavra": "sótão?",
+    "inicio": 74.688,
+    "fim": 75.175
+  }
+]

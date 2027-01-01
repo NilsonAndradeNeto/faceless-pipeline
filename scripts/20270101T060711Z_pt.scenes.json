@@ -1,0 +1,236 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagine encontrar pegadas na neve que levam direto para sua casa,",
+    "inicio": 0.0,
+    "fim": 4.168,
+    "duracao": 4.168,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Cinematic close-up of deep, lonely human footprints in thick white snow leading toward a dark, rustic wooden farmhouse at dusk, no returning tracks, 1920s Germany, 9:16 aspect ratio, moody and suspenseful lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 2,
+    "texto": "mas nenhuma delas sai. O fazendeiro Andreas viu os rastros,",
+    "inicio": 4.168,
+    "fim": 8.696,
+    "duracao": 4.528,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A middle-aged Bavarian farmer in 1920s winter work clothes, seen from behind, standing in the snow and staring at mysterious tracks near a wooden fence, misty winter morning, isolated rural landscape, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 3,
+    "texto": "sem saber que o perigo já dormia no seu sótão.",
+    "inicio": 8.696,
+    "fim": 11.889,
+    "duracao": 3.193,
+    "visual": {
+      "real": {
+        "nome": "Photo - Hinterkaifeck.jpg",
+        "descricao": "Photo - Einödhof Hinterkaifeck - before 1922.\nDepiction of the Hinterkaifeck wasteland, labelled Hint.-Kaifeck in the (official topographic) position sheet 1:25",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Photo_-_Hinterkaifeck.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Unknown authorUnknown author"
+      },
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Low angle shot of a dark, weathered farmhouse attic window from the outside, a faint, sinister shadow visible behind the glass, snow on the roof, 1920s German architecture, 9:16, eerie atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 4,
+    "texto": "Naquela sexta-feira, a empregada Maria Baumgartner tinha acabado de chegar quando",
+    "inicio": 11.889,
+    "fim": 16.939,
+    "duracao": 5.05,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A young woman in a 1920s maid's uniform and heavy wool coat, carrying a small wooden suitcase, walking towards a large wooden barn door, cold overcast day, rural Bavaria, 9:16, cinematic grain., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 5,
+    "texto": "o horror começou. Quatro pessoas foram atraídas ao celeiro,",
+    "inicio": 16.939,
+    "fim": 21.316,
+    "duracao": 4.377,
+    "visual": {
+      "real": {
+        "nome": "Hinterkaifeck-Hof (cropped).jpg",
+        "descricao": "View of Hinterkaifeck from the south",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Hinterkaifeck-Hof_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Andreas Biegleder. According to a letter from the City Archive of Munich from Oc"
+      },
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A dark, wide shot of a traditional Bavarian wooden barn entrance at night, a single lantern flickering inside casting long eerie shadows on the snow, 1920s farm, 9:16, high contrast., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 6,
+    "texto": "uma por uma, e executadas com golpes secos de enxada.",
+    "inicio": 21.316,
+    "fim": 25.148,
+    "duracao": 3.832,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A heavy, rusted iron pickaxe leaning against a dark wooden barn wall, straw scattered on the floor, dramatic shadows, 1920s farm tools, cinematic lighting, no blood, 9:16, focus on the sharp metal edge., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 7,
+    "texto": "Depois, o monstro caminhou até a casa.",
+    "inicio": 25.148,
+    "fim": 27.771,
+    "duracao": 2.623,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Silhouette of a tall man in a heavy vintage coat walking from a dark barn towards a farmhouse across a snowy courtyard at night, long distorted shadow on the snow, 9:16, horror aesthetic., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 8,
+    "texto": "Maria foi morta na cama. O pequeno Josef, de apenas dois anos,",
+    "inicio": 27.771,
+    "fim": 32.172,
+    "duracao": 4.401,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A simple 1920s servant's bedroom, a wooden bed with heavy quilts, an extinguished candle on a side table, cold moonlight through a small window, eerie stillness and silence, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 9,
+    "texto": "foi silenciado no berço. Mas o verdadeiro pesadelo começou após as mortes.",
+    "inicio": 32.172,
+    "fim": 38.255,
+    "duracao": 6.083,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A vintage wooden baby cradle in a dark corner of a rustic room, a hand-knitted blanket, a small wooden toy carved from wood on the floor, heavy shadows, 1920s German interior, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 10,
+    "texto": "Durante o final de semana, a fumaça continuou saindo da chaminé.",
+    "inicio": 38.255,
+    "fim": 42.737,
+    "duracao": 4.482,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A stone chimney of a lonely farmhouse puffing gray smoke into a cold, purple twilight sky, snow-covered roof, isolated rural landscape, 1920s Bavaria, 9:16, cinematic wide shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 11,
+    "texto": "Vizinhos achavam que a vida seguia normal, enquanto o assassino morava tranquilamente",
+    "inicio": 42.737,
+    "fim": 47.996,
+    "duracao": 5.259,
+    "visual": {
+      "real": {
+        "nome": "Hinterkaifeck Flurkarte nach 1870.jpg",
+        "descricao": "Flurkarte mit Hinterkaifeck. Zugehörige Ländereien sind farblich markiert.",
+        "licenca": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Hinterkaifeck_Flurkarte_nach_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "autor": "Königlich Bayerisches Vermessungsamt"
+      },
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A distant view of a Bavarian farmstead across snowy fields at night, soft warm light in the windows suggesting life, peaceful but desolate winter landscape, 1920s, cinematic composition, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 12,
+    "texto": "com os seis cadáveres. Ele comeu o pão da cozinha,",
+    "inicio": 47.996,
+    "fim": 51.398,
+    "duracao": 3.402,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A rustic wooden kitchen table with a half-eaten loaf of dark rye bread, a knife, and a ceramic mug, dim candlelight, 1920s German farmhouse interior, 9:16, moody still life., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 13,
+    "texto": "preparou carne da despensa e, bizarramente, alimentou o gado todos os dias.",
+    "inicio": 51.398,
+    "fim": 56.843,
+    "duracao": 5.445,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Inside a dim stable, a pile of fresh hay in a wooden manger, the side of a cow visible in the shadows, 1920s rural setting, atmosphere of eerie routine and silence, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 14,
+    "texto": "No celeiro, a pequena Cäzilia não morreu de imediato;",
+    "inicio": 56.843,
+    "fim": 60.454,
+    "duracao": 3.611,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Close-up of a pile of straw on a barn floor, a child's small hair ribbon lying discarded and dusty, dramatic low-key lighting, cold atmosphere, 1920s Germany, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 15,
+    "texto": "ela agonizou por horas, arrancando o próprio cabelo na palha.",
+    "inicio": 60.454,
+    "fim": 64.924,
+    "duracao": 4.47,
+    "visual": {
+      "real": null,
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Close-up of a hand clutching a handful of straw on a dusty barn floor, dark shadows, 1920s rural setting, evocative of distress without showing the person, cinematic lighting, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 16,
+    "texto": "No final, fortunas em dinheiro foram encontradas intocadas.",
+    "inicio": 64.924,
+    "fim": 69.022,
+    "duracao": 4.098,
+    "visual": {
+      "real": {
+        "nome": "Plakat mit Belohnung von 100 000 Mark.jpg",
+        "descricao": "Ausstellung von Archivarschülerinnen im Bayerischen Hauptstaatsarchiv",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Plakat_mit_Belohnung_von_100_000_Mark.jpg/1280px-Plakat_mit_Belohnung_von_100_000_Mark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Burkhard Mücke"
+      },
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A wooden drawer pulled open revealing stacks of old 1920s German Papiermark banknotes and gold coins, untouched and dusty, inside a dark room, 9:16, cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 17,
+    "texto": "Se o motivo não era roubo, o que segurou esse monstro lá?",
+    "inicio": 69.022,
+    "fim": 72.737,
+    "duracao": 3.715,
+    "visual": {
+      "real": {
+        "nome": "Sterbebildchen der sechs Ermordeten.jpg",
+        "descricao": "Ausstellung von Archivarschülerinnen im Bayerischen Hauptstaatsarchiv",
+        "licenca": "CC BY-SA 4.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sterbebildchen_der_sechs_Ermordeten.jpg/1280px-Sterbebildchen_der_sechs_Ermordeten.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Burkhard Mücke"
+      },
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A close-up of a flickering candle flame in a dark room, reflecting in a dusty window pane, a sense of mystery and unanswered questions, 1920s aesthetic, 9:16, moody., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  },
+  {
+    "n": 18,
+    "texto": "Você teria coragem de dormir nesse sótão?",
+    "inicio": 72.737,
+    "fim": 75.77499999999999,
+    "duracao": 3.038,
+    "visual": {
+      "real": {
+        "nome": "Hinterkaifeck-Marterl.jpg",
+        "descricao": "Marterl bei Hinterkaifeck, in unmittelbarer Nähe des Tatortes errichtet. Die Inschrift lautet: \"Gottloser Mörderhand fiel am 31. März 1922 die Familie Gabriel-G",
+        "licenca": "Copyrighted free use",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hinterkaifeck-Marterl.jpg/1280px-Hinterkaifeck-Marterl.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "autor": "Andreas Keller"
+      },
+      "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A POV shot looking up a steep, narrow wooden ladder into a pitch-black attic opening, dust motes dancing in a sliver of light, 1920s farmhouse, 9:16, suspenseful., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    }
+  }
+]

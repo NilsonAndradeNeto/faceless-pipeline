@@ -42,5 +42,15 @@
       "titulo": "Hinterkaifeck",
       "url": "https://pt.wikipedia.org/wiki/Hinterkaifeck"
     }
-  ]
+  ],
+  "aprovacao": "automatica",
+  "data_post": "2027-01-01",
+  "producao": {
+    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "erro": null,
+    "detalhe": "",
+    "progresso": 0.18,
+    "atualizado": "2027-01-01 15:02:43"
+  },
+  "voz": "elevenlabs"
 }

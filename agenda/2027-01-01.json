@@ -1,3 +1,15 @@
 {
-  "data": "2027-01-01"
+  "data": "2027-01-01",
+  "pt": {
+    "script": "20270101T060711Z_pt",
+    "titulo": "O mistério da fazenda de Hinterkaifeck em 1922",
+    "aprovacao": "automatica",
+    "posts": {}
+  },
+  "en": {
+    "script": "20270101T061100Z_en",
+    "titulo": "The Red-Eyed Shadow of Lake Bodom",
+    "aprovacao": "automatica",
+    "posts": {}
+  }
 }
