@@ -8,6 +8,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Cinematic close-up of deep, lonely human footprints in thick white snow leading toward a dark, rustic wooden farmhouse at dusk, no returning tracks, 1920s Germany, 9:16 aspect ratio, moody and suspenseful lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/fcda6297ca84ee86.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -19,6 +26,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A middle-aged Bavarian farmer in 1920s winter work clothes, seen from behind, standing in the snow and staring at mysterious tracks near a wooden fence, misty winter morning, isolated rural landscape, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/leonardo/lucid-origin",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/85c1d733a4693160.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -36,6 +50,13 @@
         "autor": "Unknown authorUnknown author"
       },
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Low angle shot of a dark, weathered farmhouse attic window from the outside, a faint, sinister shadow visible behind the glass, snow on the roof, 1920s German architecture, 9:16, eerie atmosphere., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Photo_-_Hinterkaifeck.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/0423402bdd4546b0.jpg",
+      "credito": "Photo - Hinterkaifeck.jpg — Unknown authorUnknown author (Public domain)"
     }
   },
   {
@@ -47,6 +68,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A young woman in a 1920s maid's uniform and heavy wool coat, carrying a small wooden suitcase, walking towards a large wooden barn door, cold overcast day, rural Bavaria, 9:16, cinematic grain., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/ad975e58d800e268.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -64,6 +92,13 @@
         "autor": "Andreas Biegleder. According to a letter from the City Archive of Munich from Oc"
       },
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A dark, wide shot of a traditional Bavarian wooden barn entrance at night, a single lantern flickering inside casting long eerie shadows on the snow, 1920s farm, 9:16, high contrast., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Hinterkaifeck-Hof_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/1c7a5a4489cc4d51.jpg",
+      "credito": "Hinterkaifeck-Hof (cropped).jpg — Andreas Biegleder. According to a letter from the City Archive of Munich from Oc (Public domain)"
     }
   },
   {
@@ -75,6 +110,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A heavy, rusted iron pickaxe leaning against a dark wooden barn wall, straw scattered on the floor, dramatic shadows, 1920s farm tools, cinematic lighting, no blood, 9:16, focus on the sharp metal edge., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/64ee718ad83fa971.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -86,6 +128,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Silhouette of a tall man in a heavy vintage coat walking from a dark barn towards a farmhouse across a snowy courtyard at night, long distorted shadow on the snow, 9:16, horror aesthetic., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c8ff58c02c7c17ce.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -97,6 +146,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A simple 1920s servant's bedroom, a wooden bed with heavy quilts, an extinguished candle on a side table, cold moonlight through a small window, eerie stillness and silence, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/b593281d957f2210.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -108,6 +164,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A vintage wooden baby cradle in a dark corner of a rustic room, a hand-knitted blanket, a small wooden toy carved from wood on the floor, heavy shadows, 1920s German interior, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/19104cf3131c9348.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -119,6 +182,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A stone chimney of a lonely farmhouse puffing gray smoke into a cold, purple twilight sky, snow-covered roof, isolated rural landscape, 1920s Bavaria, 9:16, cinematic wide shot., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8d2aa9e0248ac51a.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -136,6 +206,13 @@
         "autor": "Königlich Bayerisches Vermessungsamt"
       },
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A distant view of a Bavarian farmstead across snowy fields at night, soft warm light in the windows suggesting life, peaceful but desolate winter landscape, 1920s, cinematic composition, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/8cc35af3f22492a9.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -147,6 +224,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A rustic wooden kitchen table with a half-eaten loaf of dark rye bread, a knife, and a ceramic mug, dim candlelight, 1920s German farmhouse interior, 9:16, moody still life., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/d149b0213e3581bf.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -158,6 +242,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Inside a dim stable, a pile of fresh hay in a wooden manger, the side of a cow visible in the shadows, 1920s rural setting, atmosphere of eerie routine and silence, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/de1ccfd9679dddf0.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -169,6 +260,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Close-up of a pile of straw on a barn floor, a child's small hair ribbon lying discarded and dusty, dramatic low-key lighting, cold atmosphere, 1920s Germany, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e97227f65f5eaf34.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -180,6 +278,13 @@
     "visual": {
       "real": null,
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. Close-up of a hand clutching a handful of straw on a dusty barn floor, dark shadows, 1920s rural setting, evocative of distress without showing the person, cinematic lighting, 9:16., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/c95e0684e772abef.jpg",
+      "credito": "imagem gerada por IA"
     }
   },
   {
@@ -197,6 +302,13 @@
         "autor": "Burkhard Mücke"
       },
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A wooden drawer pulled open revealing stacks of old 1920s German Papiermark banknotes and gold coins, untouched and dusty, inside a dark room, 9:16, cinematic lighting., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Plakat_mit_Belohnung_von_100_000_Mark.jpg/1280px-Plakat_mit_Belohnung_von_100_000_Mark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/e20b970d070d99cd.jpg",
+      "credito": "Plakat mit Belohnung von 100 000 Mark.jpg — Burkhard Mücke (CC BY-SA 4.0)"
     }
   },
   {
@@ -214,6 +326,13 @@
         "autor": "Burkhard Mücke"
       },
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A close-up of a flickering candle flame in a dark room, reflecting in a dusty window pane, a sense of mystery and unanswered questions, 1920s aesthetic, 9:16, moody., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "wikimedia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sterbebildchen_der_sechs_Ermordeten.jpg/1280px-Sterbebildchen_der_sechs_Ermordeten.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/3051bd75a685aee3.jpg",
+      "credito": "Sterbebildchen der sechs Ermordeten.jpg — Burkhard Mücke (CC BY-SA 4.0)"
     }
   },
   {
@@ -231,6 +350,13 @@
         "autor": "Andreas Keller"
       },
       "ia": "Bavaria, Germany, 1922, rural isolated farmstead, period-accurate clothing and technology. A POV shot looking up a steep, narrow wooden ladder into a pitch-black attic opening, dust motes dancing in a sliver of light, 1920s farmhouse, 9:16, suspenseful., cinematic still, dark moody atmosphere, muted desaturated colors, dramatic low-key lighting, film grain, highly detailed, historically accurate, vertical composition, no text, no watermark, no gore, no modern objects, no screens, no tattoos"
+    },
+    "midia": {
+      "tipo": "imagem",
+      "fonte": "ia",
+      "modelo": "@cf/black-forest-labs/flux-2-klein-4b",
+      "arquivo": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/broll/4effb8eb815ea3ff.jpg",
+      "credito": "imagem gerada por IA"
     }
   }
 ]

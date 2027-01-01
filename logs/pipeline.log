@@ -1,138 +1,3 @@
-16:08:51 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-22:48:16 [ciclo] INFO: — ciclo 06/12 22:48 —
-22:48:16 [ciclo] INFO: Fila PT vazia — gerando roteiro
-22:48:16 [researcher] INFO: Tema escolhido (pt): As crianças verdes de Woolpit
-22:48:17 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-22:48:17 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 157→176 tokens, US$0.0000, 1.2s
-22:48:18 [researcher] INFO: Fontes: Green children of Woolpit (en), Crianças verdes de Woolpit (pt)
-22:48:18 [scriptwriter] INFO: Escrevendo roteiro: As crianças verdes de Woolpit
-22:48:39 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:48:39 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 5283→415 tokens, US$0.0000, 21.0s
-22:48:39 [scriptwriter] INFO: Editando para retenção...
-22:48:55 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:48:55 [llm] INFO: gemini/gemini-3.5-flash [critica] 527→332 tokens, US$0.0000, 16.0s
-22:48:55 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 6, 'ritmo': 5, 'viradas': 6, 'climax': 5, 'final': 7}
-22:48:55 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:49:13 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:49:13 [llm] INFO: gemini/gemini-3.5-flash [provas] 5182→1112 tokens, US$0.0000, 17.9s
-22:49:13 [scriptwriter] INFO: Checagem 1: 12 frases, 2 com problema, 0 para conferir
-22:49:13 [scriptwriter] INFO: Corrigindo:
-- "Duas crianças de pele completamente verde foram encontradas presas em uma armadilha de lobos!" → contradiz: As fontes afirmam que as crianças foram encontradas ao lado da fossa (wolf pit), e não presas dentro da armadilha.
-- "Dois cronistas medievais registraram tudo com testemunhas reais." → contradiz: Embora Ralph tenha se baseado em Sir Richard de Calne, Guilherme de Newburgh declarou ter ouvido a história de pessoas anônimas/desconhecidas, não de testemunhas identificadas.
-22:49:23 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:49:23 [llm] INFO: gemini/gemini-3.5-flash [correcao] 5113→283 tokens, US$0.0000, 9.7s
-22:49:40 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:49:40 [llm] INFO: gemini/gemini-3.5-flash [provas] 5189→1019 tokens, US$0.0000, 17.1s
-22:49:40 [scriptwriter] INFO: Checagem 2: 12 frases, 0 com problema, 0 para conferir
-22:49:40 [scriptwriter] INFO: Roteiro salvo: 186 palavras, 1083 caracteres, confiança alta
-22:49:40 [ciclo] INFO: Fila EN vazia — gerando roteiro
-22:49:40 [researcher] INFO: Tema escolhido (en): Ötzi the Iceman, murdered 5,300 years ago
-22:49:41 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
-22:49:41 [llm] INFO: groq/openai/gpt-oss-120b [termos_busca] 166→255 tokens, US$0.0000, 0.8s
-22:49:41 [researcher] INFO: Fontes: Ötzi (en)
-22:49:41 [scriptwriter] INFO: Escrevendo roteiro: Ötzi the Iceman, murdered 5,300 years ago
-22:50:04 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:50:04 [llm] INFO: gemini/gemini-3.5-flash [roteiro] 2987→339 tokens, US$0.0000, 22.6s
-22:50:04 [scriptwriter] INFO: Editando para retenção...
-22:50:32 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:50:32 [llm] INFO: gemini/gemini-3.5-flash [critica] 456→283 tokens, US$0.0000, 28.2s
-22:50:32 [scriptwriter] INFO: Notas do editor (antes de reescrever): {'gancho': 5, 'ritmo': 5, 'viradas': 6, 'climax': 7, 'final': 7}
-22:50:32 [scriptwriter] INFO: Checando fatos (cada afirmação precisa de citação real da fonte)...
-22:50:51 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:50:51 [llm] INFO: gemini/gemini-3.5-flash [provas] 2820→967 tokens, US$0.0000, 19.5s
-22:50:51 [scriptwriter] INFO: Checagem 1: 12 frases, 4 com problema, 0 para conferir
-22:50:51 [scriptwriter] INFO: Corrigindo:
-- "He was rushing through the high mountain pass alone." → sem_base: As fontes não mencionam que ele estava com pressa (rushing) nem que estava sozinho.
-- "They noticed severe cuts across his right hand." → sem_base: As fontes citam apenas 'various other wounds', sem especificar cortes graves na mão direita.
-- "It was a flint arrowhead lodged inside his back." → sem_base: As fontes afirmam que a ponta de flecha estava no ombro esquerdo, mas não especificam no texto que a flecha cravada era de sílex (flint) ou que estava nas costas (back).
-- "He was ambushed from behind, the shot rupturing a major blood vessel instantly." → sem_base: As fontes afirmam apenas que pesquisadores acreditam que ele foi morto por outra pessoa, sem mencionar emboscada por trás ou rompimento de vaso sanguíneo principal.
-22:51:04 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:51:04 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2837→205 tokens, US$0.0000, 12.5s
-22:51:22 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:51:22 [llm] INFO: gemini/gemini-3.5-flash [provas] 2799→851 tokens, US$0.0000, 18.7s
-22:51:22 [scriptwriter] INFO: Checagem 2: 11 frases, 1 com problema, 0 para conferir
-22:51:22 [scriptwriter] INFO: Corrigindo:
-- "Then, buried deep beneath his left shoulder, they hit stone." → sem_base: As fontes confirmam a ponta de flecha cravada no ombro, mas não relatam o evento específico de terem 'atingido pedra' durante o exame.
-22:51:31 [httpx2] INFO: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-22:51:31 [llm] INFO: gemini/gemini-3.5-flash [correcao] 2675→193 tokens, US$0.0000, 8.6s
-22:51:31 [scriptwriter] INFO: Roteiro salvo: 144 palavras, 971 caracteres, confiança baixa
-22:51:31 [produzir] INFO: ▶ Produzindo: O mistério do garoto que surgiu do nada em 1828
-22:51:31 [broll] WARNING: Cota grátis diária de @cf/leonardo/lucid-origin esgotada
-22:51:31 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-2-klein-4b esgotada
-22:51:32 [broll] WARNING: Cota grátis diária de @cf/black-forest-labs/flux-1-schnell esgotada
-22:51:32 [produzir] WARNING: Cota grátis diária de imagens acabou — testa de novo a cada hora
-22:51:32 [produzir] INFO: ▶ Produzindo: The 34-Year Secret King Louis XIV Tried to Erase
-22:51:32 [produzir] INFO: Adiantado até 'plano visual': The 34-Year Secret King Louis XIV Tried to Erase
-22:51:32 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
-22:51:32 [produzir] INFO: Adiantado até 'plano visual': A verdadeira identidade do Homem da Máscara de Ferro
-22:51:32 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
-22:51:32 [produzir] INFO: Adiantado até 'plano visual': The terrifying last radio transmission of Flight 19
-22:51:32 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
-08:14:23 [ciclo] INFO: — ciclo 07/12 08:14 —
-08:14:23 [produzir] INFO: ▶ Produzindo: A verdadeira identidade do Homem da Máscara de Ferro
-08:14:32 [broll] INFO: Cena 15 (5.9s): ia        de Marchioly. Na sua opinião, qual segredo do rei valia apag
-08:14:32 [video_builder] INFO: Cena 1/15 (imagem, 3.3s)
-08:14:33 [video_builder] INFO: Encoder: x264
-08:14:36 [video_builder] INFO: Cena 2/15 (imagem, 2.8s)
-08:14:39 [video_builder] INFO: Cena 3/15 (imagem, 5.3s)
-08:14:44 [video_builder] INFO: Cena 4/15 (imagem, 2.4s)
-08:14:48 [video_builder] INFO: Cena 5/15 (imagem, 4.3s)
-08:14:53 [video_builder] INFO: Cena 6/15 (imagem, 4.3s)
-08:14:58 [video_builder] INFO: Cena 7/15 (imagem, 3.6s)
-08:15:03 [video_builder] INFO: Cena 8/15 (imagem, 4.8s)
-08:15:08 [video_builder] INFO: Cena 9/15 (imagem, 4.0s)
-08:15:13 [video_builder] INFO: Cena 10/15 (imagem, 5.4s)
-08:15:19 [video_builder] INFO: Cena 11/15 (imagem, 5.9s)
-08:15:25 [video_builder] INFO: Cena 12/15 (imagem, 5.2s)
-08:15:31 [video_builder] INFO: Cena 13/15 (imagem, 5.5s)
-08:15:37 [video_builder] INFO: Cena 14/15 (imagem, 5.3s)
-08:15:43 [video_builder] INFO: Cena 15/15 (imagem, 5.9s)
-08:15:50 [video_builder] INFO: Música: trilha_01.mp3
-08:16:42 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261204T093452Z_pt.mp4 (67.9s)
-08:16:42 [produzir] INFO: ✅ Pronto: A verdadeira identidade do Homem da Máscara de Ferro
-08:16:42 [produzir] INFO: ▶ Produzindo: The terrifying last radio transmission of Flight 19
-08:16:46 [broll] INFO: Cena  1 (3.3s): ia        Before fourteen aviators stepped into their Navy bombers,
-08:16:49 [broll] INFO: Cena  2 (5.5s): ia        they noticed something chilling: every single clock inside a
-08:16:49 [broll] INFO: Cena  3 (5.5s): wikimedia missing. Still, they lifted off from Florida into clear blue
-08:16:59 [broll] INFO: Cena  4 (3.2s): ia        flight. Just an hour later, horror struck.
-08:17:06 [broll] INFO: Cena  5 (2.8s): ia        The flight leader's compasses suddenly failed.
-08:17:06 [broll] INFO: Cena  6 (5.1s): wikimedia He mistakenly believed they were over the Gulf of Mexico, in
-08:17:13 [broll] INFO: Cena  7 (3.9s): ia        into the vast Atlantic Ocean. As the weather deteriorated,
-08:17:23 [broll] INFO: Cena  8 (3.4s): ia        a student pilot's desperate voice cut through the static:
-08:17:32 [broll] INFO: Cena  9 (5.4s): ia        "Dammit, if we could just fly west, we would get home." Yet 
-08:17:41 [broll] INFO: Cena 10 (3.8s): ia        them to stay in formation. With fuel rapidly running out,
-08:17:46 [broll] INFO: Cena 11 (5.2s): ia        the leader gave his final chilling order: "When the first pl
-08:17:56 [broll] INFO: Cena 12 (4.9s): ia        we all go down together." All five bombers plunged into the 
-08:17:58 [broll] INFO: Cena 13 (5.3s): wikimedia But the nightmare didn't end there. A rescue aircraft sent t
-08:18:06 [broll] INFO: Cena 14 (5.0s): ia        moments later. Not a single body or scrap of metal was ever 
-08:18:15 [broll] INFO: Cena 15 (6.1s): ia        Was this tragedy caused by blind obedience, or did something
-08:18:15 [video_builder] INFO: Cena 1/15 (imagem, 3.3s)
-08:18:19 [video_builder] INFO: Cena 2/15 (imagem, 5.5s)
-08:18:25 [video_builder] INFO: Cena 3/15 (imagem, 5.5s)
-08:18:32 [video_builder] INFO: Cena 4/15 (imagem, 3.2s)
-08:18:35 [video_builder] INFO: Cena 5/15 (imagem, 2.8s)
-08:18:39 [video_builder] INFO: Cena 6/15 (imagem, 5.1s)
-08:18:45 [video_builder] INFO: Cena 7/15 (imagem, 3.9s)
-08:18:50 [video_builder] INFO: Cena 8/15 (imagem, 3.4s)
-08:18:54 [video_builder] INFO: Cena 9/15 (imagem, 5.4s)
-08:19:00 [video_builder] INFO: Cena 10/15 (imagem, 3.8s)
-08:19:05 [video_builder] INFO: Cena 11/15 (imagem, 5.2s)
-08:19:10 [video_builder] INFO: Cena 12/15 (imagem, 4.9s)
-08:19:16 [video_builder] INFO: Cena 13/15 (imagem, 5.3s)
-08:19:22 [video_builder] INFO: Cena 14/15 (imagem, 5.0s)
-08:19:27 [video_builder] INFO: Cena 15/15 (imagem, 6.1s)
-08:19:35 [video_builder] INFO: Música: trilha_06.mp3
-08:20:30 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20261205T014034Z_en.mp4 (68.2s)
-08:20:30 [produzir] INFO: ✅ Pronto: The terrifying last radio transmission of Flight 19
-08:20:30 [produzir] INFO: ▶ Produzindo: O mistério do garoto que surgiu do nada em 1828
-08:20:34 [broll] INFO: Cena  1 (4.0s): ia        Enquanto ele dormia desacordado por causa de uma água amarga
-08:20:37 [broll] INFO: Cena  2 (3.6s): ia        alguém cortava seu cabelo e suas unhas na penumbra.
-08:20:41 [broll] INFO: Cena  3 (5.6s): ia        Em maio de 1828, esse garoto surgiu sozinho em Nuremberg seg
-08:21:13 [broll] INFO: Cena  4 (4.7s): ia        duas cartas, uma delas endereçada a um capitão da cavalaria.
-08:21:13 [broll] INFO: Cena  5 (2.6s): wikimedia O jovem se chamava Kaspar Hauser.
-08:21:37 [broll] INFO: Cena  6 (3.9s): ia        Ele mal falava e só repetia que queria ser cavaleiro.
-08:22:06 [broll] INFO: Cena  7 (3.9s): ia        Ao aprender a se comunicar, revelou algo estarrecedor:
-08:22:15 [broll] INFO: Cena  8 (3.0s): ia        viveu a vida toda preso numa cela escura.
 08:22:25 [broll] INFO: Cena  9 (3.7s): ia        Toda manhã recebia apenas pão de centeio e água.
 08:22:35 [broll] INFO: Cena 10 (4.2s): ia        Até que um homem mascarado o ensinou a andar e o largou na r
 08:22:45 [broll] INFO: Cena 11 (3.3s): ia        A cidade acolheu Kaspar, mas o perigo não acabou.
@@ -3998,3 +3863,138 @@ json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): lin
 15:03:25 [visual_planner] INFO: 18 cenas (média 3.8s): 1 com imagem real, 17 com IA
 15:03:25 [produzir] INFO: Adiantado até 'plano visual': The Red-Eyed Shadow of Lake Bodom
 15:03:25 [ciclo] INFO: Cota de imagens acabou — narração/plano adiantados; tenta de novo no próximo ciclo
+20:26:00 [ciclo] INFO: — ciclo 01/01 20:26 —
+20:26:00 [produzir] INFO: ▶ Produzindo: O mistério da fazenda de Hinterkaifeck em 1922
+20:26:03 [broll] INFO: Cena  1 (4.2s): ia        Imagine encontrar pegadas na neve que levam direto para sua 
+20:26:06 [broll] INFO: Cena  2 (4.5s): ia        mas nenhuma delas sai. O fazendeiro Andreas viu os rastros,
+20:26:08 [broll] INFO: Cena  3 (3.2s): wikimedia sem saber que o perigo já dormia no seu sótão.
+20:26:12 [broll] INFO: Cena  4 (5.0s): ia        Naquela sexta-feira, a empregada Maria Baumgartner tinha aca
+20:26:12 [broll] INFO: Cena  5 (4.4s): wikimedia o horror começou. Quatro pessoas foram atraídas ao celeiro,
+20:26:16 [broll] INFO: Cena  6 (3.8s): ia        uma por uma, e executadas com golpes secos de enxada.
+20:26:19 [broll] INFO: Cena  7 (2.6s): ia        Depois, o monstro caminhou até a casa.
+20:26:21 [broll] INFO: Cena  8 (4.4s): ia        Maria foi morta na cama. O pequeno Josef, de apenas dois ano
+20:26:24 [broll] INFO: Cena  9 (6.1s): ia        foi silenciado no berço. Mas o verdadeiro pesadelo começou a
+20:26:26 [broll] INFO: Cena 10 (4.5s): ia        Durante o final de semana, a fumaça continuou saindo da cham
+20:26:26 [broll] INFO: Limite de download, aguardando 10s
+20:26:36 [broll] INFO: Limite de download, aguardando 10s
+20:26:46 [broll] INFO: Limite de download, aguardando 10s
+20:26:56 [broll] INFO: Limite de download, aguardando 10s
+20:27:06 [broll] WARNING: Cena 11: erro numa fonte (429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Hinterkaifeck), tentando a próxima
+20:27:10 [broll] INFO: Cena 11 (5.3s): ia        Vizinhos achavam que a vida seguia normal, enquanto o assass
+20:27:13 [broll] INFO: Cena 12 (3.4s): ia        com os seis cadáveres. Ele comeu o pão da cozinha,
+20:27:17 [broll] INFO: Cena 13 (5.4s): ia        preparou carne da despensa e, bizarramente, alimentou o gado
+20:27:19 [broll] INFO: Cena 14 (3.6s): ia        No celeiro, a pequena Cäzilia não morreu de imediato;
+20:27:22 [broll] INFO: Cena 15 (4.5s): ia        ela agonizou por horas, arrancando o próprio cabelo na palha
+20:27:23 [broll] INFO: Cena 16 (4.1s): wikimedia No final, fortunas em dinheiro foram encontradas intocadas.
+20:27:25 [broll] INFO: Cena 17 (3.7s): wikimedia Se o motivo não era roubo, o que segurou esse monstro lá?
+20:27:29 [broll] INFO: Cena 18 (3.0s): ia        Você teria coragem de dormir nesse sótão?
+20:27:29 [video_builder] INFO: Cena 1/18 (imagem, 4.2s)
+20:27:29 [video_builder] INFO: Encoder: x264
+20:27:36 [video_builder] INFO: Cena 2/18 (imagem, 4.5s)
+20:27:43 [video_builder] INFO: Cena 3/18 (imagem, 3.2s)
+20:27:48 [video_builder] INFO: Cena 4/18 (imagem, 5.0s)
+20:27:55 [video_builder] INFO: Cena 5/18 (imagem, 4.4s)
+20:28:01 [video_builder] INFO: Cena 6/18 (imagem, 3.8s)
+20:28:07 [video_builder] INFO: Cena 7/18 (imagem, 2.6s)
+20:28:11 [video_builder] INFO: Cena 8/18 (imagem, 4.4s)
+20:28:17 [video_builder] INFO: Cena 9/18 (imagem, 6.1s)
+20:28:26 [video_builder] INFO: Cena 10/18 (imagem, 4.5s)
+20:28:32 [video_builder] INFO: Cena 11/18 (imagem, 5.3s)
+20:28:40 [video_builder] INFO: Cena 12/18 (imagem, 3.4s)
+20:28:45 [video_builder] INFO: Cena 13/18 (imagem, 5.4s)
+20:28:53 [video_builder] INFO: Cena 14/18 (imagem, 3.6s)
+20:28:59 [video_builder] INFO: Cena 15/18 (imagem, 4.5s)
+20:29:05 [video_builder] INFO: Cena 16/18 (imagem, 4.1s)
+20:29:11 [video_builder] INFO: Cena 17/18 (imagem, 3.7s)
+20:29:17 [video_builder] INFO: Cena 18/18 (imagem, 3.0s)
+20:29:23 [video_builder] INFO: Música: trilha_01.mp3
+20:30:42 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20270101T060711Z_pt.mp4 (75.8s)
+20:30:42 [produzir] INFO: ✅ Pronto: O mistério da fazenda de Hinterkaifeck em 1922
+20:30:42 [produzir] INFO: ▶ Produzindo: The Red-Eyed Shadow of Lake Bodom
+20:30:45 [broll] INFO: Cena  1 (5.5s): ia        Imagine waking up to a blade slicing through your bedroom wa
+20:30:49 [broll] INFO: Cena  2 (4.2s): ia        In 1960, four teenagers camped on the shores of Lake Bodom.
+20:30:52 [broll] INFO: Cena  3 (3.1s): ia        At 4 AM, a shadow reached their canvas.
+20:30:55 [broll] INFO: Cena  4 (4.2s): ia        The killer didn't unzip the door; he bludgeoned and slashed 
+20:30:57 [broll] INFO: Cena  5 (2.6s): ia        turning their sanctuary into a body bag.
+20:31:01 [broll] INFO: Cena  6 (4.0s): ia        The only survivor, Nils, woke up with a shattered jaw,
+20:31:03 [broll] INFO: Cena  7 (2.9s): ia        claiming he saw a man with glowing red eyes.
+20:31:06 [broll] INFO: Cena  8 (4.8s): ia        Nearby, birdwatchers spotted a blond figure walking away as 
+20:31:07 [broll] INFO: Cena  9 (3.1s): wikimedia yet the police completely botched the investigation.
+20:31:10 [broll] INFO: Cena 10 (4.4s): ia        They let crowds trample the grass, destroying every shred of
+20:31:15 [broll] INFO: Cena 11 (3.6s): ia        The killer stole their motorcycle keys but left the bikes.
+20:31:17 [broll] INFO: Cena 12 (3.8s): ia        He even took Nils's shoes and hid them deep in the woods.
+20:31:21 [broll] INFO: Cena 13 (4.7s): ia        Forty years later, the plot twisted: Nils was arrested for t
+20:31:25 [broll] INFO: Cena 14 (2.7s): ia        But with no proof, he walked free.
+20:31:29 [broll] INFO: Cena 15 (4.4s): ia        The most haunting detail? His girlfriend was found on top of
+20:31:32 [broll] INFO: Cena 16 (3.0s): ia        stabbed repeatedly after she was already dead.
+20:31:34 [broll] INFO: Cena 17 (4.9s): ia        Was Nils the lucky survivor, or did the killer never actuall
+20:31:36 [broll] INFO: Cena 18 (1.9s): ia        Tell me what you think happened.
+20:31:36 [video_builder] INFO: Cena 1/18 (imagem, 5.5s)
+20:31:43 [video_builder] INFO: Cena 2/18 (imagem, 4.2s)
+20:31:49 [video_builder] INFO: Cena 3/18 (imagem, 3.1s)
+20:31:53 [video_builder] INFO: Cena 4/18 (imagem, 4.2s)
+20:32:00 [video_builder] INFO: Cena 5/18 (imagem, 2.6s)
+20:32:04 [video_builder] INFO: Cena 6/18 (imagem, 4.0s)
+20:32:10 [video_builder] INFO: Cena 7/18 (imagem, 2.9s)
+20:32:15 [video_builder] INFO: Cena 8/18 (imagem, 4.8s)
+20:32:21 [video_builder] INFO: Cena 9/18 (imagem, 3.1s)
+20:32:26 [video_builder] INFO: Cena 10/18 (imagem, 4.4s)
+20:32:32 [video_builder] INFO: Cena 11/18 (imagem, 3.6s)
+20:32:38 [video_builder] INFO: Cena 12/18 (imagem, 3.8s)
+20:32:44 [video_builder] INFO: Cena 13/18 (imagem, 4.7s)
+20:32:50 [video_builder] INFO: Cena 14/18 (imagem, 2.7s)
+20:32:55 [video_builder] INFO: Cena 15/18 (imagem, 4.4s)
+20:33:01 [video_builder] INFO: Cena 16/18 (imagem, 3.0s)
+20:33:06 [video_builder] INFO: Cena 17/18 (imagem, 4.9s)
+20:33:13 [video_builder] INFO: Cena 18/18 (imagem, 1.9s)
+20:33:17 [video_builder] INFO: Música: trilha_01.mp3
+20:34:25 [video_builder] INFO: ✅ Short pronto: /home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20270101T061100Z_en.mp4 (68.0s)
+20:34:25 [produzir] INFO: ✅ Pronto: The Red-Eyed Shadow of Lake Bodom
+20:34:25 [ciclo] ERROR: Falha ao publicar pt youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+20:34:25 [ciclo] INFO: Instagram (PT) não conectado — falta IG_TOKEN_PT no .env
+20:34:25 [ciclo] INFO: Conta tiktok (PT) ainda não conectada
+20:34:25 [ciclo] ERROR: Falha ao publicar en youtube
+Traceback (most recent call last):
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/scripts/ciclo.py", line 197, in publicar_no_horario
+    r = publicar(plataforma, ler_json(meta_arq), video)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 166, in publicar
+    return publicar_youtube(meta, Path(video))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 52, in publicar_youtube
+    yt = youtube_cliente(meta["lang"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/pipeline/publicar.py", line 42, in youtube_cliente
+    cred = Credentials.from_authorized_user_file(str(arq), ESCOPOS_YT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/faceless-pipeline/faceless-pipeline/.venv/lib/python3.11/site-packages/google/oauth2/credentials.py", line 544, in from_authorized_user_file
+    data = json.load(json_file)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)

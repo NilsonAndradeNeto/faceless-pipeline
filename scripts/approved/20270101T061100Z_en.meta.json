@@ -40,11 +40,17 @@
   "aprovacao": "automatica",
   "data_post": "2027-01-01",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.1,
-    "atualizado": "2027-01-01 15:03:25"
+    "progresso": 1.0,
+    "atualizado": "2027-01-01 20:34:25"
   },
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Bodom-1960-teltta.jpg — AnonymousUnknown author (Public domain)"
+  ],
+  "imagens_ia": 17,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20270101T061100Z_en.mp4",
+  "duracao_seg": 68.0
 }

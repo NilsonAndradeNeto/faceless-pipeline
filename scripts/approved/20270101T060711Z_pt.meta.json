@@ -46,11 +46,20 @@
   "aprovacao": "automatica",
   "data_post": "2027-01-01",
   "producao": {
-    "etapa": "aguardando cota grátis de imagens (testa de novo a cada hora, retoma sozinho)",
+    "etapa": "pronto",
     "erro": null,
     "detalhe": "",
-    "progresso": 0.18,
-    "atualizado": "2027-01-01 15:02:43"
+    "progresso": 1.0,
+    "atualizado": "2027-01-01 20:30:42"
   },
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "creditos_imagens": [
+    "Hinterkaifeck-Hof (cropped).jpg — Andreas Biegleder. According to a letter from the City Archive of Munich from Oc (Public domain)",
+    "Photo - Hinterkaifeck.jpg — Unknown authorUnknown author (Public domain)",
+    "Plakat mit Belohnung von 100 000 Mark.jpg — Burkhard Mücke (CC BY-SA 4.0)",
+    "Sterbebildchen der sechs Ermordeten.jpg — Burkhard Mücke (CC BY-SA 4.0)"
+  ],
+  "imagens_ia": 14,
+  "video": "/home/runner/work/faceless-pipeline/faceless-pipeline/estado/shorts/ready/20270101T060711Z_pt.mp4",
+  "duracao_seg": 75.8
 }
